@@ -1,0 +1,45 @@
+/**
+* CSS par défaut utilisés par completionMEV.js
+* La structure HTML créée par completionMEV.js est indiquée en commentaire de ce script, s'y référer pour identifier les classes définies ci dessous
+* NE PAS MODIFIER CE FICHIER, travailler par surcharge
+**/
+
+
+
+/**
+* Définit le style de l'ensemble de la liste de propositions, par défaut elle est flotante et possède un fond (non transparente)
+* On a adopté entre les villes un séparateur dashed black 1px qui doit être présent en haut de la liste d'où sa redéfinition ici en border-top
+**/
+div.completionMEV {
+	position: absolute;
+	background-color: white;
+	border-top: dashed black 1px;
+}
+
+/**
+* Définit le style d'une proposition sélectionnée, par défaut on change la couleur de fond
+**/
+div.completionMEV .selected {
+	background-color: gray;
+}
+
+/**
+* Style d'une proposition ville, comme vu plus haut (.completionMEV), par défaut on a séparé les villes par un séparateur dashed black 1px
+**/
+div.completionMEV .propositionVille {
+	border-bottom: dashed black 1px;
+}
+
+/**
+* Style d'une proposition ville sélectionnée lorsque plusieurs aéroports la composent, par défaut on a choisi une couleur de fond : blanc
+**/
+div.completionMEV .propositionVille *:hover{
+	background-color: #fff;
+}
+
+/**
+* Les propositions vols sont par défaut indentées par un padding-left de 20px
+**/
+div.completionMEV .propositionAeroport {
+	padding-left: 20px;
+}

@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,2052785,00.html?cid=feed-courses_travel-20110219-2052785" target="_blank">Course Spy: Superstition Mountain (Prospector)</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,1909353,00.html?cid=feed-courses_travel-20110120-1909353" target="_blank">Travelin\' Joe\'s Guide to Phoenix, Scottsdale Golf Courses</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,2030370,00.html?cid=feed-courses_travel-20110120-2030370" target="_blank">Travelin\' Joe\'s Hometown: Phoenix/Scottsdale America\'s No. 1 golf destination</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,1877968,00.html?cid=feed-courses_travel-20110120-1877968" target="_blank">Swing into baseball season with some spring training golf in Arizona and Florida</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,1908693,00.html?cid=feed-courses_travel-20110120-1908693" target="_blank">Golf Living: Superstition Mountain, Arizona</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,1984386,00.html?cid=feed-courses_travel-20110120-1984386" target="_blank">One Destination On Three Bankrolls: Tucson, Arizona</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,2040623,00.html?cid=feed-courses_travel-20110120-2040623" target="_blank">Arizona\'s Sedona Golf Resort is a feast for the eyes -- and the wallet</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,2007561,00.html?cid=feed-courses_travel-20110120-2007561" target="_blank">Best Public Golf Courses in Arizona 2010</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,2043179,00.html?cid=feed-courses_travel-20110119-2043179" target="_blank">At Al Ghazal, you\'ll find a course of sand and a taste of old Abu Dhabi</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.golf.com/golf/courses_travel/article/0,28136,2041413,00.html?cid=feed-courses_travel-20110108-2041413" target="_blank">Course Spy: Ko\'olau Golf Club</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

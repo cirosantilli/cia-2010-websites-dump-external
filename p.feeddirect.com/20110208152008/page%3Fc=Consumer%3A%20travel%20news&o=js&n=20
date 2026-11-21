@@ -1,0 +1,37 @@
+function sa(url,headline_text,source,media_type,cluster,tagline,document_url,harvest_time,access_status,access_registration) 
+{
+   this.url = url;
+   this.headline_text = headline_text;
+   this.source = source;
+   this.media_type = media_type;
+   this.cluster = cluster;
+   this.tagline = tagline;
+   this.document_url = document_url;
+   this.harvest_time = harvest_time;
+   this.access_status = access_status;
+   this.access_registration = access_registration;
+}
+article = new Array(
+  new sa("http://click.pulse360.com/cgi-bin/clickthrough.cgi?db=context&position=7001&tid=bhnibpnnbhnnbonkbgnozw&eid=1&id=92526484&creative=1051279&query=general%20network%3A(general)&clickid=87870965&tz=US&UNQ=00000129717840833431616000000106050050&value=AJ3VW5DUU5KHG&origvalue=AJ3VW5DUU5KHG&cgroup=consumertravelnews","San Francisco: Mom Makes $6795 Part-Time","Sponsored Link","text","Consumer: travel news"," ","http://click.pulse360.com/cgi-bin/clickthrough.cgi?db=context&position=7001&tid=bhnibpnnbhnnbonkbgnozw&eid=1&id=92526484&creative=1051279&query=general%20network%3A(general)&clickid=87870965&tz=US&UNQ=00000129717840833431616000000106050050&value=AJ3VW5DUU5KHG&origvalue=AJ3VW5DUU5KHG&cgroup=consumertravelnews",""," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027514210","Mr & Mrs Smith","Fashionable Maven","text","Consumer: travel news","","http://www.fashionablemaven.co.uk","8 Feb 2011 15:11:26"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027499046","Making magic in Hong Kong","Perth Now","text","Consumer: travel news","","http://www.perthnow.com.au","8 Feb 2011 15:08:10",""," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027443293","Bluffer's guide to Asia","CNN","text","Consumer: travel news","","http://www.cnn.com","8 Feb 2011 14:56:13"," ",""),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027442340","Golf finds vibrant roots in Oregon","CNN","text","Consumer: travel news","","http://www.cnn.com","8 Feb 2011 14:56:02"," ",""),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027424242","Wenger Patagonian Expedition Race: into the shadow of Torres del Paine","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 14:52:02"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027419869","Air passenger duty forces holidaymakers to abandon long-haul","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 14:50:44"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027326088","Ghostly goings-on at Thorpe Park","Orange UK","text","Consumer: travel news","","http://blogs.orange.co.uk","8 Feb 2011 14:27:25"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027272278","When is travel considered 'essential'?","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 14:16:20",""," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027259202","Twilight of the lions; Could the world?s most iconic animal be headed for extinction?","Calgary Herald","text","Consumer: travel news","","http://www.calgaryherald.com","8 Feb 2011 14:12:57","prem","https://members.canada.com/login.aspx?site=cc&provider=canada&brand=members&ReturnUrl=http%3a%2f%2fwww.canada.com%2fedmontonjournal%2fsubscribe%2fee_regis_privacy.html%3fid%3d5e330ac5-bc3d-49c5-8c65-50d51fa4d06a"),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027258499","Of drought, lions and a late-falling rain - this is Amboseli","Calgary Herald","text","Consumer: travel news","","http://www.calgaryherald.com","8 Feb 2011 14:12:16","prem","https://members.canada.com/login.aspx?site=cc&provider=canada&brand=members&ReturnUrl=http%3a%2f%2fwww.canada.com%2fedmontonjournal%2fsubscribe%2fee_regis_privacy.html%3fid%3d5e330ac5-bc3d-49c5-8c65-50d51fa4d06a"),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027215563","TripAdvisor: Stop work calls on vacation","ABC15.com","text","Consumer: travel news","","http://www.abc15.com","8 Feb 2011 13:57:28"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027193777","Sydney tops parking rates","Sydney Morning Herald","text","Consumer: travel news","","http://www.smh.com.au","8 Feb 2011 13:52:09"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027111235","MATTA Travel Fair 2011","Kiwi","video","Consumer: travel news","","http://kiwi247.com","8 Feb 2011 13:30:59"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027110911","NATAS Travel Fair 2011","Kiwi","video","Consumer: travel news","","http://kiwi247.com","8 Feb 2011 13:30:55"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027097846","Thomas Cook Offering North Africa Bargains to Lure Intrepid Travellers","Wall Street Journal Online","text","Consumer: travel news","","http://blogs.wsj.com","8 Feb 2011 13:27:36","prem","http://interactive.wsj.com/std_regchoice.html"),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027090725","Aleppo, Syria: hotels, restaurants and packages","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 13:25:58"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027090034","Aleppo, Syria: a cultural guide","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 13:25:48"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027089514","Montpellier Chapter, Cheltenham: hotel review","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 13:25:40"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027087457","UK holidays: deals of the day - 01 February 2011","Telegraph","text","Consumer: travel news","","http://www.telegraph.co.uk","8 Feb 2011 13:25:25"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4027056199","Welcome back to Melbourne. That'll be $879, please","WA Today","text","Consumer: travel news","","http://www.watoday.com.au","8 Feb 2011 13:16:56",""," ")
+);
+ 

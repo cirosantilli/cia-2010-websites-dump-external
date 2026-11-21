@@ -1,0 +1,17 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.autonews.com/article/20110110/OEM04/110119929/1115" target="_blank">Jeep to dust off Grand Wagoneer name for 7-seat SUV</a><br />');
+document.write('Jeep will resurrect a hallowed nameplate #8212; the Grand Wagoneer #8212; in two years.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.autonews.com/article/20110110/OEM05/110119947/1115" target="_blank">Toyota\'s Prius \'family\' will help defend its hybrid status, execs say</a><br />');
+document.write('Toyota Motor Corp. plans to regain momentum in the U.S. market by playing to its strength, expanding Prius into a four-model family by introducing a new plug-in, a wagon and a super-fuel efficient model.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.autonews.com/article/20110110/OEM02/110119926/1306" target="_blank">Goldman Sachs to advise on Chrysler\'s IPO, Marchionne says</a><br />');
+document.write('Investment banker Goldman Sachs will be one of the advisers for Chrysler Group LLC\'s initial public stock offering, expected to happen in the fourth quarter, CEO Sergio Marchionne said Monday. \'Goldman Sachs have been advising Fiat S.p.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.autonews.com/article/20110110/OEM05/110119927/1208" target="_blank">Akio: Prius U.S. build in the future</a><br />');
+document.write('After dithering about the possibility of building its Prius hybrid in the U.S., Toyota appears to be angling toward local production again. Toyota Motor President Akio Toyoda said that the automaker\'s U.S.');
+document.write('</li>');
+document.write('</ul></div>');

@@ -1,0 +1,23 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-asia-pacific-12167950" target="_blank">Flood fears worsen for Brisbane</a><br />');
+document.write('Up to 20,000 homes may now be hit in Brisbane, officials say, as deadly floodwaters surge towards Australia\'s third city....');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-us-canada-12168611" target="_blank">Trial for Michael Jackson doctor</a><br />');
+document.write('A judge in the US orders the personal doctor of Michael Jackson, Dr Conrad Murray, to stand trial for the involuntary manslaughter of the singer....');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-africa-12168175" target="_blank">New protests break out in Tunis</a><br />');
+document.write('Fresh protests have broken out in the Tunisian capital, Tunis, where authorities are facing the most serious unrest for decades....');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/science-environment-12167011" target="_blank">Night-sky image is biggest ever</a><br />');
+document.write('Researchers have released the largest-ever picture of the whole sky, comprising trillions of pixels, in a publicly-available bounty of astronomy data....');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-us-canada-12163104" target="_blank">BP spill panel urges big reforms</a><br />');
+document.write('A major US report into the Gulf oil spill calls for wide-ranging reforms of the oil industry and updated regulations to prevent another disaster....');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-latin-america-12166910" target="_blank">Frustration over Haiti aid effort</a><br />');
+document.write('Former US President Bill Clinton says he is frustrated at slow reconstruction in Haiti, a year after the devastating earthquake, but things are picking up....');
+document.write('</li>');
+document.write('</ul></div>');

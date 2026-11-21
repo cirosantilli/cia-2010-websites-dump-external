@@ -1,0 +1,14 @@
+/**
+* CSS utilisés par form.js
+* NE PAS MODIFIER CE FICHIER, travailler par surcharge
+**/
+
+
+
+/**
+* Classe des champs de formulaire désactivés. Cette classe est rendue nécessaire par l'incapacité de IE à gérer les sélections CSS sur attribut, et
+* donc, en particulier sur l'attribut disabled
+**/
+#formMEV *.disabled {
+	background-color: #e0e0e0;
+}

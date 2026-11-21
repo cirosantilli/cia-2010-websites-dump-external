@@ -1,0 +1,15 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://article.wn.com/view/2011/01/11/Dalai_Lama_says_transform_tragedy_into_strength/" target="_blank">Dalai Lama says transform tragedy into strength</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://article.wn.com/view/2011/01/11/Fight_against_Dalai_Lama_to_be_intense_Chinese_official_n/" target="_blank">Fight against Dalai Lama to be intense: Chinese official</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://article.wn.com/view/2011/01/11/China_A_force_for_peace_in_Sudan/" target="_blank">China: A force for peace in Sudan?</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://article.wn.com/view/2011/01/11/EU_official_warns_Ukraine_on_political_repression_media_crac/" target="_blank">EU official warns Ukraine on political repression, media crackdown</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://article.wn.com/view/2011/01/11/WikiLeaks_chief_Assange_back_in_court_in_London/" target="_blank">WikiLeaks chief Assange back in court in London</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

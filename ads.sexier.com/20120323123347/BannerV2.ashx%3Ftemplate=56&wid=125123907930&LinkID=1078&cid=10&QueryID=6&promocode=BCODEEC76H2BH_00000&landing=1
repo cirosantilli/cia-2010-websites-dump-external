@@ -1,0 +1,66 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml" ><head>
+  <META http-equiv="Content-Type" content="text/html; charset=utf-16">
+  <title>sexier.com</title><script type="text/javascript" src="http://media.pussycash.com/js/swfobject.js"></script><style type="text/css">
+        .su_body
+        {
+        background-color:#FFFFFF;
+        font-family:Arial;
+        font-size:11px;
+        position:absolute;
+        width:200px;
+        height:150px;
+        display: block;
+        overflow: hidden;
+        }
+        .su_link13 {color: #800000; font-weight: bold; font-size: 13px; font-family: Arial;}
+        .su_link12 {color: #000000; font-weight: bold; font-size: 16px; font-family: Arial;}
+        .su_link11 {color: #000000; font-weight: bold; font-size: 12px; font-family: Arial;}
+        .su_close {display: block; position: absolute; top: 2px; right: 5px; font-weight: bold; color: black; cursor:pointer;}
+        *, html, body
+        {
+        background-color: transparent;
+        }
+      </style><script type="text/javascript">
+        // 
+        function getElem(id){
+            if( document.getElementById ) { return document.getElementById(id); }
+            if( document.all ) { return document.all[id]; }
+            if( document.layers ) { return document.layers[id]; }
+            return null;
+        }
+    
+        function su_close() {
+            var obj = getElem('su_body');
+            if (obj) {
+                obj.style.display = "none";
+            }
+            //StopSnd();
+        }
+
+        function su_open(objName,pixel)
+        {
+            var obj = getElem(objName);
+            if (!obj) return;
+            var currPos = parseInt(obj.style.top);
+            if (currPos >= pixel)
+            {
+                obj.style.top = (currPos - 5) + "px";
+                setTimeout("su_open('" + objName + "'," + pixel + ")",15);
+            }
+            else{/*Play();*/}
+        }
+
+        window.onload = function() { su_open("su_body",2); };
+
+			function thisMovie(movieName){ if (document[movieName]){return document[movieName];} if (navigator.appName.indexOf("Microsoft Internet")==-1){           if (document.embeds && document.embeds[movieName]){return document.embeds[movieName]; }}else{return $(movieName); }}
+			window.onunload=function(){ try {thisMovie("liveStreamSWF").ClearAllConnections(); } catch(e){} }
+			
+        //
+      </script></head>
+<body>
+  <div class="su_body" id="su_body" style="top: 200px;"></div><script language="javascript">
+        var s1 = new SWFObject("http://media.livepromotools.com/swf/gen_MsnStreamBannerPopUp200x150v14.swf", "liveStreamSWF", "200", "150", "9", "#fff");
+        s1.addParam("allowscriptaccess","always");
+        s1.addParam("flashvars","link=http://sexier.com/services/directlinkhandler.ashx?wid=125123907930%26LinkID=1078%26promocode=BCODEEC76H2BH_00000%26landing=1%26cid=10%26queryid=6%26h=&text=&timer=30&ish=1&logo=0&nostream=http://sexier.com/services/directlinkhandler.ashx?wid=125123907930%26LinkID=1078%26promocode=BCODEEC76H2BH_00000%26landing=1%26cid=10%26queryid=6%26h=&xmlsource=http://i{IND}.imlive.com/pcashimlive/xml/GetXml_WM_HostList.asp?top=5%26freechat=1%26PropList=cdnserver%26origin=86%26queryid=6&queryid=6&location=SAN FRANCISCO");
+        s1.write("su_body");
+      </script></body></html>
