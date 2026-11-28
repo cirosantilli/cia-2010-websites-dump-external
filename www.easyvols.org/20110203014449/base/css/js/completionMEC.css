@@ -1,0 +1,29 @@
+/**
+* CSS par défaut utilisés par completionMEC.js
+* La structure HTML créée par completionMEC.js est indiquée en commentaire de ce script, s'y référer pour identifier les classes définies ci dessous
+* NE PAS MODIFIER CE FICHIER, travailler par surcharge
+**/
+
+
+
+/**
+* Définit le style de l'ensemble de la liste de propositions, par défaut elle est flotante et possède un fond (non transparente)
+**/
+div.completionMEC {
+	position: absolute;
+	background-color: white;
+}
+
+/**
+* Définit le style d'une proposition sélectionnée, par défaut on change la couleur de fond
+**/
+div.completionMEC .selected {
+	background-color: gray;
+}
+
+/**
+* Style d'une proposition adresse
+**/
+div.completionMEC .propositionAdresse {
+	border-bottom: dashed black 1px;
+}

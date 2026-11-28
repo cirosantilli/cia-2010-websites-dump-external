@@ -1,0 +1,38 @@
+/**
+* CSS par défaut utilisés par completionMEH.js
+* La structure HTML créée par completionMEH.js est indiquée en commentaire de ce script, s'y référer pour identifier les classes définies ci dessous
+* NE PAS MODIFIER CE FICHIER, travailler par surcharge
+**/
+
+
+
+/**
+* Définit le style de l'ensemble de la liste de propositions, par défaut elle est flotante et possède un fond (non transparente)
+* On a adopté entre les villes un séparateur dashed black 1px qui doit être présent en haut de la liste d'où sa redéfinition ici en border-top
+**/
+div.completionMEH {
+	position: absolute;
+	background-color: white;
+	border-top: dashed black 1px;
+}
+
+/**
+* Définit le style d'une proposition sélectionnée, par défaut on change la couleur de fond
+**/
+div.completionMEH .selected {
+	background-color: gray;
+}
+
+/**
+* Style d'une proposition ville, comme vu plus haut (.completionMEH), par défaut on a séparé les villes par un séparateur dashed black 1px
+**/
+div.completionMEH .propositionVille {
+	border-bottom: dashed black 1px;
+}
+
+/**
+* Les propositions vols sont par défaut indentées par un padding-left de 20px
+**/
+div.completionMEH .propositionAeroport {
+	padding-left: 20px;
+}

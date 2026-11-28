@@ -1,0 +1,24 @@
+/**
+* CSS par défaut utilisés par calendar.js
+* La structure HTML créée par calendar.js est indiquée en commentaire de ce script, s'y référer pour identifier les classes définies ci dessous
+* NE PAS MODIFIER CE FICHIER, travailler par surcharge
+**/
+
+
+
+/**
+* Par défaut on a choisi de donner au calendrier un positionnement absolute de façon à ce qu'il adopte le comportement d'une fenêtre flotante. Par défaut
+* on dispose la fenêtre de calendrier dans le coin supérieur gauche de l'écran. On a rend cette fenêtre opaque en définissant son background-color.
+**/
+div.calendar {
+	background-color: white;
+	text-align: center;
+	position: absolute;
+}
+
+/**
+* Définition du style appliqué à la cellule du jour sélectionné dans le calendrier.
+**/
+div.calendar table td.selected {
+	border: solid black 2px;
+}

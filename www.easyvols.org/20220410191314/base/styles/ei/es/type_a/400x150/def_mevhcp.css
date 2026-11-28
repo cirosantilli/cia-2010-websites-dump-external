@@ -1,0 +1,116 @@
+/*Reset Css*/
+#me *{margin:0; padding:0;}
+
+/*Generalites*/
+#me{font:normal bold 12px Verdana, Geneva, Arial, Helvetica, sans-serif; text-align:left; position:relative;}
+#me form{display:none;}
+#me form fieldset{border:none;}
+#me form fieldset legend{display:none;}
+#me form fieldset label{display:block;}
+#me form fieldset input{padding:1px;}
+#me ul.onglets li, #me ul.onglets li span a{font-size:10px; text-decoration:none; color:#fff;}
+#me form fieldset#submitBtMEV, #me form fieldset#submitBtMEH, #me form fieldset#submitBtMEC{position:absolute; border:none; clear:both; cursor:pointer;}
+#me form fieldset#submitBtMEV input#submitMEV, #me form fieldset#submitBtMEH input#submitMEH, #me form fieldset#submitBtMEC input#submitMEC{border:none; cursor:pointer;}
+#me form#formMEV fieldset#dateMEV p#dateAllerMEV img#calendrierMEVAllerIcon, #me form#formMEV fieldset#dateMEV p#dateRetourMEV img#calendrierMEVRetourIcon,
+#me form#formMEH fieldset#dateMEH p#dateDebutMEH img#calendrierMEHDebutIcon, #me form#formMEH fieldset#dateMEH p#dateFinMEH img#calendrierMEHFinIcon,
+#me form#formMEC fieldset#dateMEC p#dateDebutMEC img#calendrierMECDebutIcon, #me form#formMEC fieldset#dateMEC p#dateFinMEC img#calendrierMECFinIcon{vertical-align:top;}
+
+/*Structure*/
+#me{width:398px; height:148px;}
+#me form#formMEV, #me form#formMEH, #me form#formMEC{background:#fff; width:398px; height:128px;}
+
+/*Onglets*/
+#me ul.onglets{width:398px; height:20px;}
+#me ul.onglets li{text-align:center; list-style:none; float:left; width:99px; height:20px; cursor:pointer;}
+#me ul.onglets li span{display:block; width:99px; height:17px; padding-top:3px;}
+#me ul.onglets li#ongletMEP, #me ul.onglets li#ongletMEP span{width:101px;}/*width fix*/
+#me ul.onglets li#ongletMEV, #me ul.onglets li#ongletMEH, #me ul.onglets li#ongletMEC, #me ul.onglets li#ongletMEP{background:bottom center no-repeat;}
+#me ul.onglets li#ongletMEV:hover, #me ul.onglets li#ongletMEV.selected, #me ul.onglets li#ongletMEH:hover, #me ul.onglets li#ongletMEH.selected,
+#me ul.onglets li#ongletMEC:hover, #me ul.onglets li#ongletMEC.selected, #me ul.onglets li#ongletMEP:hover{background:top center no-repeat;}
+
+/*Submit*/
+#me form#formMEV fieldset#submitBtMEV, #me form#formMEH fieldset#submitBtMEH, #me form#formMEC fieldset#submitBtMEC{top:128px; left:0;}
+#me form#formMEV fieldset#submitBtMEV input#submitMEV, #me form#formMEH fieldset#submitBtMEH input#submitMEH,
+#me form#formMEC fieldset#submitBtMEC input#submitMEC{background:bottom center no-repeat; width:398px; height:20px;}
+#me form#formMEV fieldset#submitBtMEV input#submitMEV:hover, #me form#formMEH fieldset#submitBtMEH input#submitMEH:hover,
+#me form#formMEC fieldset#submitBtMEC input#submitMEC:hover{background:top center no-repeat;}
+
+/*Calendriers*/
+div.calendar{font-size:9px; border:1px solid black; z-index:1000;}
+div.calendar div.title, div.calendar div.close{background:left center no-repeat; font-size:11px; width:204px; height:18px; padding-top:2px;}
+div.calendar table {text-align:center; width:204px;}
+div.calendar table thead tr td, div.calendar table tbody tr td{font-size:9px; padding:2px;}
+div.calendar table tbody tr td a{display:block;}
+div.calendar table tbody tr td.selected a{font-weight:bold;}
+
+/*Completion*/
+#me form#formMEV fieldset#trajetMEV div#propositionsMEVDepartAller div.completionMEV,
+#me form#formMEV fieldset#trajetMEV div#propositionsMEVArriveeAller div.completionMEV,
+#me form#formMEH fieldset#villesMEH div#propositionsMEH div.completionMEH,
+#me form#formMEC fieldset#retraitMEC div#propositionsMEC div.completionMEC{background:#fff; width:220px; padding-left:2px; border:1px solid #888; z-index:3000; cursor:pointer;}
+#me form#formMEV fieldset#trajetMEV div#propositionsMEVDepartAller div.completionMEV div.propositionVille,
+#me form#formMEV fieldset#trajetMEV div#propositionsMEVArriveeAller div.completionMEV div.propositionVille,
+#me form#formMEH fieldset#villesMEH div#propositionsMEH div.completionMEH div.propositionVille,
+#me form#formMEC fieldset#retraitMEC div#propositionsMEC div.completionMEC div.propositionAdresse{font-size:10px; color:#313131; padding:3px 0;}
+#me form#formMEV fieldset#trajetMEV div#propositionsMEVDepartAller div.completionMEV div.propositionVille div.propositionAeroport,
+#me form#formMEV fieldset#trajetMEV div#propositionsMEVArriveeAller div.completionMEV div.propositionVille div.propositionAeroport{font-style:italic; font-weight:normal;}
+
+/*Erreurs*/
+#me form#formMEV fieldset#trajetMEV div#errorMEVLieuxEgauxAller, #me form#formMEV fieldset#trajetMEV div#errorMEVLieuVide,
+#me form#formMEV fieldset#dateMEV div#errorMEVDateAllerErronee, #me form#formMEV fieldset#dateMEV div#errorMEVDateRetourErronee,
+#me form#formMEV fieldset#dateMEV div#errorMEVDatesInversees{font-size:11px; font-weight:normal; background:#FFEBE8; position:absolute; padding:5px; border:1px solid #DD3C10; z-index:3000;}
+#me form#formMEV fieldset#typePassagersMEV div#errorMEVNbBebes, #me form#formMEH fieldset#dateMEH div#errorMEHDateDebutErronee, #me form#formMEH fieldset#dateMEH div#errorMEHDateFinErronee, #me form#formMEH fieldset#dateMEH div#errorMEHDatesInversees, #me form#formMEC fieldset#dateMEC div#errorMECDateDebutErronee,
+#me form#formMEC fieldset#dateMEC div#errorMECDateFinErronee, #me form#formMEC fieldset#dateMEC div#errorMECDatesInversees{display:none;}
+
+/*Formulaire MEV*/
+#me form#formMEV fieldset#typeParcoursMEV{padding:5px 0 0 5px;}
+#me form#formMEV fieldset#typeParcoursMEV p#typeParcours label{font-weight:normal; display:inline;}
+#me form#formMEV fieldset#typeParcoursMEV p#typeParcours label input#typeMEVAS,
+#me form#formMEV fieldset#typeParcoursMEV p#typeParcours label input#typeMEVAR{vertical-align:middle;}
+#me form#formMEV fieldset#trajetMEV{float:left; padding:5px 0 0 5px;}
+#me form#formMEV fieldset#trajetMEV p#allerMEV input#lieuMEVDepartAller, #me form#formMEV fieldset#trajetMEV p#arriverMEV input#lieuMEVArriveeAller{width:218px;}
+#me form#formMEV fieldset#trajetMEV p#arriverMEV{padding-top:5px;}
+#me form#formMEV fieldset#dateMEV{padding:5px 0 0 10px;}
+#me form#formMEV fieldset#dateMEV p#dateAllerMEV select#jourMEVAller, #me form#formMEV fieldset#dateMEV p#dateRetourMEV select#jourMEVRetour,
+#me form#formMEV fieldset#typePassagersMEV p#nbAdultesMEV select, #me form#formMEV fieldset#typePassagersMEV p#nbEnfantsMEV select, #me form#formMEV fieldset#typePassagersMEV p#nbBebesMEV select{width:41px;}
+#me form#formMEV fieldset#dateMEV p#dateAllerMEV select#moisMEVAller, #me form#formMEV fieldset#dateMEV p#dateRetourMEV select#moisMEVRetour{width:85px;}
+#me form#formMEV fieldset#dateMEV p#dateRetourMEV{padding-top:5px;}
+#me form#formMEV fieldset#typePassagersMEV, #me form#formMEV fieldset#classeMEV{display:none;}
+
+/*Formulaire MEH*/
+#me form#formMEH fieldset#villesMEH{float:left; padding:5px 0 0 5px;}
+#me form#formMEH fieldset#villesMEH p#villeMEH input#lieuMEH{width:218px;}
+#me form#formMEH fieldset#dateMEH{padding:5px 0 0 10px;}
+#me form#formMEH fieldset#dateMEH p#dateFinMEH{padding-top:2px;}
+#me form#formMEH fieldset#dateMEH p#dateDebutMEH select#jourDebutMEH, #me form#formMEH fieldset#dateMEH p#dateFinMEH select#jourFinMEH{width:41px;}
+#me form#formMEH fieldset#dateMEH p#dateDebutMEH select#moisDebutMEH,
+#me form#formMEH fieldset#dateMEH p#dateFinMEH select#moisFinMEH, #me form#formMEH fieldset#categoriesMEH p#listeEtoiles select#etoiles{width:85px;}
+#me form#formMEH fieldset#dateMEH p#dateFinMEH{padding-top:5px;}
+#me form#formMEH fieldset#hebergementMEH{display:none;}
+#me form#formMEH fieldset#categoriesMEH{position:absolute; top:80px; left:64px;}
+#me form#formMEH fieldset#categoriesMEH p#listeEtoiles label{display:inline;}
+
+/*Formulaire MEC*/
+#me form#formMEC fieldset#retraitMEC{float:left; padding:5px 0 0 5px;}
+#me form#formMEC fieldset#retraitMEC p input#lieuMEC{width:218px;}
+#me form#formMEC fieldset#dateMEC{padding:5px 0 0 5px;}
+#me form#formMEC fieldset#dateMEC p#dateFinMEC{padding-top:10px;}
+#me form#formMEC fieldset#dateMEC p#dateDebutMEC select#jourDebutMEC, #me form#formMEC fieldset#dateMEC p#dateFinMEC select#jourFinMEC{width:41px;}
+#me form#formMEC fieldset#dateMEC p#dateDebutMEC select#moisDebutMEC, #me form#formMEC fieldset#dateMEC p#dateFinMEC select#moisFinMEC{width:85px;}
+#me form#formMEC fieldset#dateMEC p#dateDebutMEC select#heureDebutMEC, #me form#formMEC fieldset#dateMEC p#dateFinMEC select#heureFinMEC{display:none;}
+#me form#formMEC fieldset#ageConducteurMEC{position:absolute; top:85px; left:157px;}
+#me form#formMEC fieldset#ageConducteurMEC p label{display:inline;}
+#me form#formMEC fieldset#ageConducteurMEC p input#ageMEC{width:25px;}
+
+/*IE7-IE6*/
+*+html #me form#formMEV {display:block}
+* html #me form#formMEV {display:block}/* hacks nécessaires dû à un bug IE de JS*/
+*+html #me form#formMEV fieldset#dateMEV, *+html #me form#formMEH fieldset#dateMEH, *+html #me form#formMEC fieldset#dateMEC{padding-top:6px;}
+*+html #me form#formMEV fieldset#dateMEV p#dateRetourMEV{padding-top:7px;}
+*+html #me form#formMEV fieldset#typeParcoursMEV p#typeParcours input{height:5px;}
+* html #me form#formMEV fieldset#trajetMEV p#arriverMEV{padding-top:2px;}
+* html #me form#formMEV fieldset#trajetMEV p#allerMEV input#lieuMEVDepartAller, * html #me form#formMEV fieldset#trajetMEV p#arriverMEV input#lieuMEVArriveeAller,
+* html #me form#formMEH fieldset#villesMEH p#villeMEH input#lieuMEH, * html #me form#formMEC fieldset#retraitMEC p input#lieuMEC{width:226px;}
+* html #me form#formMEV fieldset#dateMEV, * html #me form#formMEH fieldset#dateMEH, * html #me form#formMEC fieldset#dateMEC{padding-top:6px;}
+* html #me form#formMEV fieldset#dateMEV p#dateRetourMEV{padding-top:4px;}
+* html #me form#formMEC fieldset#ageConducteurMEC p input#ageMEC{width:30px;}
