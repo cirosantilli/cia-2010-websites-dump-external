@@ -1,0 +1,55 @@
+{
+  "https://web.archive.org/web/20110208173844id_/http://domdex.com/f?c=107&k=help%20desk%20software": {
+    "path": "domdex.com/20110208173844/f%3Fc=107&k=help%20desk%20software",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "content_type": "text/html; charset=UTF-8",
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Tue, 08 Feb 2011 17:38:44 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"ALL CURa ADMa DEVa TAIa OUR BUS IND UNI COM NAV INT\"",
+        "pragma": "no-cache",
+        "server": "Apache/2.2.3 (CentOS)",
+        "set-cookie": [
+          "k=help+desk+software-107-1297186724.paris+hotel-107-1297186611.online+investing-107-1297186166.trading+online-107-1297185538.annonce+personnelle+adulte-107-1297185213.cheap+flights-107-1297185179.domain+name+registration-107-1297184911.email+marketing-107-1297184665.learn+english-107-1297184497.stock+trading-107-1297184439.japanese+used+cars-107-1297184255.domain+registration-107-1297184026.stock+photos-107-1297183947.vpn-107-1297183746.computer+desk-107-1297183595.pub+addict-14-1297183183.kostenloses+online+spiel-107-1297183024.zorgverzekering-107-1297182717.wedding+dress-107-1297182426.picture+frames-107-1297182358.videoconferencing-107-1297182131.online+forex+trading-107-1297182060.test+id%3A999-107-1297181683.continuing+medical+education-107-1297181605.pyramid+gold+series-107-1297181592.distance+learning-107-1297181581.hotel+shelton-107-1297181571.cameras+pelco-107-1297181558.change+a+bowl-107-1297181536.deville+hotel-107-1297181526.resorts+disney-107-1297181515.botsearch09-107-1297181489.imobiliaria-107-1297181465.summerville+resort-107-1297181454.grill+george+foreman-107-1297181391.online+college-107-1297181357.televisao-107-1297181334.hotel+blue+tree-107-1297181323.lamps-107-1297181311.juicer+philips-107-1297181300.projector-107-1297181283.whey+protein+optimum-107-1297181270.used+cars+for+sale-107-1297181257.logo+designer-107-1297181220.university+degree+online-107-1297181208.mba+programs-107-1297181197.map+of+world-107-1297181164.graphic+designer-107-1297181153.cameras+hdv-107-1297181130.cooktop+fisher-107-1297181118.crocker+jeans-107-1297181107.roller+coaster+gold-107-1297181095.design-107-1297181084.dvd-107-1297181072.fashion+design+school-107-1297181060.online+education-107-1297181047.full+blooded+gold-107-1297181037.lcd+monitors-107-1297181027.computer+school-107-1297181016.golden+gloss-107-1297181006.eroticas-107-1297180996.100+whey+protein+optimum-107-1297180986_; expires=Mon, 09-May-2011 17:38:44 GMT",
+          "r=3130.2979.2929.2965.2983_; expires=Mon, 09-May-2011 17:38:44 GMT"
+        ],
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130815201936id_/http://domdex.com/f?c=102&k=": {
+    "path": "domdex.com/20130815201936/f%3Fc=102&k=",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "content_type": "text/html; charset=UTF-8",
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Thu, 15 Aug 2013 20:19:36 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"ALL CURa ADMa DEVa TAIa OUR BUS IND UNI COM NAV INT\"",
+        "pragma": "no-cache",
+        "server": "Apache/2.2.3 (CentOS)",
+        "set-cookie": "sp=e96e61ba473484826755051801d65584; expires=Mon, 14-Oct-2013 20:19:36 GMT; path=/; domain=.domdex.com",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    }
+  }
+}

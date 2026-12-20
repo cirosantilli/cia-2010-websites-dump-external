@@ -1,0 +1,681 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- turing_cluster_prod -->
+<html>
+<head> <title>  sufiradio.com  </title>
+<meta http-equiv="Keywords" content="">
+<meta http-equiv="Description" content="">
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+<link rel="shortcut icon" href="http://cdn.dsultra.com/favicon/mi_favicon.ico" type="image/x-icon"> 
+  <script type="text/javascript">
+    
+      function setupAFDSearchRequest () {
+        google_afd_request = {
+            channel:     '002050',
+            client:      'ca-dp-oversee18_3ph_xml',
+            domain_name: 'sufiradio.com',
+			ref:         'http://sufiradio.com/',
+            hl:          'en',
+            q:           '',
+            
+              num_ads:     '6',
+            
+            afdt:        afdt,
+            token:       afdt
+        };
+    }
+
+	var totalAds = 0;
+	var totalNeededAds = 1;
+	var totalWantedAds = 3;
+	var ads = '';
+	var popularCategories = '';
+	var relatedSearches = '';
+	var calledAFD = false;
+	
+
+	var t_count = 0;  var goo_t_id = '';  var goo_time = 1.5;  var icon_loading = false;
+	var goo_ready = false;  var dom_ready = false;  var google_ads_resp = null;  var process_goo_called = false;  var handle_ads_attempts = 4;
+	var content_opened = false;  var goo_out = false;  var t_set = false;  var content_elm = 'ads';   var google_afd_request = {   num_ads: 0,  channel:     '002050',
+		client:      'ca-dp-oversee18_3ph_xml', 
+		domain_name: 'sufiradio.com',
+		ref:         'http://sufiradio.com/',
+		hl:          'en',
+		kw:          escape(""),
+		kw_type:     'broad',
+		s:           'sufiradio.com'
+	};   function callAFD () {
+        setupAFDSearchRequest();
+		callJS();
+		calledAFD = true;
+	}
+
+    function callJS ( type ) {
+        document.write('<script type="text/javascript" language="JavaScript" src="http://pagead2.googlesyndication.com/apps/domainpark/show_afd_ads.js">');
+        document.write('<\/script>');
+
+        return true;
+    }  function renderAds( source, 
+		    target, 
+		    redirectUrl, 
+		    numberWrittenBefore,
+		    numberReturned) {
+
+    var numberWritten = 0;
+
+    if ( target == null ) 
+	return numberWritten;
+
+    var targetDiv = target;
+
+    if ( source != undefined && source != null ) {
+	var currentIndex = 
+	    numberWritten + numberWrittenBefore;
+	
+	targetDiv.appendChild ( 
+		createGoogleAdElement ( 
+			buildAdRedirectUrl ( 
+				redirectUrl,
+				currentIndex,
+				source
+			),
+			source,
+			source.type
+		)
+	);
+	
+	numberWritten++;
+    }
+    
+    return numberWritten;
+}
+
+
+function convertHeading2Url( url, tElm, nWin ) {
+    var elm = document.getElementById( tElm );
+    var hElm = elm.getElementsByTagName( 'h2' );
+    var nElm = document.createElement("A");
+
+	
+    if ( hElm[0].firstChild.nodeName == 'IMG' ) {
+        var nElmInner = document.createElement( 'IMG' );
+        nElmInner.setAttribute("src", hElm[0].firstChild.src);
+    } else {
+        var nElmInner = document.createTextNode( hElm[0].innerHTML );
+    }
+
+    nElm.setAttribute( 'href', url ); 
+    nElm.setAttribute( 'class', 'ads_group_title' ); 
+    if ( nWin ) nElm.setAttribute( 'target', '_blank' ); 
+    nElm.appendChild( nElmInner );
+    hElm[0].removeChild( hElm[0].firstChild );
+    hElm[0].appendChild( nElm );
+}
+
+function buildAdRedirectUrl( redirectUrl, currentIndex, currentGoogleAd ) {
+    v_url = currentGoogleAd.visible_url;
+    v_url = v_url.replace(/&lt;(.*?)&gt;/g,'');
+    v_url = v_url.replace(/<(.*?)>/g,'');
+
+    return redirectUrl + 
+        '&rank=' + currentGoogleAd.n +
+        '&click_display_url=' + escape( v_url ) +
+        '&go_url=' + encodeURIComponent( currentGoogleAd.url );
+}   function createGoogleAdElement(url, googleAd, adFormat) {
+    var p_wrap = document.createElement( 'p' );  p_wrap.appendChild( createGoogleAdLink( 'span', 'adtitle', googleAd.line1, url, 'nofollow', '_blank', 'doPop=0', googleAd.url ) );   if ( googleAd.line2 ) {
+		p_wrap.appendChild(createGoogleAdLine( 'span', 'addesc', googleAd.line2 ));
+	}
+	if ( googleAd.line3 ) {
+		p_wrap.appendChild(createGoogleAdLine( 'span', 'addesc', googleAd.line3));
+	}   p_wrap.appendChild( createGoogleAdLink( 'span', 'adurl', googleAd.visible_url, url, 'nofollow', '_blank', 'doPop=0', googleAd.url ) );
+
+    return p_wrap;
+}   function createGoogleAdLink( tagName, className, text, url, rel, target, onclick, name, styling ) {
+    if( text.match(/&lt;(.*?)&gt;/g) ) { 
+      text = text.replace(/&lt;(.*?)&gt;/g,'<$1>');
+    }
+
+    var link_wrap 		= document.createElement( tagName );  
+    var link 			= document.createElement( 'a' ); 
+    link_wrap.className	= className;  
+    link.href 			= url;
+    link.rel 			= rel ? rel : '';
+   	link.target 		= target ? target : '';
+   	link.onclick 		= onclick ? onclick : '';
+    link.className 		= className + "_link";
+    link.name			= name ? name : '';
+    link.innerHTML		= text;
+    link.title			= text;
+    link.style.cssText	= styling ? styling : '';
+    link_wrap.appendChild( link );
+    return link_wrap;
+}
+
+function createGoogleAdLine( tagName, className, innerHTML ) {
+    var line = document.createElement( tagName );  
+    line.className = className;
+    line.innerHTML = innerHTML;
+    return line;
+}
+
+function getParam( name ) {
+	var match = new RegExp(name + "=([^&]+)","i").exec( location.search );
+	if ( match==null )
+		match = new RegExp(name + "=(.+)","i").exec( location.search );
+	if ( match==null )
+		return null;
+	match = match + "";
+	result = match.split(",");
+	return result[1];
+}
+
+
+(function(){
+    var DomReady = window.DomReady = {};
+	
+    var userAgent = navigator.userAgent.toLowerCase();
+    
+    var browser = {
+    	version: (userAgent.match( /.+(?:rv|it|ra|ie)[\/: ]([\d.]+)/ ) || [])[1],
+    	safari: /webkit/.test(userAgent),
+    	opera: /opera/.test(userAgent),
+    	msie: (/msie/.test(userAgent)) && (!/opera/.test( userAgent )),
+    	mozilla: (/mozilla/.test(userAgent)) && (!/(compatible|webkit)/.test(userAgent))
+    };    
+
+	var readyBound = false;	
+	var isReady = false;
+	var readyList = [];
+
+	
+	function domReady() {
+		
+		if(!isReady) {
+			
+			isReady = true;
+        
+	        if(readyList) {
+	            for(var fn = 0; fn < readyList.length; fn++) {
+	                readyList[fn].call(window, []);
+	            }
+	            readyList = [];
+	        }
+		}
+	};
+
+	
+	function addLoadEvent(func) {
+	  var oldonload = window.onload;
+	  if (typeof window.onload != 'function') {
+	    window.onload = func;
+	  } else {
+	    window.onload = function() {
+	      if (oldonload) {
+	        oldonload();
+	      }
+	      func();
+	    }
+	  }
+	};
+
+	
+	function bindReady() {
+		if(readyBound) {
+		    return;
+	    }
+	
+		readyBound = true;
+
+		
+		if (document.addEventListener && !browser.opera) {
+			
+			document.addEventListener("DOMContentLoaded", domReady, false);
+		}
+
+		
+		if (browser.msie && window == top) (function(){
+			if (isReady) return;
+			try {
+				
+				
+				document.documentElement.doScroll("left");
+			} catch(error) {
+				setTimeout(arguments.callee, 0);
+				return;
+			}
+			
+		    domReady();
+		})();
+
+		if(browser.opera) {
+			document.addEventListener( "DOMContentLoaded", function () {
+				if (isReady) return;
+				for (var i = 0; i < document.styleSheets.length; i++)
+					if (document.styleSheets[i].disabled) {
+						setTimeout( arguments.callee, 0 );
+						return;
+					}
+				
+	            domReady();
+			}, false);
+		}
+
+		if(browser.safari) {
+		    var numStyles;
+			(function(){
+				if (isReady) return;
+				if (document.readyState != "loaded" && document.readyState != "complete") {
+					setTimeout( arguments.callee, 0 );
+					return;
+				}
+				if (numStyles === undefined) {
+	                var links = document.getElementsByTagName("link");
+	                for (var i=0; i < links.length; i++) {
+	                	if(links[i].getAttribute('rel') == 'stylesheet') {
+	                	    numStyles++;
+	                	}
+	                }
+	                var styles = document.getElementsByTagName("style");
+	                numStyles += styles.length;
+				}
+				if (document.styleSheets.length != numStyles) {
+					setTimeout( arguments.callee, 0 );
+					return;
+				}
+			
+				
+				domReady();
+			})();
+		}
+
+		
+	    addLoadEvent(domReady);
+	};
+
+	
+	DomReady.ready = function(fn, args) {
+		
+		bindReady();
+    
+		
+		if (isReady) {
+			
+			fn.call(window, []);
+	    } else {
+			
+	        readyList.push( function() { return fn.call(window, []); } );
+	    }
+	};
+    
+	bindReady();
+})();
+
+function ticker() {
+	t_count = t_count + 1;
+	goo_time = (goo_time > 0) ? (goo_time - .01) : 0;
+	var contentID = '';
+
+	if ( ! goo_ready ) {
+		if ( goo_time > 0 ) {
+			contentID = setTimeout( function() { ticker() }, 1 );
+			if( !icon_loading && dom_ready ) {
+				show_loading();
+				icon_loading = true;
+			}
+		} else {
+			if ( !dom_ready ) {
+				setTimeout( function() { ticker() }, 1); 
+				return;
+			}
+			hide_loading();
+			goo_ready = true;
+			goo_out = true;
+			if ( !content_opened ) open_second();
+			if ( contentID ) clearTimeout ( contentID );
+			return;
+		}
+	} else {
+		clearTimeout ( contentID );
+		return;
+	}
+}
+
+function show_loading() {
+	var d = document.getElementById( content_elm );
+	var l_wrap = document.createElement( "DIV" );
+	l_wrap.id = 'status';
+	l_wrap.setAttribute("style", "position: relative; display: block; width: 100%; height: 25px; padding: 20px 0; text-align: center; background: #ffffff");
+	var l_icon = document.createElement( "IMG" );
+	l_icon.setAttribute("src", "http://cdn.dsultra.com/images/icon_loading.gif");
+	l_icon.setAttribute("style", "margin: 0 auto; vertical-align: middle");
+	l_wrap.appendChild(l_icon);
+	if ( d ) d.insertBefore( l_wrap, d.firstChild);
+}
+function hide_loading() {
+	d = document.getElementById( content_elm );
+	var icon = document.getElementById('status');
+	if ( icon ) d.removeChild( icon );
+	return;
+}
+
+function google_afd_ad_request_done( response ) {
+	if ( ( response.error_code && response.error_code == 200 )
+             || response.faillisted ||  response.blocked  ) {
+		DomReady.ready( function() { open_second( 1, response ) } );
+		return false;
+	}  var click_token = response.token ? response.token : '';
+	var search_token = response.search_token ? response.search_token: '';
+
+	if( response.ads ) { 
+		var google_ads = response.ads;
+	} else {
+		var google_ads = response;
+	}
+	var numberAdsReturned = ( google_ads && google_ads.length ) ? google_ads.length : 0;
+
+	  goo_ready = true;
+	google_ads_resp = response;
+	DomReady.ready( function() { process_goo( response ) } );
+}
+
+function handle_ads_with_wait () {
+   	if ( handle_ads_attempts > 0 && !process_goo_called ) { 
+      		if ( google_ads_resp && document.getElementById("google_ads_block") ) { 
+          		process_goo( google_ads_resp ); 
+   			return;
+     		} else { 
+			handle_ads_attempts--;
+	        	setTimeout(handle_ads_with_wait, 1000);
+      		} 
+	}
+}
+
+function process_goo ( response ) { 
+        if (process_goo_called) 
+		return;         
+	process_goo_called = true;  var click_token = response.token ? response.token : '';
+	var search_token = response.search_token ? response.search_token: '';  if( response.ads ) { 
+		var google_ads = response.ads;
+	} else {
+		var google_ads = response;
+	}
+
+	var numberAdsReturned = ( google_ads && google_ads.length ) ? google_ads.length : 0;
+	  if ( numberAdsReturned && click_token && search_token ) {
+		addToken( click_token, search_token );
+	} else if ( calledAFD && click_token && search_token ) {
+		addToken( click_token, search_token );
+	}     if ( numberAdsReturned < totalNeededAds ) {
+		totalAds = numberAdsReturned;  return;
+	}    var target = document.getElementById('googleAdTarget');
+	var numberAdsWritten=0;  var epl = 'spHwUTT_7bgP9nyQzZkOj5Rwe_WQUDhFchf_kCYRI4wRd7lq4mlNOpHVsKls-UXVrEUkojWMfTLKiPMiSYZgqbUW9i4QeXeGEE8MGktVDUiQkp2ZLFsX1SeBPqxNMFxWomkRTMbMpagbX0GTk-NBqyi0tI4NwIIsxdD-KKy7Es_lqNPCLEbZHkroBSMIm-bYV9D01wj47EsQLs_OM8YGN9_W_XhzWcPs3jH2mWMAkPUBdEJxBEM2KCwKNbgGUARGFOOtaW6eqAHcKLdmggulIDVEY2q8wK1HpluVQqES_SJnVpY9o2dHgasTp9U1BnECY-Tc-sOfF1ZAQKhsPcpC1dObMmmkc-4u5gAAQPUmTSMaRAkAAAAETZOeMdST2JQJnpDAhJ6aTA0xJQEwoP7_vwAA8P8BAABAgFspAACUcHv1WVMmWUExNmhaQugBAADw';
+	var pid = 'goo_dp_18_002050';  if ( calledAFD ) {
+		epl = '0jGMcX971bgCWe72fWEeJYBTymwVSCicIrmLPTVp7uQ59083oxFbtZWredvN-aKKWqScejLKmBVDiZZw3HuLQ4yEIq4lzBXD5qiuIUlaMjSjdYXTjRRsxOIk0-kl2xbJZNRgisKHBVWQnohVWXn0no1qA7hrkOGw1tpRwIdBV3ktc86KeOMkAEiIRdhGST4PCsMy3LQ_YfdAfV1ECLZd4_d3PSlcp7cDp2utiFwcMUua0428GHoyjGIcNZC42ghjQdAe0EhAWA6KEhXjR85hbAhzCXJdC1u0LDLdrARfqr3w96HyBGF13pMMyphU355E6dTM0KH0A8jyJnF0_FWmNiVBzlFiXE6TgRgBqjdp6hENogQAmkYDQM1EJk-FelJPBuUxakiYmAQaMCUBMKD-_78AAPD_AQAAQIBbKQAAp5TZKllTJllBMTZoWkLnAQAA8A';
+		pid = 'afd_dp_18_002050';  }
+
+	 if ( numberAdsReturned > 0 ) { 
+         numberAdsReturned =  (numberAdsReturned < 15) 
+                          ? numberAdsReturned : 15;
+
+   		for (var i=0; i < numberAdsReturned; i++) {
+    		var click_display_url = escape( google_ads[i].visible_url );
+	    	var rank = google_ads[i].n;
+		    var redirectUrl = "?epl=" + epl + "&pid=" + pid;
+
+   			numberAdsWritten += renderAds(google_ads[i],
+    									  target,
+	    								  redirectUrl,
+		    							  numberAdsWritten,
+			    						  numberAdsReturned);
+   		}
+
+         
+        if( response.feedback_url ) { 
+            
+            convertHeading2Url( response.feedback_url, 'google_ads_block', 1 );
+            
+        }
+        
+
+    var elm_goo = document.getElementById('google_ads_block');
+    	if ( elm_goo ) {
+      	elm_goo.style.display = "";
+    	}  }  content_opened = true;
+}
+
+ function open_second( numberAdsReturned, g_res ) {
+    var elm_second_display = false;
+    var elm_second = document.getElementById('secondtier_ads_block');
+    if ( elm_second ) {
+        elm_second.style.display = "none";
+      if ( !numberAdsReturned || goo_out || !goo_ready ) {
+         elm_second.style.display = "";  }
+    }
+
+	if ( ! t_set ) {  var click_token = ( g_res && g_res.token ) ? g_res.token : '';
+		var search_token = ( g_res && g_res.search_token ) ? g_res.search_token: '';  if ( numberAdsReturned && click_token && search_token ) {
+			addToken( click_token, search_token );
+		} else if ( calledAFD && click_token && search_token ) {
+			addToken( click_token, search_token );
+		}
+	}
+}
+
+ function open_web( numberAdsReturned ) {
+			   if ( numberAdsReturned > 0 ) {
+        var elm_organic = document.getElementById('organic_ads_block');
+        if ( elm_organic ) {
+          elm_organic.style.display = "";
+        }
+      }
+}
+
+function addToken( click_token, search_token ) {  if ( ! t_set ) {
+	var allLinks = document.getElementsByTagName('a');
+
+  	for( var j=0; j < allLinks.length; j++ ){
+		if ( allLinks.item(j).className.match("kw") ) {
+			allLinks.item(j).setAttribute('href', allLinks.item(j).href+"&click_token="+click_token+"&search_token="+search_token);
+		}
+  	}
+
+    if ( document.getElementById('searchbox_action') && search_token ) {
+        document.getElementById('click_token').value = click_token;
+        document.getElementById('search_token').value = search_token;
+    }
+    }
+	t_set = true;
+}
+    
+    var flagsloaded = false;
+
+  function loadFlags () {
+	  if ( !flagsloaded ) {
+	  	var listel = document.getElementById( "dropdownflag" );   listel.options[0].style.background =  "url('http://cdn.dsultra.com/images/en.png') no-repeat right";  listel.options[1].style.background =  "url('http://cdn.dsultra.com/images/es.png') no-repeat right";  listel.options[2].style.background =  "url('http://cdn.dsultra.com/images/fr.png') no-repeat right";  listel.options[3].style.background =  "url('http://cdn.dsultra.com/images/zh.png') no-repeat right";  listel.options[4].style.background =  "url('http://cdn.dsultra.com/images/de.png') no-repeat right";  listel.options[5].style.background =  "url('http://cdn.dsultra.com/images/pt.png') no-repeat right";  listel.options[6].style.background =  "url('http://cdn.dsultra.com/images/ja.png') no-repeat right";  listel.options[7].style.background =  "url('http://cdn.dsultra.com/images/nl.png') no-repeat right";  listel.options[8].style.background =  "url('http://cdn.dsultra.com/images/it.png') no-repeat right";  listel.options[9].style.background =  "url('http://cdn.dsultra.com/images/ko.png') no-repeat right";  flagsloaded = true;
+	  }
+  }  function addEvent(obj, evType, fn) { 
+		if (obj.addEventListener){ 
+			obj.addEventListener(evType, fn, false); 
+			return true; 
+		} else if (obj.attachEvent){ 
+			var r = obj.attachEvent("on"+evType, fn); 
+			return r; 
+		} else { 
+			return false; 
+		} 
+	}  function addOToken( elm ) {
+  var allLinks = document.getElementsByTagName('a');
+    for( var j=0; j < allLinks.length; j++ ){
+        if ( allLinks.item(j).className.match("kw") ) {
+            allLinks.item(j).setAttribute('href', allLinks.item(j).href+"&ot="+elm);
+        }
+    }
+
+    if ( document.getElementById( 'searchbox_action' ) ) {
+        var ot_elm = document.createElement( 'INPUT' );
+        ot_elm.value = elm;
+        ot_elm.type= 'hidden';
+        ot_elm.name = 'ot';
+        ot_elm.id = 'ot';
+        document.getElementById('searchbox_action').getElementsByTagName('DIV')[0].appendChild( ot_elm );
+    }
+}
+  </script> <script type="text/javascript">
+      
+          calledAFD = true;
+          var calledJS = callJS();
+          if( calledJS ) ticker();
+      
+      </script> 
+
+    
+        <link rel="stylesheet" href="http://cdn.dsultra.com/css/0/landing/en.css" type="text/css">
+        
+        
+        <link rel="stylesheet" href="http://cdn.dsultra.com/css/782/landing/en.css" type="text/css">
+        
+       <!-- BOF custom css -->
+<style type="text/css">
+
+	         #content .google .adtitle a { font-size: 16px }    #content .google .addesc { font-size: 11px }    #content .google .adurl a { font-size: 12px }  
+	         #content .secondtier .adtitle a { font-size: 16px }    #content .secondtier .addesc { font-size: 11px }    #content .secondtier .adurl a { font-size: 12px }  
+	         #content .organic .adtitle a { font-size: 16px }    #content .organic .addesc { font-size: 11px }    #content .organic .adurl a { font-size: 12px }  
+</style>
+<!-- EOF custom css -->    
+</head>
+
+<body onunload="exitPop();" class='generic'>
+<div id="container">
+	<div class="container_wrap">
+
+<!-- BOF Header -->
+	<div id="header">  <div id="header_wrap">
+	<div id="header_title">   <h1 id="domainname"> Sufiradio.com </h1>
+		<p id="tagline">       Information you need    <p>  </div>
+
+	<div id="header_links">  <div class="links_wrap">  <div class="dropdown"> <form action="/" method="POST" name="lang_selection" id="lang_dropdown">
+		<div class="lang_dropdown_wrap">
+			<input type="hidden" name="epl" value="cE95NNh8k8G6uWjB9YG9LBAXTmuBhMIpkrv4H8iwq6qBvMdV07VJRiBbcGmdOASiKmiUfohoIY2ZiwxGHKfDzlcy77aNYGWi5rDEOiFIx7yTEY4ydAUWU24IF0epzMKwWEgn7ppPMVmsRJFp2BlBCpa0vji4MmUOBcIopwaDY9zluKUkRqhK36_Q4xwLR6zG5tNbPqGg2X7G1nj_Ho9TJUfmpuQsigA-Dk7QGUQcSE-O7CZiCsvobIdPLtxLR3JeCp9dd_LOUmO1vXohmWLlW3dDUnayOAVAAyD11DxpekrTqATBEDSmkZFMTWBPRainNo0mRiM99RQmk4mpEmbqADDg3v-_AADw_wEAAECA2xYAAOLCaS1ZUyZZQTE2aFpCWAEAAPA">
+			<input type="hidden" name="debug" value="0">
+			<select id="dropdownflag" name="dropdown_lang" onchange="this.form.submit()" onclick="loadFlags();">  <option value="en" selected> English </option>  <option value="es" > Español </option>  <option value="fr" > Français </option>  <option value="zh" > 中文 </option>  <option value="de" > Deutsch </option>  <option value="pt" > Português </option>  <option value="ja" > 日本語 </option>  <option value="nl" > Nederlands </option>  <option value="it" > Italiano </option>  <option value="ko" > 한국어 </option>  </select>
+		</div>
+	</form> </div>   <p id="date"> January 28, 2011       </p>  </div>   <p id="links">    </p>  </div>
+	<div class="clear">&nbsp;</div>
+</div>  <div class="top_break"></div>    </div>
+<!-- EOF Header -->
+
+<!-- BOF Main -->
+	<div id="main">
+	    <div class="main_wrap">
+
+<!-- BOF Sidebar -->
+		<div id="sidebar">
+		    <div class="sidebar_wrap">   <div class="poplinks">
+    <ul class="cat_resources">  <li class='keywords_header'><h3>Related Searches</h3></li>                <li class="kwl_1">                              <a href='/?epl=gMKZZDxRQNCt2wgNsxzzo8h7sHdCQuEUyV383xqbvi-xUiZn25vdK20alk6uZOxf1MSjUetElYeIElZG3dDcDIbcY9ITluKYRpr9hm4twTMkGJtIJQTrIEIy21WsVK4FGZnD2qzmrrciXSSeZYIvBGEXzwS0bBcZiSSCfrckny0l1rx4TlNnnXx4cmyy9qMoM84zoFXqMU4kSeFxGeSYFZhfxljlKFrdL9xu1K56IKCHSuhy0rvMkcBvKcS15HzIimpBJqVkgQAiHIuLFyJNtghlcl-jWl5zRg6JsCGCIHxDMSztW-NVaZrqKeYucBeI6HZGmgYNiCbCqEFPGZUAgIYGoNGIempPhaYm09CmHupRo56YNP3UUzXACgEwoN7_vwAA8P8BAABAgFsaAADyHuydWVMmWUExNmhaQpIBAADw&amp;query=download%20full%20movie' onclick='doPop=0;' class='kw '>download full movie</a>   </li>             <li class="kwl_2">                              <a href='/?epl=YKLgwkqIDpebgAUmhP7eLijpe5OGhMIpkrv4Szxo5SXUc2iAZGekZNMGsYI-0JkLpOVoUDpR6SGqCSujbmgs5kLsMe2JWudLI61-M6-V4BmSi02sJQTrIEIS21WkFKYFGIlDuZmcm9qKdJF4lcm1EITZjAlo2C4wEknE_G6JHteaWNNmnIZOOvjw4NhU60fVzDjPgEbpv5lIksLzy-CGVGB5xNjqXbgaXn7aXXvNA4E8N4YeW4I4FEZLBiAjBgUdzci0JC6KnsRXEpJKhrQKiGaT8gyvKMEcl5W4IXU6VBCdcCK1mMZrgmuZLKBiDwfuSkR028KEoQHR1IRNtYmeMioBAA0NgNA04TEEpp5o06hNQT8Fmn7qqRrCCgEwoN7_vwAA8P8BAABAgFsaAAAlfW_SWVMmWUExNmhaQpIBAADw&amp;query=online%20stock%20trading' onclick='doPop=0;' class='kw '>online stock trading</a>   </li>             <li class="kwl_3">                              <a href='/?epl=b0PQf7PXGA40hKtt85J-bgCZnMWGhMIpkrv40wNceoJyDS5eSGeI2LiDOBE7xLAukJmjQelEpYeoJqyMuqGxmAuxx7Qnap0vjbT6zbxWgmdILjaxlhCsgwhJbFeRUpgWYCQO5WZybmor0kXiVSbXQhBmMyagYbvASCQR87slelxrYk2bcRo66eDDg2NTrR9VM-M8Axql_2YiSQp_yyAHKTA9YqpyNho-1103uy56IJjHlrHLFEbbRlxa0KapAZZ6T8S1IDaDntAJ4pxEoBiSLaZGRgins-i4KCGHSGqQeDC5gY-t2uJw4rOi71XMWSCvRGSvVBKGBkRTEzbVJnrKqAQAZGgAmvTUpGcqRNOYaNMoT9SYTJp-6qkawgoBMKDe_78AAPD_AQAAQIBbGgAAIJOz2FlTJllBMTZoWkKRAQAA8A&amp;query=stock%20trading' onclick='doPop=0;' class='kw '>stock trading</a>   </li>             <li class="kwl_4">                              <a href='/?epl=uj5cVeLSDGRNaStFj5my0Ug76qpDQuEUyV383xqbvi-xUiZn25vdK20alk6uZOxf1MSjUetElYeIElZG3dDcDIbcY9ITluKYRpr9hm4twTMkGJtIJQTrIEIy21WsVK4FGZnD2qzmrrciXSSeZYIvBGEXzwS0bBcZiSSCfrckny0l1rx4TlNnnXx4cmyy9qMoM84zoFX2MU4kSeH1hYADdnh-A1UHJ4rK07dr1qkJAprmjHyW5tqSqjdCkRx8A0kipEXZE1cxxsnAAW0GGG1kNSgWFUsSqG0kDBwS40KEi48h2fvGttQipU2-d_egBepORPIqZZoGDYgmwqhBTxmVAIB6oAHqaWoy9FRoavLU0KZRG1HPlH5K_NRTNcAKATCg3v-_AADw_wEAAECAWxoAANKOuupZUyZZQTE2aFpCkgEAAPA&amp;query=direct%20tv' onclick='doPop=0;' class='kw '>direct tv</a>   </li>             <li class="kwl_5">                              <a href='/?epl=kah7kiaDsMA3F8dK2w7bwwAKstVYSCicIrmLv6WosGwB5cEwa51YG2PBW45YIob3CzVzNCidqPQQ1YSVUTc0FnMh9pj2RK3zpZFWv5nXSvAMycUm1hKCdRAhie0qUgrTAozEodxMzk1tRbpIvMrkWgjCbMYENGwXGIkkYn63RI9rTaxpM05DJx18eHBsqvWjamacZ0Cj2G8mkqTw-BByPEHzF6gKPOEoZPjtZmU2YVDTjNCjlMu-0tzYpWLUKtXBROWakCaMjPWA7sk435wuykXuDHqN0C4mH3IMnB0gZHqO6dUbb0uLpnXJiqXB1i6uOzN6lXnC0IBoasKm2kRPGZUAoKkxkKmnIFM_ZU_VoKnJ9ESbeuqRKb2JJk1P_VQNwwoBMKDe_78AAPD_AQAAQIBbGgAAFGSrsVlTJllBMTZoWkKRAQAA8A&amp;query=radio' onclick='doPop=0;' class='kw '>radio</a>   </li>             <li class="kwl_6">                              <a href='/?epl=14lP09fpvyjE_2doVQ5QYtInjoMgoXCK5C7-1qJe3uAiAYKtOWO2DhzIGG_E6-oCgTkalE5UeohqwsqoGxqLuRB7THui1vnSSKvfzGsleIbkYhNrCcE6iJDEdhUphWkBRuJQbibnprYiXSReZXItBGE2YwIatguMRBIxv1uix7Um1rQZp6GTDj48ODbV-lE1M84zoFHybyaSpPD8MsBhDqsuMbeLFGTDz18TvR89EMxDZezyrJjTo3oVUzNvHBDBnDUkLmpQkkUk26pFVjBAWAtayggfAS3fNOCQ2CXEaF-XRhaU69wu1Z7lNNatMcc7VRWR_Z4wYWhANDVhU22ip4xKAEDT0ABNU5OneCoEpp5o08hETY-0qenpqRrCCgEwoN7_vwAA8P8BAABAgFsaAADpE8dBWVMmWUExNmhaQpIBAADw&amp;query=satellite%20tv' onclick='doPop=0;' class='kw '>satellite tv</a>   </li>             <li class="kwl_7">                              <a href='/?epl=cZkvp0fcEVM__pXD0G7GtCAX0ewfEgqnSO7iL--ICy-hnkMDjHVGSjZtQBTzYca5QJocjUonKj1ElLAyyobmZjDkHtOesPTGNNLqNnNrCZ4hwdREKiFYBxGS2a5ipXItyEgcys3k2PVWpIvEs0zwhSDs3pmAlusiI5FEzM-W6LOlxJr3xmnqpJMPD05Ntn4UZcZ5BrSKPr6JJCk8fw1uSAWWE8ZWz8JdeflrZ-3FHwjosTP0udLC1bzG4GIB37BxD0TeabAcqBi1SebaohihiVgvJUFIRpgqolUlbgglB4o4YzgU21zjN86lqcZQsYdDwYBFRLerTBgaEE2ETTXoKaMSADT10DRATG3KmCIEeuppatOoTU3aU6Dp6akawgoBMKDe_78AAPD_AQAAQIBbGgAAuYhm_1lTJllBMTZoWkKSAQAA8A&amp;query=listen%20to%20music%20online' onclick='doPop=0;' class='kw '>listen to music online</a>   </li>             <li class="kwl_8">                              <a href='/?epl=116s-TJlz7L2qCyRIfCqL2AFI5IQEgqnSO7iL_OISy-hnkMDjHVGSjZtQBTzYb66QFqmY9KrLE9VXZwddkNjMRdiKdK-qHW-NPHqN_NaC9IjcrGhOlLQKBAV8VGjieFpgIk4lN_Juac1KkoQrUiupSjOZlzAw7aBicQq5vSO5HGtIZM24zRT0sH0Do5dtU6xGkmSHvAm9puhitjdLoMcUoHphMHVs-FuePlpZ-NrHgjksWPscaVoobiRsTPIPWDhRkgo4k3V9hxIwEScVjI1DDYoJjIdIQnMtKpEDqGvA0WcLxyK7dH2pv0tU51QsWeVi3dFZMcrDEMDRFMTNmWip5hKANDUQ9MA9UhPeaKnQjQmaNOoTU3aU6Dp6akawgoBMKDe_78AAPD_AQAAQIBbGgAAKxiRhFlTJllBMTZoWkKSAQAA8A&amp;query=internet%20tv' onclick='doPop=0;' class='kw '>internet tv</a>   </li>             <li class="kwl_9">                              <a href='/?epl=GtELONMfLbDf4g63chT-fWRmHXMhoXCK5C7-b41N35dYKZOz7c3ulTYNSydXMvYvauLRqHWiykNECSujbmhuBkPuMekJS3FMI81-Q7eW4BkSjE2kEoJ1ECGZ7SpWKteCjMxhbVZz11uRLhLPMsEXgrCLZwJatouMRBJBv1uSz5YSa148p6mzTj48OTZZ-1GUGecZ0Cr7GCeSpPD6NcDxFFpOmKrcCUch-0s3K7sHAnsmDZ2OMFm4JdOAwQMeNYK41rIB4EaqNFs8scwqB4dFIVlm-oXo0E0sPuCQOXaYoZfjdx7la2kpQWpTlF_VXKsWfomIXiOkadCAaCKMGvSUUQkAaNAAyJRNtU0RaPLUU9OYpmZKP6GnNM1TNcAKATCg3v-_AADw_wEAAECA2xkAADKzjrlZUyZZQTE2aFpCkwEAAPA&amp;query=listen%20to%20music' onclick='doPop=0;' class='kw '>listen to music</a>   </li>             <li class="kwl_10">                              <a href='/?epl=Z41S4FObrPV5VnR-wF6Gg4A98npPSCicIrmLP0HENQnKNTC8WGeI3GEDKQN2gF9dICxHg9KJSg9RTVgZdUNjMRdij2lP1DpfGmn1m3mtBM-QXGxiLSFYBxGS2K4ipTAtwEgcys3k3NRWpIvEq0yuhSDMZkxAw3aBkUgi5ndL9LjWxJo24zR00sGHB8emWj-qZsZ5BjTK_s1EkhSeXwY4SMHVJeZWzqLZ8fLTzd6rPxDMYyl2WiPM4YTBCZn0QTggk1rERCP2BnUipRhAGlaceRnEp5SMOFAkr0rAIfLbQIhzviHJKJ3bMrbnWN9TrsuBvEBkv2tMGBoQTU3YVJvoKaMSAFAPDaCpJ5qMHkNgaqY29YhGDZiafuqpGsIKATCg3v-_AADw_wEAAECA2xoAAHvk9Z5ZUyZZQTE2aFpCkwEAAPA&amp;query=satellite%20phone' onclick='doPop=0;' class='kw '>satellite phone</a>   </li>  </ul>
+  </div>      <p class="text_sidebar">  </p>        </div>
+		</div>
+<!-- EOF Sidebar -->
+
+<!-- BOF Keywords -->
+		<div id="content">
+		    <div class="content_wrap"> <a class="kw" onclick="doPop=0;" href='/?epl=KROlEkULvIl0--AMxmw1j0Ckx-wCEgqnSO7if1AJdwaVpcmEYyyYd8CQzewTRBBZ9fxEkjwIhmKhmskJSldbQNpdy1lE5jJDM1KuzEWMH026NR9c4tuxZwNLsoaMpVDoTQmXJKwgQaCZmB2sjCGqxVkXXquQkWICwngeB9ZeuPSQx4hXIHWoXwHHe6BdmI1bj1LTgUJNeB52r5f7ZAWj9UqUljppdYWyk8EKApqjpKKGliBEXjqgYRSSVw3Rx5rQ2fKjYdWYXfdXLihwJZ3cAKPusXQC0ABIsKlmQqYSaBox0iaYJpqapv6p7Kka1FNPDUxDND01jaCRpxpm6gAwoN7_vwAA8P8BAABAgFsWAAAiPWYXWVMmWUExNmhaQlQBAADw&query=botsearch09' style="display: none">download full movie</a>  <div class="search"> <div class="search_box">
+  <form id="searchbox_action" action="/" method="POST" onSubmit="doPop = 0;" >
+    <div>
+    <input type="hidden" name="epl" value="VsWfoPUOUk8ZFX84hGNwOGXRlN-QUDhFchd_KpkMshBNRLpes1rP0KC2mHGW-4MxKSBnyI-ZHJgVYC0xMsT38goJlDJeNLmGZ5jYl9GIwCC3kdj02BZZZATJLtugTpqtYkSGKxJx2ApBdb4od2MGFxh4zdD0Iv5LIcRepetGfDeyvKGGUo1tBnn0pkM5CY0joORYfeSqWuzh-R2Mj9qbO48Jn3Y1Ucy2p9HrmY_zhxJiqwPRwySpxFWlPCh0NPfQEt0mGcEn-OLhmCGXDamsGSLdyRfSrXpbWt1ntwXpq_rm4pAUTXouoQGAQJhggqYSAKA8UA-ZepQAP1WDRj2NaHoy0jRNZhKYKmHLCgEw4N7_vwAA8P8BAABAgNsXAABl0ZTfWVMmWUExNmhaQnoBAADw">
+    <input type="hidden" name="debug" value="0">
+    <input type="hidden" name="search_token" id="search_token" value="">
+    <input type="hidden" name="click_token" id="click_token" value="">  <input type="text" name="query" class="text" value="">  <div class="submit_wrap">
+    	<input type="submit" value="Search" class="submit">
+		</div>  </div>
+  </form>
+</div> </div>     <!-- BOF popmain -->
+    <div class="popmain">   <ul class="cat_popular">   <li class="header">Related Searches</li>   <li> <ul id='popmain_kw_0'>                   <li class="kwl_1">                              <a href='/?epl=vP-UTQ-1WOIAggW-VVan_2aKq4UhoXCK5C7-0AWxsR_KNTC0JGfeW8MGJONteOEu1NRRUokKD1ElrIzSSG4GQ-5B54m74lgyza6p2zfBMyYYm2gnBOtghGS2K4qWyidjhRnLId3oaHuLi8S7oeALQXbBMwEt20VmMomon57g812JRS-eSyyVJ9-dHJtu-1EVGukZ0Cz4WBNpUndcBjmewtpdTFUOE41GFrfZrFIrCOiZEXyUr-nUHGv1JKJDYI7gMNNYNBlQXBboYrBeEiCWFCFg8pXUj5UQOWSGG2YQDLfziEVbpxRTmqRq1XI6sBeI8FXKNA0ATU3CTDVoMioBAA0NQCNTTO0xBJmGNvUIRI-gp37qqRrCCgEwoN7_vwAA8P8BAABAgFsaAAAzxdXCWVMmWUExNmhaQpEBAADw&amp;query=download%20full%20movie' onclick='doPop=0;' class='kw '>download full movie</a>   </li>               <li class="kwl_2">                              <a href='/?epl=W159WQI2JBDOqazOkVO3IKAwx2kICYVTJHfxlxC09H2o59DwEp2JkU0b0ATsAEtdIExHSSUqPESVsDJKI7kZDLkHnSfuimPJNLumbt8Ez5hgbKKdEKyDEZLZrihaKp-MFWYsh3Sjo-0tLhLvhoIvBNkFzwS0bBeZySSifnqCz3clFr14LrFUnnx3cmy67UdVaKRnQLPsY02kSd31y5AjKjAdYnD1UOHuePnrVnGhFQTzVBm7TCnat-Z1FwRCNBho8LcqIlhnKsgIloNxZeNKiBzEi-FtzRh0XFQih0zpMAFh-YYgW7W9Kb5nongVexZwlYjsOJ00DQBNTcJMNWgyKgEA9QAAUxnhpyJEY2po00iPRJug6empGsIKATCg3v-_AADw_wEAAECAWxoAAApznIZZUyZZQTE2aFpCkgEAAPA&amp;query=online%20stock%20trading' onclick='doPop=0;' class='kw '>online stock trading</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_3">                              <a href='/?epl=-Su1aSjFGk8OZvhuylprm7xTCehDQuEUyV385QNU-T6kMSw4WIlihGkRIMVkmDIfzNRRUokKD1ElrIzSSG4GQ-5B54m74lgyza6p2zfBMyYYm2gnBOtghGS2K4qWyidjhRnLId3oaHuLi8S7oeALQXbBMwEt20VmMomon57g812JRS-eSyyVJ9-dHJtu-1EVGukZ0Cz7WBNpUnf9IuCIAjh_oFsaLJi9V3562XtmwUAmG0OPK2R3OafYLBBavClwFcREnsBjU64ixYQjUzaC5wAJzSajiw6bo6oSOIZOBgo4pSP4Vkxf-5EtS31O4HaBu8yMfldK0wDQ1CTMVIMmoxIA0KABSEYTG0M0poY2DfUogKnpp_qpGsIKATCg3v-_AADw_wEAAECAWxoAAO9UAvpZUyZZQTE2aFpCkQEAAPA&amp;query=stock%20trading' onclick='doPop=0;' class='kw '>stock trading</a>   </li>               <li class="kwl_4">                              <a href='/?epl=12Nf6RUDs_QmSqzWRp3EPwDJOhwNEgqnSO7iH0PEledDPYcGONYZIjZtECekg4xzgcwcJZWo9BBVwsqojMRiLsQe9J6w630l0-iZeW0TPGNyqYn0hGAdjJDEdkWRpvDJWCHGcCg3OZm2xUXi2VCuhSCz3JiAhusCM5lEzC9P9NiuxKL2xiU0tQdfHpyabPpRFRrpGdBo8DcTaVJ5fA1wkALLIcaqBxvunstfN9sKrSCYx5ahyxW226TNiAxIKvciReditGADB8IEr80CVCwkGhVMxbG-JIXRtGoMHEKlAwXEyzcU2arvTfSeqUZYsXeBuxIR3dZJ05CR0dQkzFRPaDIqAQD1AEAmMZopQjRtmmjTKI-amgmafuqpGsIKATCg3v-_AADw_wEAAECAWxoAAEjW4WhZUyZZQTE2aFpCkQEAAPA&amp;query=direct%20tv' onclick='doPop=0;' class='kw '>direct tv</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_5">                              <a href='/?epl=Vjep4NydLbcjnYQ8kP0T5aYy9zGQUDhFchf_CAMufR_qOTS8kM4QsWkDOCEdZNQFMnWUVKLCQ1QJK6M0kpvBkHvQeeKuOJZMs2vq9k3wjAnGJtoJwToYIZntiqKl8slYYcZySDc62t7iIvFuKPhCkF3wTEDLdpGZTCLqpyf4fFdi0YvnEkvlyXcnx6bbflSFRnoGNMs-1kSa1F2_BjhIgekwxqqHCnfP5a9btUIrCOapMnaZEuVNGugKcq9GKmDNkFkILAdlNhCWkWdqpEsXXESgGL9nBU2LRuCQWDrEgPPSDcEm1_kN3XsmSq9iL8cr1xWR3dJJ0wDQ1CTMVIMmoxIA0AAAaVOYniIEbWpo00iPoo2g6empGsIKATCg3v-_AADw_wEAAECAWxoAAKYy9zFZUyZZQTE2aFpCkQEAAPA&amp;query=radio' onclick='doPop=0;' class='kw '>radio</a>   </li>               <li class="kwl_6">                              <a href='/?epl=IZ-l8CwCrY9OCkLGLwlsHECkBK4BCYVTJHfxlxC09H2o16HhUZ2JkU0bEIzpMKUukKmjpBIVHqJKWBmlkdwMhtyDzhN3xbFkml1Tt2-CZ0wwNtFOCNbBCMlsVxQtlU_GCjOWQ7rR0fYWF4l3Q8EXguyCZwJatovMZBJRPz3B57sSi148l1gqT747OTbd9qMqNNIzoFn2sSbSpO76NcARFZgOMbd6YeFsePnpZm-ZFQTyWIqdVqKcCXtLBM4AfE2CWgQEonfK9kWBEzczlEUYGaliU5LFlNocV5XAIfF0iAHz002kRuncJteWY5VPsTfHK9cVkf2uME0DQFOTMFMNmoxKAEA9NA0gRsGmQmBqaFOPjEIzoenpqRrCCgEwoN7_vwAA8P8BAABAgFsaAABESuAaWVMmWUExNmhaQpEBAADw&amp;query=satellite%20tv' onclick='doPop=0;' class='kw '>satellite tv</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_7">                              <a href='/?epl=0SOEvby2IRQQAqlOLd9plGA7GaIJCYVTJHfxf11Ih99DYgGilZTI7BEkSBizMN98ME9HSSUqPESVsDJKI7kZDLkHnSfuimPJNLumbt8Ez5hgbKKdEKyDEZLZrihaKp-MFWYsh3Sjo-0tLhLvhoIvBNkFzwS0bBeZySSifnqCz3clFr14LrFUnnx3cmy67UdVaKRnQLPkY02kSd31y3DDBC93QbZEVFSdd34aVnv4gsFMVYYuUytc6pWD7MAU1JomAs8FsHHpiWPBiMmlZqNJkVYhMFPGCCemOfrixsSzEMO9z0gmn6Px2uJ6NjpbeRGHsGBnRrcpTNMA0NQkzFSDJqMSANDQNEATTaPpKUJg6mlq08ioqY00mp76qRrCCgEwoN7_vwAA8P8BAABAgFsaAAC2kyGaWVMmWUExNmhaQpEBAADw&amp;query=listen%20to%20music%20online' onclick='doPop=0;' class='kw '>listen to music online</a>   </li>               <li class="kwl_8">                              <a href='/?epl=MUGmWacbJzhYZC76pt2MYECUGs4aJBROkdzFP7ag9vbB4IMDS3Omah03IBjyQcZdIFNHSSUqPESVsDJKI7kZDLkHnSfuimPJNLumbt8Ez5hgbKKdEKyDEZLZrihaKp-MFWYsh3Sjo-0tLhLvhoIvBNkFzwS0bBeZySSifnqCz3clFr14LrFUnnx3cmy67UdVaKRnQLPsY02kSd31a5CjGNa9xeAM4sajcPPX7saFZhDMc8vg5UmkP0h7TRgbpyROZOAWjEpgvPaabF_QADmIR0KSWhQgyzQaXW1G5JBYPsQgV7JT5GCt03rpXNNl2Qp1pupVEeHxCdM0ADQ1CTPVoMmoBABNPTQAgoZ4KgR6gjaNIPKIqenpqRrCCgEwoN7_vwAA8P8BAABAgNsZAABRajhrWVMmWUExNmhaQpEBAADw&amp;query=internet%20tv' onclick='doPop=0;' class='kw '>internet tv</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_9">                              <a href='/?epl=EWKlbq2F8tD-Y1eLLkzyhQC3RN1YSCicIrmLf3QBl6ShXAPDg3OGqB02gDHehjfuApk5SipR6SGqhJVRGYnFXIg96D1h1_tKptEz89omeMbkUhPpCcE6GCGJ7YoiTeGTsUKM4VBucjJti4vEs6FcC0FmuTEBDdcFZjKJmF-e6LFdiUXtjUtoag--PDg12fSjKjTSM6DR4G8m0qTy-BroIIV2dzFUOeBoebz8N8Op2AqCevAZ_DzJ1SfsYTWBjMKlQyRCEG5zsNEzTyIaUXMGPCg4oJjIc6QBm9aM0CEy3CADSvhNJEbfNSeZ1zTlU62ritWzIsLTGdM0ZGQ0NQkz1ROajEoA0NSDBlBP05SRp0I0bZpoTJNG2oSp6empGsIKATCg3v-_AADw_wEAAECAWxoAAG6JurFZUyZZQTE2aFpCkQEAAPA&amp;query=listen%20to%20music' onclick='doPop=0;' class='kw '>listen to music</a>   </li>               <li class="kwl_10">                              <a href='/?epl=vnFBBIfht91uYqshmlP09gCufFlASCicIrmLP8WAa-6hXAPDg3UmRnjYAMqQDZJygcwcJZWo9BBVwsqojMRiLsQe9J6w630l0-iZeW0TPGNyqYn0hGAdjJDEdkWRpvDJWCHGcCg3OZm2xUXi2VCuhSCz3JiAhusCM5lEzC9P9NiuxKL2xiU0tQdfHpyabPpRFRrpGdBo8DcTaVJ5fA1uRAU4jzFXOVg0my5_zewVvoKAHjtDn2t8ONxiDYaLKNBRfCKQqEUIhp4kgbk3NaymqfPbIDalZKQPiuiqhBtCZQMBzvmGIptr3I6yTcP6noIdDtwFIvqtMk1DRkZTkzBTPaHJqAQA1EMDUJuaKaOnQtCmnqY2jZqe0kyYmn7qqRrCCgEwoN7_vwAA8P8BAABAgNsaAABc-bKAWVMmWUExNmhaQpIBAADw&amp;query=satellite%20phone' onclick='doPop=0;' class='kw '>satellite phone</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_11">                              <a href='/?epl=NSMbSGSKg62d1Ib4xODaVTjgABKChMIpkrv4vy5oyXyo59AAic7EyKYNaAbsAL-6QKaOkkpUeIgqYWWURnIzGHIPOk_cFceSaXZN3b4JnjHB2EQ7IVgHIySzXVG0VD4ZK8xYDulGR9tbXCTeDQVfCLILnglo2S4yk0lE_fQEn-9KLHrxXGKpPPnu5Nh024-q0EjPgGaxx5pIk7rr1wBHVGC6i7nVg4Wz5fLXzd5SFQT02Il9Uoo5W63CJUNGMjNEBrCcxUCCXayCiBTicgNERuDRcsT3fFHjoi9wiIwdJCiO4URqs85tkm2aqIKKvRzIC0T2m840DQBNTcJMNWgyKgEAGgCgponpKUJg6kk29aiB9ASafuqpGsIKATCg3v-_AADw_wEAAECAWxoAAAccQEJZUyZZQTE2aFpCkQEAAPA&amp;query=iranian%20music' onclick='doPop=0;' class='kw '>iranian music</a>   </li>               <li class="kwl_12">                              <a href='/?epl=C_VOqi61hW3ie5mOz2ObK4CjZp9_SCicIrmLv3yAKc8HagwLDtaZGNWsAaSYDFPmAlE6SipR4SGqhJVRGsnNYMg96DxxVxxLptk1dfsmeMYEYxPthGAdjJDMdkXRUvlkrDBjOaQbHW1vcZF4NxR8IcgueCagZbvITCYR9dMTfL4rsejFc4ml8uS7k2PTbT-qQiM9A5rlHmsiTequXwYcEUHlD3OjBgt25eS3l72lRhDQY2foc40Ru1mpHtcIMoJX7DkQgW1uiAQFBxhHBelWwySyMsbwjJZSx1QlcAiVDBRvzjbwqWTjC-VLwwqHVMPAXSCi35XSNAA0NQkz1aDJqAQANGgAiJ5qk6dCNHrqiTaN9CgAmn7qqRrCCgEwoN7_vwAA8P8BAABAgFsaAABHzT7_WVMmWUExNmhaQpIBAADw&amp;query=cable%20tv' onclick='doPop=0;' class='kw '>cable tv</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_13">                              <a href='/?epl=IjGIi-LQbwgzMhCEqTNbEoCFBMUDEgqnSO7i30YUu4chz6EBViWSklEjlIvpMFt9MExHSSUqPESVsDJKI7kZDLkHnSfuimPJNLumbt8Ez5hgbKKdEKyDEZLZrihaKp-MFWYsh3Sjo-0tLhLvhoIvBNkFzwS0bBeZySSifnqCz3clFr14LrFUnnx3cmy67UdVaKRnQLPgY02kSd31y4BDCpgeQbc81HA2Zf1zq--RBYOY6hf7W2XMIbUpmpo3cw64YkTPPaWCCSMUhhRBiYOSFoGQ0OQY49dClmxtgWPodKAo_YQkq8FzbhffjqVGKOzlQF5mZr-rS9MA0NQkzFSDJqMSANDIADTpkSaeIgQmaIzaqEkDeuqn-qkawgoBMKDe_78AAPD_AQAAQIBbGgAALCQoHllTJllBMTZoWkKSAQAA8A&amp;query=christian%20music' onclick='doPop=0;' class='kw '>christian music</a>   </li>               <li class="kwl_14">                              <a href='/?epl=Ok7VIMmqPS37xE5imV16P9hfM2CChMIpkrv4RxeQjftQrUPDg3KGiE0bQBmvwxt3gTAdJZWo8BBVwsoojeRmMOQedJ64K44l0-yaun0TPGOCsYl2QrAORkhmu6JoqXwyVpixHNKNjra3uEi8Gwq-EGQXPBPQsl1kJpOI-ukJPt-VWPTiucRSefLdybHpth9VoZGeAc2SjzWRJnXXL4MOUmC7i6GqxYTL96z_bpOKrSCoZ9LgaUlUF3PS1gRBRYHIe25GQiIW1UJKILZ5IibnoAGTbKQMYzpgEysjdMgMO8yAMfwmUqPvmlOc1yThU6ytwFIiwlMp0zQANDUJM9WgyagEADRo0KBRTKanQjRtamjTNEHaNKGn5qkawgoBMKDe_78AAPD_AQAAQIBbGgAA-2sGTFlTJllBMTZoWkKSAQAA8A&amp;query=singapore%20hotel' onclick='doPop=0;' class='kw '>singapore hotel</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_15">                              <a href='/?epl=B_igfVxAMnkngb7fuL2w5rCuzAUECYVTJHfxjyyg-s6Q59CwQklUxagRIIzWoY37YJiOkkpUeIgqYWWURnIzGHIPOk_cFceSaXZN3b4JnjHB2EQ7IVgHIySzXVG0VD4ZK8xYDulGR9tbXCTeDQVfCLILnglo2S4yk0lE_fQEn-9KLHrxXGKpPPnu5Nh024-q0EjPgGapx5pIk7rrl0FHCdjOgqY84HB5X_XbDZ9TCwY04TJ4WVZRJs9BYm8GmIZTHD0G5yoRIcyAyQT5SD4YwbCkYjDGaVt1qTJCx8SuQwz4uivFarNN84pzumStwh4F9jIz_JQwTQNAU5MwUw2ajEoAQKPRAKhB9KZCNG2CxjRB2gh66qf6qRrCCgEwoN7_vwAA8P8BAABAgFsaAADrylxAWVMmWUExNmhaQpIBAADw&amp;query=psychic%20readings' onclick='doPop=0;' class='kw '>psychic readings</a>   </li>               <li class="kwl_16">                              <a href='/?epl=9Y36pJfouEEAroiMwcysIwANGxY7SCicIrmLv3wRl74P9RwaYKQzRGzaIMKYDlPqAmE6SipR4SGqhJVRGsnNYMg96DxxVxxLptk1dfsmeMYEYxPthGAdjJDMdkXRUvlkrDBjOaQbHW1vcZF4NxR8IcgueCagZbvITCYR9dMTfL4rsejFc4ml8uS7k2PTbT-qQiM9A5rlHmsiTequXwYcpMD0F2PVQ4W74-WvW7VCKwjmqTJ2mZLLWVtwtXimuSQritoCmBuYjMDQGCuVhdCcRyZFEhHC50A0LSqBQ-LpEOPNTzcUm1znd3TvmaiEir0ccJWI7JbCNA0ATU3CTDVoMioBAI1GAzRRP9VPph5D0KaGNo2Mok2g6empGsIKATCg3v-_AADw_wEAAECAWxoAABo2LHZZUyZZQTE2aFpCkgEAAPA&amp;query=satellite' onclick='doPop=0;' class='kw '>satellite</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_17">                              <a href='/?epl=og9vZXNhRGREXB0Ds_bAdcBb4hALJBROkdzFX7qIC-ZDPYcGGOsMEZs2iDFeh1fqAmE5SipR6SGqhJVRGYnFXIg96D1h1_tKptEz89omeMbkUhPpCcE6GCGJ7YoiTeGTsUKM4VBucjJti4vEs6FcC0FmuTEBDdcFZjKJmF-e6LFdiUXtjUtoag--PDg12fSjKjTSM6DR4G8m0qTy-DLgIAWmu5hbPVg4e7_8dbO30AqCeSzFTitR3pxb0lwIGyHmgJMeoFxaT2aGwRWbwwhIlkj1aFhGGNMmNK0qgUPk6SAjwhOOpEbr3KZpz1RfqNjLgbwSkf2uMU1DRkZTkzBTPaHJqAQAyDQAqCE9eioEpp5oU08TTdoEmn7qqRrCCgEwoN7_vwAA8P8BAABAgFsaAABviUMsWVMmWUExNmhaQpIBAADw&amp;query=free%20mp3%20downloads' onclick='doPop=0;' class='kw '>free mp3 downloads</a>   </li>               <li class="kwl_18">                              <a href='/?epl=l1cOX9QA9XzrJBhIiM9hkiCgOAKChMIpkrv4zwha-T7Uc2iAZGekZNMGVEEd6MwFMnOUVKLSQ1QJK6MyEou5EHvQe8Ku95VMo2fmtU3wjMmlJtITgnUwQhLbFUWawidjhRjDodzkZNoWF4lnQ7kWgsxyYwIargvMZBIxvzzRY7sSi9obl9DUHnx5cGqy6UdVaKRnQKPB30ykSeXxNcAhFVgeMbd6qOHsuvxzq2-RFQTx1DB02Mp3oTBaEhDfgINOWoyBWW3cEMmCwQhU1OS3GJAooTlhmboly2UncEilDhVEJxyK7c3XJmbH0uKhYu8CdyUi-m0rTUNGRlOTMFM9ocmoBADUIwMgjUbTpkI0JmjTUI9CA5p-6qkawgoBMKDe_78AAPD_AQAAQIBbGgAABBRHQFlTJllBMTZoWkKRAQAA8A&amp;query=music%20cd' onclick='doPop=0;' class='kw '>music cd</a>   </li>            <li class='clearRow' style='width:100%'>&nbsp;</li>       <li class="kwl_19">                              <a href='/?epl=TRU1_zNxMq9_l9o746tatIAjaFIXJBROkdzFf0bI5cpQz6EBSjpDxKYN5AvWgZ27QJiOkkpUeIgqYWWURnIzGHIPOk_cFceSaXZN3b4JnjHB2EQ7IVgHIySzXVG0VD4ZK8xYDulGR9tbXCTeDQVfCLILnglo2S4yk0lE_fQEn-9KLHrxXGKpPPnu5Nh024-q0EjPgGahx5pIk7rrlyEHKbA9YnD1UOFu_vLXreJCKwjmqTH4mJLU30g2KxKTEsYeXGutRZVFEEgBkM8hCBcdPDRRMEMYPwxNi07kELh1gCHdFs6kJtf6Te09E3WhYk8H9kpEeJy-NA0ATU3CTDVoMioBAE0DQKM21TPlKUJgamhME6QBmn7qqRrCCgEwoN7_vwAA8P8BAABAgFsaAACOoEldWVMmWUExNmhaQpIBAADw&amp;query=tv' onclick='doPop=0;' class='kw '>tv</a>   </li>               <li class="kwl_20">                              <a href='/?epl=BKJ-yLcuL3EZOkfuhsVKGwBLDdQ-SCicIrmL_2xRLt-HsBEQsiiR2SNIqBduhDvzwUwdJZWo8BBVwsoojeRmMOQedJ64K44l0-yaun0TPGOCsYl2QrAORkhmu6JoqXwyVpixHNKNjra3uEi8Gwq-EGQXPBPQsl1kJpOI-ukJPt-VWPTiucRSefLdybHpth9VoZGeAc2yjzWRJnXXL8INE7y8BdnCoiLWeuefYbVHFgxiqjB0mJrh8qSDMiBt5gnDDDAS2VsNmogFT0CADgZbipQjKd_4Fhk5OnFjXouYKLwryQrCM14X1XFRKeWxOHCXmdFt-tI0ADQ1CTPVoMmoBADUQwPQ1BPqaaZCYGpo09BI8jSh6af6qRrCCgEwoN7_vwAA8P8BAABAgNsaAACWGqh9WVMmWUExNmhaQpIBAADw&amp;query=dish%20network' onclick='doPop=0;' class='kw '>dish network</a>   </li>             <div class="clear">&nbsp;</div>  </ul> </li>
+      </ul>  <div class="clear">&nbsp;</div>
+    </div>
+
+    <div class="clear">&nbsp;</div>
+<!-- EOF popmain -->    </div>
+		</div>
+<!-- EOF Keywords -->
+		<div class="clear">&nbsp;</div>
+
+	    </div>
+	</div>
+<!-- EOF Main -->
+
+<!-- BOF Footer -->  <div id="footer">    <div id="popbottom"> 
+	<span class="txt_related">Related Searches: </span>  <a href='/?epl=FKkKvnSi6tfxUelfkqhk9vhaH4OFhMIpkrv4vw-0-DKUW2hwac6MgsSmHVCM2LCPu0CYfhBKVHmIKBErUhoInjFHPaxtjwtcszWIjPWZwnHR3ZVMcIzNoxJyVd2DpMVaj1JmC2fE3N14yRUX9vHszQTHEBSxNsJFswtDIomg2yzJ2015NbHOIXXSY_ZOjk23vVRlvnkjLlrqpnk0gfccl4EOqMB2wuTKObQ0Xnjd7pwWGYJ5bgleToK1yTh5ASOgKSIQygj0tUNzSgEBgTN6sVDQYuRYObjSARqu-UKHwLEBxouxDb1W1pU-ls40lauYqwArEOHzCROGBlBT9DQCyKgEANRDPYCmUU95anoqRKOBRo-MmrTJpOnpqRrCCgEwoN7_vwAA8P8BAABAgFsaAABf62OwWVMmWUExNmhaQpYBAADw&amp;query=iranian%20music' onclick='doPop=0;' class='kw '>iranian music</a>&nbsp;|&nbsp;   </>                                               <a href='/?epl=kZK4_lDCKpyOS6ZXTDKuYcBi0_wSEgqnSO7i77aoppfBYAOBLTozLJabNygYkvBKXSBuUqRWWZ6qWkiTGE7kzhzEiFvbYwPbfC8yZX3Gbmx0SE8oN6aG6qSgWUjUPGmNKnbXgIfMIS1pssXGJejaUG5MURLjV0B5tXFMZhX0myf5sytkFON5xFJ67uLJqcu-NGahRGkJlJf74VBRIj6_yyBHZHB6YXAGId69b_6abJwWGYJ57Bh7TFuq7jWikYWBDmw9oCmAhkZIsYdIIt2skm6CiopNyMjCEIqOjbrIIbAkwKhXshPrxXW9a95zUbDMwQrkmYjsOJ00DQ0y1CQ9DQFiKgEADQ1AZNSbtDFEY5pojPSkSY80mn7qqRrCCgEwoN7_vwAA8P8BAABAgFsaAAAWm-aXWVMmWUExNmhaQpYBAADw&amp;query=cable%20tv' onclick='doPop=0;' class='kw '>cable tv</a>&nbsp;|&nbsp;   </>                                               <a href='/?epl=BNSasaKEBH3R_65F8zeStwCquwAQSCicIrmLv3yASi9DnELDCysRSYSLGAHGgBvysD6YNSlSqyxPVS2kSQwncmcOYsSt7bGBbb4XmbI-Yzc2OqQnlBtTQ3VS0Cwkap60RhW7a8BD5pCWNNli4xJ0bSg3piiJ8SugvNo4JrMK-s2T_NkVMorxPGIpPXfx5NRlXxqzUKK0BMrL_XCoKBGf34eQIwqWDkG4OAd2x8pfNxunR8ZgJptipzVGy4ZGjYMQGCEYXxsgigAbBOpYXC5gJNbMIqmxMqNgSY_RUVWJHDNlw8SDZSP4GK3t_dx7lvpeWc4CrszMjtdJ09AgQ03S0xAgphIAUA9oQD3JaJoxRGOaaPRIj4QJmp76qRrCCgEwoN7_vwAA8P8BAABAgFsaAABUdwEgWVMmWUExNmhaQpYBAADw&amp;query=christian%20music' onclick='doPop=0;' class='kw '>christian music</a>&nbsp;|&nbsp;   </>                                               <a href='/?epl=eUFW8KKBRiWuCdz5W2ULnKAMmqEHCYVTJHfxd1sU28uQx-DA1iQigdVoJZREdHjjPpgGU4SusjxVdCFNYjiRO3MQI2xtjw1cs73IlPUZu7HR4Z1QbkwN0ZOCViFR82Q1orGzBjxkDq-85IoNS5C1odyYoiTGr4DyauOYzCroNk_yZ9OQUYznkUrpOXsnpy7bXqxCiV4JlJb8w6GixHvOPwQdUND2AuXyHlacz_y1u3N6ZAxmumPw8SyWPtak6MHAnIhWEpkMFRw9g1EqZgjgK3nuQAqKBeP3dKAhmy50jIwOEu0bHcFa45ripeIznMVKexRQZWb4fMKEoQHUJD2NmCCmEgDQAAD1iKAfQzQmaIzapEmPTJqe-qkawgoBMKDe_78AAPD_AQAAQIBbGgAAyqAZellTJllBMTZoWkKWAQAA8A&amp;query=singapore%20hotel' onclick='doPop=0;' class='kw '>singapore hotel</a>&nbsp;|&nbsp;   </>                                               <a href='/?epl=tJkPdPd1Usw7pmRMMZgbBjL6r_mQUDhFchf_Nw9a-hnqLThAojOjIrFpA5IBO0hYFwiLKUJXWZ4qupAmMZzInTmIEba2xwau2V5kyvqM3djo8E4oN6aG6ElBq5CoebIa0dhZAx4yh1decsWGJcjaUG5MURLjV0B5tXFMZhV0myf5s2nIKMbzSKX0nL2TU5dtL1ahRK8ESgv-4VBR4j3nlwGOqMB0wlj1HlrdL7_tblvLDAE998Q-KcEcbzVysdhIhNqaGwUnhfWghZMhQTIPgF6MRUwJyYkwdFDHRV_gEFk6yCAJw4nUpp1XYpWONELFXo5Xrisiu6UxYWgANUlPIyaIqQQATT00DdDUpoamp0KQp4lGj0yN9FOg6empGsIKATCg3v-_AADw_wEAAECAWxoAADL6r_lZUyZZQTE2aFpClgEAAPA&amp;query=psychic%20readings' onclick='doPop=0;' class='kw '>psychic readings</a>&nbsp;|&nbsp;   </>                                               <a href='/?epl=Jq2_Jh3Xh0BbPyEi9ApVsTXR7RyQUDhFchf_lkW1fQyBDQ9rUSKSWI5UQk3IB1fug3GvSGiiykNEE1ZG4UjuzEEqYmt7XOCa7Umm1WfqxkWHd0K5MTWRnhCsCiM0z2pFmjpbwMNyeO2SKy5sJFobyo0hyDB-BLSri2MyiaDbPMmfTROLYjyXVErP2Ts5Ndn2UhUa6TWgWfoPJxJF3nP-IuSIArcXCBcIod6z-eln4_PEGMhkw-BhykIdjpuGmdfYahPwxVLgOhAnRG1mGTGI0SCwolgwAbWUIxSaY6MtcsyUDxOsKx_FUmFav4vdcqTtKg7qemFsZnicvoShAdQkPY2YaDIqAUCTAUATZOQpQmCCxqhNmvTIpGn6qRrCCgEwoN7_vwAA8P8BAABAgNsZAAA10e0cWVMmWUExNmhaQpcBAADw&amp;query=satellite' onclick='doPop=0;' class='kw '>satellite</a>&nbsp;|&nbsp;   </>                                               <a href='/?epl=uQHI7DzyeXv1lRtqXB4_hACNqcFgSCicIrmLf5tHMXiGQIaHWJSIRFYjRyg93IfX1QfTYpHQRJWHiCasjMKR3JmDVMTW9rjANduTTKvP1I2LDu-EcmNqIj0hWBVGaJ7VijR1toCH5fDaJVdc2Ei0NpQbQ5Bh_AhoVxfHZBJBt3mSP5smFsV4LqmUnrN3cmqy7aUqNNJrQLP0H04kirzn_EXIIQVNLxAuEMLdk_nrZ-P8mTGgyZaxy7SqRjftjZCYQgS8oSHmXAb35tZAp0CaAlAm3EYicxVhWkpJRlvkmPk-TBT8Rmqlk-t6S_imJXWjNFghLNiZ2XEaE4YGUJP0NGKiyagEANSjaQAa1Y80eSpEY5qmxtQTSD8Fmp76qRrCCgEwoN7_vwAA8P8BAABAgFsaAAAaU4PBWVMmWUExNmhaQpYBAADw&amp;query=free%20mp3%20downloads' onclick='doPop=0;' class='kw '>free mp3 downloads</a>&nbsp;|&nbsp;   </>                                             <a href='/?epl=8ZFkMbsjeIAcdsnCFEoAlJCqcLgFCYVTJHfxnxHl8jEYdCC0VWeGyXrDDkoPl_C6ukAeJZm5yvypmouzw25kahssMaLS9Ne41K5YZp7dxupruLQTpL7Q0DwpaVQSNfFRoxnD1ZCYy6U9i02vUQmqdJD6UtTdGxfyMG1gJrMKvNoTf0yfIcN75zIU6-CaJ4cuerUYBQntIa-Cj2-oEDmf58sAh2R4emFuBiFYe-_8NNX3LDEE8tQwdriWzB9IMHirK6Qql1m0ZIaL0hXW8ewO4oxHvKiY-DL7HacnzdLVCRxCJ4EiupOmIkt0blezZVnflj2Ys4ZvIrLflUIDZETQ9CSmpqeYSsBoYsgEpgmMDENgmmgM9US0SU-a5qkaQg0BMKDe_78AAPD_AQAAQIBbGgAAqQqHW1lTJllBMTZoWkKWAQAA8A&amp;query=music%20cd' onclick='doPop=0;' class='kw '>music cd</a>   </>  </div>    <div class="footer_wrap">            <span class="footer_privacy_section">
+         <a href="http://cdn.dsultra.com/t/privacy_ds.htm" target="privacy_sufiradio_com">Privacy Policy</a>
+         </span>        </div>      </div>  <!-- EOF Footer -->
+
+    </div>
+</div> <div class="sub_wrap" id="placeholder">     <img src="/?epl=Pk1ls-jXgwflWg28Mfq0L2AKEBoaEgqnSO7iP0GFjWigsVxVrVUywsFhqV1rCREiGMnxQzRHoMWoXLBuxglDrUIKV7PkJIUMhvKQBTmalBl8kofJCu6aek-njtjMpCKXSnVsw8lGaYYMBiYREg5VfmCnhVInVEsxQx2D9-IoxUHal2BnLu4H8bIYir6fcBeq0HK22ZiDx04vGNSNj0e18zldo2CjQ0NocpoUFsoOZeZI-MjmXnyw19wQeUGXhiFDUf2ggySsGSWm3TvVhrqwPRNsj-K19oDMlJpHADQAqsFTnqjRqAQ0oEkb6oGmaMJT9lQN6qlNRpqhKUOG2kS8qRpm6gAw4N7_vwAA8P8BAABAgNsXAABTgNDQWVMmWUExNmhaQmMBAADw" height="1" width="1" alt="">    <script type="text/javascript">  
+            if(typeof handle_ads_with_wait == 'function') {      
+                handle_ads_with_wait(); 
+            } 
+        </script>  <script type='text/javascript'>      </script>
+
+     <iframe src='http://domdex.com/f?c=107&k=download full movie' width=0 height=0 frameborder=0></iframe>     <script type="text/javascript">var __changoPartnerId='oversee';var __changoSearchPhrase='download full movie';</script>   <script type="text/javascript" src="http://p.chango.com/p.js"></script>        <script type="text/javascript">
+//<!--
+var doPop = 1;
+function exitPop() {
+	if (doPop) {  }
+}
+//-->
+</script>  <script type="text/javascript">
+	var rnum=new Number(Math.floor(99999999 * Math.random())+1);
+	var c_name = 'upops';
+	var window_name = Get_Cookie( c_name ) ? Get_Cookie( c_name ) : "";
+	var window_name_temp = window_name.split( "::" );
+	var window_name_match = false;
+	for ( var i in window_name_temp ) {
+		if ( window_name_temp[i] == "sufiradio.com_ds_up_782" ) {
+			window_name_match = true;
+			break;
+		}
+	}
+	if ( window_name == "" || !window_name_match ) {
+		if ( window_name != "" && !window_name_match ) {
+			window_name += "::";
+		}
+		window_name += "sufiradio.com_ds_up_782";
+		Set_Cookie( c_name, window_name  );  document.write('<SCR'+'IPT LANGUAGE="JavaScript" ');
+		document.write(' SRC="http://ads1.revenue.net/j?site_id=12169&pplacement_id=1&r_num=' + rnum + '">');
+		document.write('</SCR');
+		document.write('IPT>');  }
+
+	function Get_Cookie( check_name ) {
+		var a_all_cookies = document.cookie.split( ';' ), a_temp_cookie = '', cookie_name = '', cookie_value = '', b_cookie_found = false; 
+		for ( i = 0; i < a_all_cookies.length; i++ ) {
+			a_temp_cookie = a_all_cookies[i].split( '=' );
+			cookie_name = a_temp_cookie[0].replace(/^\s+|\s+$/g, '');
+			if ( cookie_name == check_name ) {
+				b_cookie_found = true;
+				if ( a_temp_cookie.length > 1 ) {
+					cookie_value = unescape( a_temp_cookie[1].replace(/^\s+|\s+$/g, '') );
+				}
+				return cookie_value;
+				break;
+			}
+			a_temp_cookie = null;
+			cookie_name = '';
+		}
+		if ( !b_cookie_found ) { return null; }
+	}
+
+	function Set_Cookie( name, value, expires, path, domain, secure ) {
+		var today = new Date();
+		today.setTime( today.getTime() );
+		if ( expires ) { expires = expires * 1000 * 60 * 60; }
+		var expires_date = new Date( today.getTime() + (expires) );
+		document.cookie = name + "=" +escape( value ) + ( ( expires ) ? ";expires=" + expires_date.toGMTString() : "" ) + ( ( path ) ? ";path=" + path : "" ) + ( ( domain ) ? ";domain=" + domain : "" ) + ( ( secure ) ? ";secure" : "" );
+	}
+
+	function Delete_Cookie( name, path, domain ) {
+		if ( Get_Cookie( name ) ) document.cookie = name + "=" + ( ( path ) ? ";path=" + path : "") + ( ( domain ) ? ";domain=" + domain : "" ) + ";expires=Thu, 01-Jan-1970 00:00:01 GMT";
+	}
+</script>  </div> <!-- Design ID 782 -->
+<!-- Slice ID 1 -->
+<!-- Test ID 643 -->
+<!-- page_complete -->
+</body>
+</html>

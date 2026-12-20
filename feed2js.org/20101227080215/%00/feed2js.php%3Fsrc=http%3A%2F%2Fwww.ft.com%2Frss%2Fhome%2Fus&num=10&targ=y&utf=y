@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/084630ba-1020-11e0-be4a-00144feabdc0.html?ftcamp=rss" target="_blank">China raises interest rates</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/5ea2d0cc-10fb-11e0-a26b-00144feabdc0.html?ftcamp=rss" target="_blank">India\'s space programme suffers set back</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/e0d0e164-1142-11e0-a26b-00144feabdc0.html?ftcamp=rss" target="_blank">Assange signs book deals worth over £1m</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/fa12f348-101a-11e0-be4a-00144feabdc0.html?ftcamp=rss" target="_blank">At least 40 dead in Pakistan suicide blast</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/0f3b6ae2-0f86-11e0-b336-00144feabdc0.html?ftcamp=rss" target="_blank">GE sells mortgage business to Santander</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/44e8e088-0f5f-11e0-b336-00144feabdc0.html?ftcamp=rss" target="_blank">Khodorkovsky says Putin is ‘pitiable’</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/07bcac98-0f6f-11e0-b336-00144feabdc0.html?ftcamp=rss" target="_blank">Russian parliament backs Start treaty</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/d1976230-0f4f-11e0-b336-00144feabdc0.html?ftcamp=rss" target="_blank">Raids target commonwealth games chief</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/f49587b8-0ef4-11e0-9ec3-00144feabdc0.html?ftcamp=rss" target="_blank">Goldman takes long view over pay-outs</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/6408bc8a-0f65-11e0-b336-00144feabdc0.html?ftcamp=rss" target="_blank">EU presses Hungary on media law</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

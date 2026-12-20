@@ -1,6 +1,5 @@
 {
   "https://web.archive.org/web/20100511111253id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
-    "content_type": "text/html;charset=ISO-8859-1",
     "path": "www.sanebull.com/20100511111253/widget_world_watch.jsp%3Fmarket=all",
     "used-by": [
       {
@@ -13,7 +12,8 @@
         "site": "lesummumdelafinance.com",
         "url": "http://lesummumdelafinance.com/index.html"
       }
-    ]
+    ],
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20110202085717id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
     "http": {
@@ -25,6 +25,18 @@
         "x-powered-by": "ASP.NET"
       },
       "status": 301
+    }
+  },
+  "https://web.archive.org/web/20110202124540id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "close",
+        "content-length": "176",
+        "date": "Wed, 02 Feb 2011 12:45:38 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
     }
   }
 }

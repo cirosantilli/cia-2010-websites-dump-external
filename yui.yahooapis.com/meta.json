@@ -70,19 +70,6 @@
     ]
   },
   "https://web.archive.org/web/20110207195354id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
-    "http": {
-      "headers": {
-        "accept-ranges": "bytes",
-        "age": "176307",
-        "cache-control": "max-age=315360000",
-        "content-length": "15272",
-        "date": "Sat, 05 Feb 2011 18:55:27 GMT",
-        "expires": "Tue, 02 Feb 2021 18:55:27 GMT",
-        "last-modified": "Tue, 29 Sep 2009 21:14:01 GMT",
-        "server": "YTS/1.17.23.1",
-        "vary": "Accept-Encoding"
-      }
-    },
     "path": "yui.yahooapis.com/20110207195354/3.0.0/build/yui/yui-min.js",
     "used-by": [
       {
@@ -110,9 +97,74 @@
         "site": "subcontinentnews.com",
         "url": "http://subcontinentnews.com/main-page.html"
       }
-    ]
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "176307",
+        "cache-control": "max-age=315360000",
+        "content-length": "15272",
+        "date": "Sat, 05 Feb 2011 18:55:27 GMT",
+        "expires": "Tue, 02 Feb 2021 18:55:27 GMT",
+        "last-modified": "Tue, 29 Sep 2009 21:14:01 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110224154123id_/http://yui.yahooapis.com/combo?3.1.1/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20110224154123/combo%3F3.1.1%2Fbuild%2Fyui%2Fyui-min.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      }
+    ],
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "age": "1466429",
+        "cache-control": "max-age=315360000",
+        "content-length": "17250",
+        "date": "Mon, 07 Feb 2011 16:20:54 GMT",
+        "expires": "Thu, 04 Feb 2021 16:20:54 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110305032127id_/http://yui.yahooapis.com/combo?3.1.1/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20110305032127/combo%3F3.1.1%2Fbuild%2Fyui%2Fyui-min.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "age": "1781580",
+        "cache-control": "public, max-age=315360000",
+        "content-length": "17250",
+        "date": "Sat, 12 Feb 2011 12:28:27 GMT",
+        "expires": "Tue, 09 Feb 2021 12:28:27 GMT",
+        "server": "YTS/1.19.5",
+        "vary": "Accept-Encoding"
+      }
+    }
   },
   "https://web.archive.org/web/20111011200523id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20111011200523/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20111018002703",
+        "site": "noticiasmusica.net",
+        "url": "http://www.noticiasmusica.net/feed_mtv.html"
+      }
+    ],
     "http": {
       "headers": {
         "accept-ranges": "bytes",
@@ -125,14 +177,6 @@
         "server": "YTS/1.19.5",
         "vary": "Accept-Encoding"
       }
-    },
-    "path": "yui.yahooapis.com/20111011200523/3.0.0/build/yui/yui-min.js",
-    "used-by": [
-      {
-        "capture": "20111018002703",
-        "site": "noticiasmusica.net",
-        "url": "http://www.noticiasmusica.net/feed_mtv.html"
-      }
-    ]
+    }
   }
 }

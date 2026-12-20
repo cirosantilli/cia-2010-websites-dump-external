@@ -1,0 +1,710 @@
+/* BOF of css */       
+#content h2 {  
+	color: #333333;    
+	font-size: 10px;    
+	text-align: left;     
+ }   
+#footer #footer_wildcard_wrap #dropdownflag {  
+	display: inline;    
+	float: right;     
+ }   
+#footer #footer_wildcard_wrap .footer_links {  
+	display: inline;    
+	padding: 0 10px 0 0;     
+ }   
+#footer #footer_wildcard_wrap {  
+	display: block;    
+	margin: 0 0 0 0;    
+	padding: 10px 0 10px 0;    
+	text-align: right;     
+ }   
+#footer .footer_privacy_section {  
+	display: block;    
+	font-size: 11px;    
+	padding: 5px 0 0 0;    
+	position: absolute;    
+	text-align: center;    
+	width: 100%;     
+ }   
+#footer .footer_wrap .footer_blank #dropdownflag {  
+	display: inline;    
+	float: right;     
+ }   
+#footer .footer_wrap .footer_blank .footer_links {  
+	display: inline;    
+	padding: 0 10px 0 0;     
+ }   
+#footer .footer_wrap .footer_blank {  
+	display: block;    
+	padding: 10px 0 10px 0;    
+	text-align: right;     
+ }   
+#footer {  
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header #dropdownflag {  
+	font-size: 10px;     
+ }   
+#header #header_wildcard_wrap #header_links #date {  
+	float: right;    
+	font-weight: bold;    
+	height: 18px;    
+	margin: 0 0 0 0;    
+	padding: 3px 4px 0 0;     
+ }   
+#header #header_wildcard_wrap #header_links #forsale a {  
+	text-decoration: none;     
+ }   
+#header #header_wildcard_wrap #header_links #forsale {  
+	clear: both;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header #header_wildcard_wrap #header_links #links .link_bookmark {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wildcard_wrap #header_links #links a {  
+	text-decoration: none;     
+ }   
+#header #header_wildcard_wrap #header_links #links {  
+	clear: both;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header #header_wildcard_wrap #header_links {  
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 6px 10px 0 0;    
+	text-align: right;    
+	width: 50%;     
+ }   
+#header #header_wildcard_wrap #header_title #domainname {  
+	font-size: 22px;    
+	font-weight: bold;    
+	margin: 0px 0 -2px 0;    
+	padding: 0 0 0 0;    
+	text-align: left;     
+ }   
+#header #header_wildcard_wrap #header_title #search_label {  
+	font-style: normal;    
+	margin: -2px 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wildcard_wrap #header_title #tagline {  
+	font-style: normal;    
+	margin: -3px 0 0 1px;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wildcard_wrap #header_title {  
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 7px 0 0 10px;    
+	text-align: left;    
+	width: 45%;     
+ }   
+#header #header_wildcard_wrap #lang_dropdown {  
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wildcard_wrap #wc_head_image {  
+	border: none;    
+	display: block;    
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 0 10px 0 10px;     
+ }   
+#header #header_wildcard_wrap {  
+	background: #ffffff;    
+	font-family: arial, sans-serif;    
+	font-size: 11px;    
+	height: 58px;     
+ }   
+#header #header_wrap #dropdownflag {  
+	padding: 0 0 0 0;     
+ }   
+#header #header_wrap #header_links #date {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wrap #header_links #links {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wrap #header_links .dropdown {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wrap #header_links form {  
+	display: block;     
+ }   
+#header #header_wrap #header_links {  
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	text-align: right;    
+	width: 50%;     
+ }   
+#header #header_wrap #header_title h1 {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wrap #header_title p {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header #header_wrap #header_title {  
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	width: 47%;     
+ }   
+#header #header_wrap {  
+	font-size: 11px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header #lang_dropdown {  
+	display: inline;    
+	padding: 0 0 0 0;     
+ }   
+#header {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_1a #header_links a {  
+	font-size: 12px;     
+ }   
+#header_wildcard_wrap_1a #header_links {  
+	display: block;    
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 0 10px;    
+	position: relative;    
+	text-align: center;    
+	width: 223px;     
+ }   
+#header_wildcard_wrap_1a #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_1a #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_1a #header_title {  
+	background: transparent;    
+	display: block;    
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 5px 10px;    
+	position: relative;    
+	text-align: left;    
+	width: 260px;     
+ }   
+#header_wildcard_wrap_1a #wc_head_image {  
+	border-width: 0;    
+	float: left;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 257px;     
+ }   
+#header_wildcard_wrap_1a a {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header_wildcard_wrap_1a {  
+	background: transparent;    
+	display: block;    
+	margin: 0 0 0 0;    
+	overflow: hidden;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_1b #header_links a {  
+	font-size: 12px;     
+ }   
+#header_wildcard_wrap_1b #header_links {  
+	display: block;    
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 0 10px;    
+	position: relative;    
+	text-align: center;    
+	width: 223px;     
+ }   
+#header_wildcard_wrap_1b #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_1b #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_1b #header_title {  
+	background: transparent;    
+	display: block;    
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 5px 10px;    
+	position: relative;    
+	text-align: left;    
+	width: 260px;     
+ }   
+#header_wildcard_wrap_1b #wc_head_image {  
+	border-width: 0;    
+	float: right;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 257px;     
+ }   
+#header_wildcard_wrap_1b a {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header_wildcard_wrap_1b {  
+	background: transparent;    
+	display: block;    
+	margin: 0 0 0 0;    
+	overflow: hidden;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_2a #header_links a {  
+	font-size: 12px;     
+ }   
+#header_wildcard_wrap_2a #header_links {  
+	display: block;    
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 0 0;    
+	position: relative;    
+	text-align: center;    
+	width: 223px;     
+ }   
+#header_wildcard_wrap_2a #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_2a #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_2a #header_title {  
+	background: transparent;    
+	display: block;    
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 5px 10px;    
+	position: relative;    
+	text-align: left;    
+	width: 445px;     
+ }   
+#header_wildcard_wrap_2a #wc_head_image {  
+	border-width: 0;    
+	float: left;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 75px;     
+ }   
+#header_wildcard_wrap_2a a {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header_wildcard_wrap_2a {  
+	background: transparent;    
+	display: block;    
+	margin: 0 0 0 0;    
+	overflow: hidden;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_2b #header_links a {  
+	font-size: 12px;     
+ }   
+#header_wildcard_wrap_2b #header_links {  
+	display: block;    
+	float: left;    
+	margin-top: 0;    
+	padding: 10px 5px 0px 10px;    
+	position: relative;    
+	text-align: center;    
+	width: 223px;     
+ }   
+#header_wildcard_wrap_2b #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_2b #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_2b #header_title {  
+	background: transparent;    
+	display: block;    
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 10px 10px 5px 0;    
+	position: relative;    
+	text-align: left;    
+	width: 400px;     
+ }   
+#header_wildcard_wrap_2b #wc_head_image {  
+	border-width: 0;    
+	float: right;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 75px;     
+ }   
+#header_wildcard_wrap_2b a {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header_wildcard_wrap_2b {  
+	background: transparent;    
+	display: block;    
+	margin: 0 0 0 0;    
+	overflow: hidden;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_3a #header_links a {  
+	font-size: 12px;     
+ }   
+#header_wildcard_wrap_3a #header_links {  
+	display: block;    
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 0px 0px;    
+	text-align: center;    
+	width: 223px;     
+ }   
+#header_wildcard_wrap_3a #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_3a #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_3a #header_title {  
+	background: transparent;    
+	display: block;    
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 5px 5px;    
+	position: relative;    
+	text-align: center;    
+	width: 270px;     
+ }   
+#header_wildcard_wrap_3a #wc_head_image {  
+	border-width: 0;    
+	float: left;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 257px;     
+ }   
+#header_wildcard_wrap_3a a {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header_wildcard_wrap_3a {  
+	background: transparent;    
+	display: block;    
+	margin: 0 0 0 0;    
+	overflow: hidden;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_3b #header_links a {  
+	font-size: 12px;     
+ }   
+#header_wildcard_wrap_3b #header_links {  
+	display: block;    
+	float: left;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 0 5px;    
+	position: relative;    
+	text-align: center;    
+	width: 223px;     
+ }   
+#header_wildcard_wrap_3b #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_3b #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_3b #header_title {  
+	background: transparent;    
+	display: block;    
+	float: right;    
+	margin: 0 0 0 0;    
+	padding: 10px 5px 5px 0;    
+	position: relative;    
+	text-align: center;    
+	width: 270px;     
+ }   
+#header_wildcard_wrap_3b #wc_head_image {  
+	border-width: 0;    
+	float: right;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 257px;     
+ }   
+#header_wildcard_wrap_3b a {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+#header_wildcard_wrap_3b {  
+	background: transparent;    
+	display: block;    
+	margin: 0 0 0 0;    
+	overflow: hidden;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_4a #header_links #forsale {  
+	display: block;    
+	font-size: 12px;    
+	left: 10px;    
+	position: absolute;    
+	text-align: left;    
+	top: 5px;    
+	width: 510px;     
+ }   
+#header_wildcard_wrap_4a #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	font-weight: bold;    
+	margin: 0px 0px -2px 0px;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_4a #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_4a #header_title {  
+	background: transparent;    
+	display: block;    
+	float: left;    
+	padding: 20px 0 0 10px;    
+	position: relative;    
+	text-align: left;    
+	width: 490px;     
+ }   
+#header_wildcard_wrap_4a #wc_head_image {  
+	border: 0;    
+	float: right;    
+	height: 60px;    
+	position: relative;    
+	width: 257px;     
+ }   
+#header_wildcard_wrap_4a {  
+	background: transparent;    
+	display: block;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#header_wildcard_wrap_4b #header_links #forsale {  
+	font-size: 12px;    
+	left: 267px;    
+	position: absolute;    
+	text-align: left;    
+	top: 5px;    
+	width: 400px;     
+ }   
+#header_wildcard_wrap_4b #header_title #domainname {  
+	display: block;    
+	font-size: 20px;    
+	font-weight: bold;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_4b #header_title #tagline {  
+	display: block;    
+	font-size: 10px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#header_wildcard_wrap_4b #header_title {  
+	background: transparent;    
+	display: block;    
+	float: left;    
+	padding: 20px 0 0 10px;    
+	position: relative;    
+	text-align: left;    
+	width: 490px;     
+ }   
+#header_wildcard_wrap_4b #wc_head_image {  
+	border: 0;    
+	float: left;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 257px;     
+ }   
+#header_wildcard_wrap_4b {  
+	background: transparent;    
+	display: block;    
+	height: 60px;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+#main {  
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	position: relative;     
+ }   
+#poptop .txt_related {  
+	font-size: 11px;    
+	padding: 0 0 0 10px;    
+	text-align: left;    
+	width: 110px;     
+ }   
+#searchbox_action .submit_wrap {  
+	display: inline;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;     
+ }   
+.addesc {  
+	display: block;     
+ }   
+.addesc_link {  
+	color: #000000;     
+ }   
+.adtitle {  
+	display: block;     
+ }   
+.adurl {  
+	display: block;     
+ }   
+.clear {  
+	clear: both;    
+	display: block;    
+	font-size: 1px;    
+	height: 1px;    
+	line-height: 1px;    
+	margin: 0;    
+	overflow: hidden;    
+	position: relative;     
+ }   
+.clearRow {  
+	clear: both;    
+	display: block;    
+	font-size: 1px;    
+	height: 1px;    
+	line-height: 1px;    
+	margin: 0;    
+	overflow: hidden;    
+	padding: 0;    
+	position: relative;    
+	width: 100%;     
+ }   
+.kw {  
+	text-transform: capitalize;     
+ }   
+.link_impressum {  
+	color: #808080;    
+	display: block;    
+	font-size: 10px;    
+	margin: 0 auto 0 auto;    
+	padding: 0 0 10px 0;    
+	text-align: center;    
+	width: 100px;     
+ }   
+.lowfares_banner {  
+	display: block;    
+	padding: 10px 0px 10px 0px;    
+	position: relative;     
+ }   
+body * {  
+	margin: 0;    
+	padding: 0;     
+ }   
+body {  
+	font-family: Arial, Helvetica, sans-serif, Verdana, Geneva, Lucida, \"Lucida Grande\";    
+	height: 100%;    
+	margin: 0;    
+	padding: 0;     
+ }   
+html {  
+	height: 100%;    
+	margin: 0 0 0 0;    
+	padding: 0 0 0 0;    
+	width: 100%;   
+ }  /* EOF of css */

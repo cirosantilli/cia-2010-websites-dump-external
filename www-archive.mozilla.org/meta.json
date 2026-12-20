@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20110208150155id_/http://www-archive.mozilla.org/products/firefox/buttons/getfirefox_small.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=600",
+        "connection": "close",
+        "content-length": "2396",
+        "date": "Tue, 08 Feb 2011 14:53:31 GMT",
+        "expires": "Tue, 08 Feb 2011 15:03:31 GMT",
+        "keep-alive": "timeout=20, max=989",
+        "last-modified": "Wed, 13 Oct 2010 21:42:06 GMT",
+        "server": "Apache",
+        "x-backend-server": "pm-web01",
+        "x-cache-info": "cached"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208150155id_/http://www.mozilla.org/products/firefox/buttons/getfirefox_small.png": {
+    "path": "www-archive.mozilla.org/20110208150155/products/firefox/buttons/getfirefox_small.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20110208071938",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "original_url": "http://www-archive.mozilla.org/products/firefox/buttons/getfirefox_small.png"
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "https://web.archive.org/web/20100525055802id_/http://searchportal.information.com/?a_id=48873&domainname=referer_detect": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "118",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525223553id_/http://searchportal.information.com/?a_id=48873&domainname=referer_detect": {
+    "path": "searchportal.information.com/20100525223553/index.html%3Fa_id=48873&domainname=referer_detect",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100517071532",
+        "url": "http://midfield-football.com/robots.txt"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "32907",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1274826941%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Arqzqyusuutvtwpsx; path=/; expires=Wed, 26-May-2010 22:35:54 GMT",
+          "dataunlimited.co.nz=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1274826953%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Wed, 26-May-2010 22:35:54 GMT",
+          "Spusr=a0015ac274c4bfc50bd9cb9; path=/; expires=Thu, 24-May-2012 22:35:54 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525223553id_/http://searchportal.information.com/?epl=03870001VGsLXARRCwxWA0QHVwgHWg9aB1oGCFMAFVRAVlRdXAxBUQYWWgodWhsWBQxXOhRWB1EUUhEIXxUVRQ8XF1BQEVRBDFRQCFpABFRMAFdLCElOEhJEXgQFVlUNBw4BAQVDW1sWZ1sJXFcKVQZeHgAIRxNbFk5eBRlVVwMFCh5AVBZBawtcBFUVRA5DCxdRCggOElEHRQBdaAMOTRNXSEAMClsSA01NCkdREkQ9DEgRD1wPaw9TXgIGVFACAw0NABcVWkQXVl0AQQkOVgRFSA0HQAQJClgCUREFBEZcX1ZrWAEIAFMeWgRHUQZfEBoFAgNdBEYPVEVGWwgCUGpRXAkBQ0ZRA0paDWxAGEAHXl4KFF5HVQpbDEJoBg5aUlRda1sWCAQ": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20100526043018id_/http://searchportal.information.com/?domainname=dataunlimited.co.nz&a_id=48873": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "60423",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A1274827926%7Clvisit%3A1274826941%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Ayvzvpuxxwuurvuuw; path=/; expires=Thu, 27-May-2010 04:30:19 GMT",
+          "dataunlimited.co.nz=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1274826953%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Thu, 27-May-2010 04:30:19 GMT",
+          "Spusr=a0015ac274c4bfc50bd9cb9; path=/; expires=Fri, 25-May-2012 04:30:19 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20100526043217id_/http://searchportal.information.com/?epl=03870001VGsLXARRCwxWA0QHVwgHWg9aB1oGCFMAFVRAVlRdXAxBUQYWWgodWhsWBQxXOhRWB1EUUhEIXxUVRQ8XF1BQEVRBDFRQCFpABFRMAFdLCElOEhJEXgQFVlUNBw4BAQVDW1sWZ1sJXFcKVQZeHgAIRxNbFk5eBRlVVwMFCh5AVBZBawtcBFUVRA5DCxdRCggOElEHRQBdaAMOTRNXSEAMClsSA01NCkdREkQ9DEgRD1wPaw9TXgIGVFACAw0NABcVWkQXVl0AQQkOVgRFSA0HQAQJClgCUREFBEZcX1ZrWAEIAFMeWgRHUQZfEBoFAgNdBEYPVEVGWwgCUGpRXAkBQ0ZRA0paDWxAGEAHXl4KFF5HVQpbDEJoBg5aUlRda1sWCAQ": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "121",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128235848id_/http://searchportal.information.com/?a_id=48873&domainname=referer_detect": {
+    "path": "searchportal.information.com/20110128235848/index.html%3Fa_id=48873&domainname=referer_detect",
+    "used-by": [
+      {
+        "site": "globalmotiononline.com",
+        "capture": "20110129013525",
+        "url": "http://globalmotiononline.com/favicon.ico"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "49008",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "ident=search%3A1296200565%7Cexitpop%3A0%7Clload%3A1296200565%7Clvisit%3A1296200556%7Cclick%3A1296200565%7Cblocked%3A0%7Ctoken%3Atrzwrutqyxxqyyur; path=/; expires=Sat, 29-Jan-2011 23:58:50 GMT",
+          "Spusr=3c0015ac3c044d42736cc0ae; path=/; expires=Sun, 27-Jan-2013 23:58:50 GMT",
+          "sufiradio.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1296259129%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Sat, 29-Jan-2011 23:58:50 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20110203022008id_/http://searchportal.information.com/?o_id=65901&domainname=referer_detect": {
+    "path": "searchportal.information.com/20110203022008/index.html%3Fo_id=65901&domainname=referer_detect",
+    "used-by": [
+      {
+        "site": "middleeastheadlines.com",
+        "capture": "20110201132651",
+        "url": "http://middleeastheadlines.com/favicon.ico"
+      }
+    ],
+    "http": {
+      "headers": {
+        "_eep-alive": "timeout=3, max=99",
+        "_onnection": "Keep-Alive",
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "1113",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": "parkinglot=1; domain=.com; path=/; expires=Fri, 04-Feb-2011 02:20:08 GMT"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208103225id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208103225id_/http://searchportal.information.com/?o_id=65901&domainname=referer_detect": {
+    "path": "searchportal.information.com/20110208103225/index.html%3Fo_id=65901&domainname=referer_detect",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208072100",
+        "url": "http://newsworldintl.com/favicon.ico"
+      },
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208072256",
+        "url": "http://newsworldintl.com/)"
+      }
+    ],
+    "http": {
+      "headers": {
+        "_eep-alive": "timeout=3, max=99",
+        "_onnection": "Keep-Alive",
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "55712",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1297161146%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Wed, 09-Feb-2011 10:32:26 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1297161146%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Ayrzryysqwpuvpqwx; path=/; expires=Wed, 09-Feb-2011 10:32:26 GMT",
+          "Spusr=3c0015ac7744d511bba690b; path=/; expires=Thu, 07-Feb-2013 10:32:26 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20110610165354id_/http://searchportal.information.com/?o_id=65901&domainname=middleeastheadlines.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110630221118id_/http://searchportal.information.com/?o_id=65901&domainname=e-global-opportunities.org": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110630221301id_/http://searchportal.information.com/?o_id=65901&domainname=e-global-opportunities.org": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110703171914id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110703171920id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110703171925id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110703171931id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110703171936id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110703171942id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110703171947id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110826070424id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110826095624id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110827104527id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110828114829id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110828154323id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110902191101id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "32",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110902191102id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "55070",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=99",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1314990662%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Sat, 03-Sep-2011 19:11:02 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1314990662%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Avzqutrvxqyquytuv; path=/; expires=Sat, 03-Sep-2011 19:11:02 GMT",
+          "Spusr=3c0015ac49fa4e612a4678a7; path=/; expires=Sun, 01-Sep-2013 19:11:02 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20110907091904id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110907092510id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110907092856id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110907093535id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110907094531id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110907144451id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110908000150id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110913211825id_/http://searchportal.information.com/?o_id=65901&domainname=globalmotiononline.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110916191644id_/http://searchportal.information.com/?o_id=65901&domainname=midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110916191645id_/http://searchportal.information.com/?o_id=65901&domainname=www.midfield-football.com": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20111014021342id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "32",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111014021343id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "57104",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=99",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1318558422%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Sat, 15-Oct-2011 02:13:43 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1318558422%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Asqzyyxspqyvvusuy; path=/; expires=Sat, 15-Oct-2011 02:13:43 GMT",
+          "Spusr=3c0015ac42184e979ad6e96d; path=/; expires=Sun, 13-Oct-2013 02:13:43 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20111019131929id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "32",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111019131933id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "55669",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=99",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1319030371%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Thu, 20-Oct-2011 13:19:33 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1319030371%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Aqrzwyvtyxuvwxywq; path=/; expires=Thu, 20-Oct-2011 13:19:33 GMT",
+          "Spusr=3c0015ac17d34e9ece631d02; path=/; expires=Fri, 18-Oct-2013 13:19:33 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20111023150609id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "32",
+        "keep-alive": "timeout=3, max=93",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111023150610id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "46139",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=99",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1319382370%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Mon, 24-Oct-2011 15:06:10 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1319382370%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Aqtzuqpqsprrsqstu; path=/; expires=Mon, 24-Oct-2011 15:06:10 GMT",
+          "Spusr=480015ac15394ea42d627c06; path=/; expires=Tue, 22-Oct-2013 15:06:10 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20111026105303id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "32",
+        "keep-alive": "timeout=3, max=94",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111026105305id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "57157",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=98",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1319626384%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Thu, 27-Oct-2011 10:53:05 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1319626384%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Atuztxtruqxvsyqqy; path=/; expires=Thu, 27-Oct-2011 10:53:05 GMT",
+          "Spusr=490015ac596f4ea7e6903538; path=/; expires=Fri, 25-Oct-2013 10:53:05 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20111116152558id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "32",
+        "keep-alive": "timeout=3, max=98",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120108003709id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "977",
+        "keep-alive": "timeout=3, max=98",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120108003710id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "43620",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=98",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1325983029%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Mon, 09-Jan-2012 00:37:10 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1325983029%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Aupzutvqswutvupwr; path=/; expires=Mon, 09-Jan-2012 00:37:10 GMT",
+          "Spusr=470015ac7cad4f08e535343e; path=/; expires=Tue, 07-Jan-2014 00:37:10 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20120113070828id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "977",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120201145710id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "977",
+        "keep-alive": "timeout=3, max=95",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120201145711id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "52192",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1328108231%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Thu, 02-Feb-2012 14:57:11 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1328108231%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Axszxtttuxsuvxvww; path=/; expires=Thu, 02-Feb-2012 14:57:11 GMT",
+          "Spusr=470015ac15d14f2952c7a1f0; path=/; expires=Fri, 31-Jan-2014 14:57:11 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20120208003955id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "977",
+        "keep-alive": "timeout=3, max=93",
+        "server": "Oversee Turing v1.0.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120208003957id_/http://searchportal.information.com/?domainname=watermanagementcompanies.com&a_id=41210": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, must-revalidate",
+        "connection": "Keep-Alive",
+        "content-length": "46927",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "keep-alive": "timeout=3, max=99",
+        "p3p": "policyref=\"http://www.dsnextgen.com/w3c/p3p.xml\", CP=\"NOI DSP COR ADMa OUR NOR STA\"",
+        "pragma": "no-cache",
+        "server": "Oversee Turing v1.0.0",
+        "set-cookie": [
+          "watermanagementcompanies.com=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1328661596%7Cclick%3A0%7Cblocked%3A0; path=/; expires=Thu, 09-Feb-2012 00:39:57 GMT",
+          "ident=search%3A0%7Cexitpop%3A0%7Clload%3A0%7Clvisit%3A1328661596%7Cclick%3A0%7Cblocked%3A0%7Ctoken%3Ayszttuwutttprwsq; path=/; expires=Thu, 09-Feb-2012 00:39:57 GMT",
+          "Spusr=470015ac53204f31c45c138e; path=/; expires=Fri, 07-Feb-2014 00:39:57 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20121108200522id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Thu, 08 Nov 2012 20:05:22 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": [
+          "uid=searchportal509c1082c353a0.57998505; expires=Sat, 08-Dec-2012 20:05:22 GMT",
+          "WEB=W1; path=/"
+        ],
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121115155704id_/http://searchportal.information.com/?epl=xv-1Ul3Fr9wRmD48CwAH0gB3V416SCicIrmLP6IW7Q00Xbldwi1AAMf1El0hR6jmp8lQ0Wgum5llLw6NLfPVwmF6G5uQB3GhEFJmNSEF_RUnGVmK-iCwk_eWDDowROKaDG1DwSs6sGAxGHmoN9hoSVxUQDi2pyIew_HSDQeYalmScX4AKRi4veCJ2WdfQ6FHIpUqnh45sPIz1hSd6xj-uIyv_BCmtZmEEClzWO2u5rQs8x2t5IXNzQ7lJks5NEWFK2vWshGzJy6xe3HeXzp051HPxNWS9wsNAKApE08xoWkqAUAGmfRAUKaGN1WDJgYaMU01egSe6kmjhmnrADDg3v-_AADw_wEAAECA2xYAAO6uGvVZUyZZQTE2aFpCXQEAAPA": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Thu, 15 Nov 2012 15:57:04 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": [
+          "uid=searchportal50a510d003ec84.32732110; expires=Sat, 15-Dec-2012 15:57:04 GMT",
+          "WEB=W4; path=/"
+        ],
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    }
+  }
+}

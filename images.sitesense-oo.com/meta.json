@@ -1,0 +1,619 @@
+{
+  "https://web.archive.org/web/20110208143431id_/http://images.sitesense-oo.com/images/template/3column/small/3col_sm_wireless_card.jpg": {
+    "path": "images.sitesense-oo.com/20110208143431/images/template/3column/small/3col_sm_wireless_card.jpg",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "3388",
+        "date": "Tue, 08 Feb 2011 14:34:31 GMT",
+        "etag": "\"4006696294\"",
+        "last-modified": "Mon, 10 Nov 2008 23:42:49 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111211084918id_/http://images.sitesense-oo.com/images/template/3column/small/3col_sm_blue_www.jpg": {
+    "path": "images.sitesense-oo.com/20111211084918/images/template/3column/small/3col_sm_blue_www.jpg",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "3799",
+        "date": "Sun, 11 Dec 2011 08:49:18 GMT",
+        "etag": "\"1751630789\"",
+        "last-modified": "Mon, 10 Nov 2008 23:30:35 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130628180818id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/shadow-image-overlay.png": {
+    "path": "images.sitesense-oo.com/20130628180818/images/template/nextgen.lander/Glassy/shadow-image-overlay.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "1750",
+        "date": "Fri, 28 Jun 2013 18:08:18 GMT",
+        "etag": "\"1595120143\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130811161436id_/http://images.sitesense-oo.com/images/template/favicon.ico": {
+    "path": "images.sitesense-oo.com/20130811161436/images/template/favicon.ico",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "content_type": "application/octet-stream",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "894",
+        "date": "Sun, 11 Aug 2013 16:14:36 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130812143721id_/http://images.sitesense-oo.com/scripts/frontend.js": {
+    "path": "images.sitesense-oo.com/20130812143721/scripts/frontend.js",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "3808",
+        "date": "Mon, 12 Aug 2013 14:37:21 GMT",
+        "etag": "\"1164845971\"",
+        "last-modified": "Mon, 15 Oct 2012 15:45:02 GMT",
+        "server": "lighttpd/1.4.20",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130812153643id_/http://images.sitesense-oo.com/scripts/cookies.js": {
+    "path": "images.sitesense-oo.com/20130812153643/scripts/cookies.js",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "2606",
+        "date": "Mon, 12 Aug 2013 15:36:43 GMT",
+        "etag": "\"2164788682\"",
+        "last-modified": "Wed, 20 Oct 2010 01:18:45 GMT",
+        "server": "lighttpd/1.4.20",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130812161238id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/main-photo-bg.png": {
+    "path": "images.sitesense-oo.com/20130812161238/images/template/nextgen.lander/Glassy/main-photo-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "8057",
+        "date": "Mon, 12 Aug 2013 16:12:38 GMT",
+        "etag": "\"726913999\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130812161242id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/bottom-section-box-bg.png": {
+    "path": "images.sitesense-oo.com/20130812161242/images/template/nextgen.lander/Glassy/bottom-section-box-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "18219",
+        "date": "Mon, 12 Aug 2013 16:12:42 GMT",
+        "etag": "\"4197391122\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130812161347id_/http://images.sitesense-oo.com/scripts/google_afd_v2.js": {
+    "path": "images.sitesense-oo.com/20130812161347/scripts/google_afd_v2.js",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "21886",
+        "date": "Mon, 12 Aug 2013 16:13:47 GMT",
+        "etag": "\"501019187\"",
+        "last-modified": "Thu, 28 Jun 2012 18:30:02 GMT",
+        "server": "lighttpd/1.4.20",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130812161359id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/main-content-bg.png": {
+    "path": "images.sitesense-oo.com/20130812161359/images/template/nextgen.lander/Glassy/main-content-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "62121",
+        "date": "Mon, 12 Aug 2013 16:13:59 GMT",
+        "etag": "\"1982352340\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130814212111id_/http://images.sitesense-oo.com/scripts/jquery-1.6.4.min.js": {
+    "path": "images.sitesense-oo.com/20130814212111/scripts/jquery-1.6.4.min.js",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": [
+          "keep-alive",
+          "Transfer-Encoding"
+        ],
+        "date": "Wed, 14 Aug 2013 21:21:11 GMT",
+        "etag": "\"2009364371\"",
+        "last-modified": "Wed, 18 Jan 2012 20:45:02 GMT",
+        "server": "lighttpd/1.4.20",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130815022451id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/top-colored-bar-bg.png": {
+    "path": "images.sitesense-oo.com/20130815022451/images/template/nextgen.lander/Glassy/top-colored-bar-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "154",
+        "date": "Thu, 15 Aug 2013 02:24:51 GMT",
+        "etag": "\"3059187149\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130815022547id_/http://images.sitesense-oo.com/scripts/general.js": {
+    "path": "images.sitesense-oo.com/20130815022547/scripts/general.js",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "1779",
+        "date": "Thu, 15 Aug 2013 02:25:47 GMT",
+        "etag": "\"1965561220\"",
+        "last-modified": "Wed, 20 Oct 2010 01:18:45 GMT",
+        "server": "lighttpd/1.4.20",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130815023103id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/footer-bg-pattern.jpg": {
+    "path": "images.sitesense-oo.com/20130815023103/images/template/nextgen.lander/Glassy/footer-bg-pattern.jpg",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "4227",
+        "date": "Thu, 15 Aug 2013 02:31:03 GMT",
+        "etag": "\"330543937\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130815174045id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/images/results-sidebar-bg.png": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130818040941id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/logo-badge-bg.png": {
+    "path": "images.sitesense-oo.com/20130818040941/images/template/nextgen.lander/Glassy/logo-badge-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "4017",
+        "date": "Sun, 18 Aug 2013 04:09:41 GMT",
+        "etag": "\"781431751\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130826204409id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/search-btn-input.png": {
+    "path": "images.sitesense-oo.com/20130826204409/images/template/nextgen.lander/Glassy/search-btn-input.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "628",
+        "date": "Mon, 26 Aug 2013 20:44:09 GMT",
+        "etag": "\"1987935235\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130827135724id_/http://images.sitesense-oo.com/styles/template/Glassy.css": {
+    "path": "images.sitesense-oo.com/20130827135724/styles/template/Glassy.css",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "12579",
+        "date": "Tue, 27 Aug 2013 13:57:23 GMT",
+        "etag": "\"1919364702\"",
+        "last-modified": "Thu, 18 Jul 2013 18:15:04 GMT",
+        "server": "lighttpd/1.4.20",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828080718id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/results-heading-bg.png": {
+    "path": "images.sitesense-oo.com/20130828080718/images/template/nextgen.lander/Glassy/results-heading-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "147",
+        "date": "Wed, 28 Aug 2013 08:07:18 GMT",
+        "etag": "\"2256240079\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20",
+        "x-n": "S"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828080826id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/images/results-sidebar-bg.png": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "345",
+        "date": "Wed, 28 Aug 2013 08:08:27 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828080845id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/main-bg-pattern.png": {
+    "path": "images.sitesense-oo.com/20130828080845/images/template/nextgen.lander/Glassy/main-bg-pattern.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "60167",
+        "date": "Wed, 28 Aug 2013 08:08:45 GMT",
+        "etag": "\"170417116\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828081040id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/divider-bar.png": {
+    "path": "images.sitesense-oo.com/20130828081040/images/template/nextgen.lander/Glassy/divider-bar.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "115",
+        "date": "Wed, 28 Aug 2013 08:10:40 GMT",
+        "etag": "\"2792848837\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20",
+        "x-n": "S"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828081425id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/top-picks-bg.png": {
+    "path": "images.sitesense-oo.com/20130828081425/images/template/nextgen.lander/Glassy/top-picks-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "195",
+        "date": "Wed, 28 Aug 2013 08:14:25 GMT",
+        "etag": "\"2791013845\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20",
+        "x-n": "S"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828082943id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/search-bg.png": {
+    "path": "images.sitesense-oo.com/20130828082943/images/template/nextgen.lander/Glassy/search-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "3127",
+        "date": "Wed, 28 Aug 2013 08:29:43 GMT",
+        "etag": "\"328436609\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20",
+        "x-n": "S"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828083505id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/left-nav-li-bg.png": {
+    "path": "images.sitesense-oo.com/20130828083505/images/template/nextgen.lander/Glassy/left-nav-li-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "4503",
+        "date": "Wed, 28 Aug 2013 08:35:05 GMT",
+        "etag": "\"1802744453\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828084042id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/results-sidebar-bg.png": {
+    "path": "images.sitesense-oo.com/20130828084042/images/template/nextgen.lander/Glassy/results-sidebar-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "18713",
+        "date": "Wed, 28 Aug 2013 08:40:42 GMT",
+        "etag": "\"3257866834\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828084650id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/lg-title-bg.png": {
+    "path": "images.sitesense-oo.com/20130828084650/images/template/nextgen.lander/Glassy/lg-title-bg.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "145",
+        "date": "Wed, 28 Aug 2013 08:46:50 GMT",
+        "etag": "\"2790686159\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20",
+        "x-n": "S"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130828085442id_/http://images.sitesense-oo.com/images/template/nextgen.lander/Glassy/link-arrow.png": {
+    "path": "images.sitesense-oo.com/20130828085442/images/template/nextgen.lander/Glassy/link-arrow.png",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "close",
+        "content-length": "260",
+        "date": "Wed, 28 Aug 2013 08:54:42 GMT",
+        "etag": "\"4135157003\"",
+        "last-modified": "Mon, 03 May 2010 17:20:33 GMT",
+        "server": "lighttpd/1.4.20",
+        "x-n": "S"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130905043608id_/http://images.sitesense-oo.com/images/template/2column/large/2col_lg_mutli_colored_shopping_bags_with_tissue_paper.jpg": {
+    "path": "images.sitesense-oo.com/20130905043608/images/template/2column/large/2col_lg_mutli_colored_shopping_bags_with_tissue_paper.jpg",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cartoon": ": aaimage1-new",
+        "connection": "keep-alive",
+        "content-length": "20890",
+        "date": "Thu, 05 Sep 2013 04:36:08 GMT",
+        "etag": "\"1416617095\"",
+        "last-modified": "Tue, 11 Nov 2008 00:00:36 GMT",
+        "server": "lighttpd/1.4.20"
+      }
+    }
+  }
+}

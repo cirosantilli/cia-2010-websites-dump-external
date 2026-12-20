@@ -1,0 +1,210 @@
+/* Override Default Styles */
+#ypv-hdr h1 { width:auto; }
+#ypv-sort { border-left:none; }
+#ypv-relevant,
+#ypv-thumbs,
+#ypv-hdr .options,
+.more-ss #ypv-search-results,
+.more-ss #ypv-rss,
+.more-ss #ypv-detail { display:none !important; }
+#ypv-gallery .bd .mod { width:133px; }
+#ypv-more-slideshows .bd { min-height:0; }
+
+/* Current Photo overrides */
+#ypv-current { margin-right:14px; }
+#ypv-current #photo-cont { float:none; width:auto; padding-top:47px; }
+#ypv-current .busy { width:100%; top:47px; }
+#ypv-current #photo-info { position:absolute; top:10px; left:0; float:none; width:100%; }
+#ypv-current #ypv-photo { position:relative; }
+/* single photo view */
+.no-padding #photo-cont { padding-top:0 !important; }
+#ypv-current .cite { height:40px; }
+
+/* Photo nav */
+#photo-nav { margin:0; }
+#photo-nav a, #photo-nav em { float:none; }
+#photo-nav em { text-align:center; font-size:138.5%; }
+#photo-nav #prev, #photo-nav #next { position:absolute; top:0; }
+#photo-nav #prev { left:0; }
+#photo-nav #next { right:0; }
+#photo-nav #prev-search, 
+#photo-nav #next-search { overflow:hidden; height:27px; position:absolute; top:-2px; width:225px; font-size:85%; font-weight:bold; }
+#photo-nav #prev-search { left:40px; }
+#photo-nav #next-search { right:40px; text-align:right; }
+#photo-nav #prev-search span,
+#photo-nav #next-search span { display:block; margin-bottom:1px; text-transform:uppercase; font-size:93%; *font-size:85%; color:#8e8e8e; font-weight:normal; }
+#photo-nav .hide { display:none; }
+
+/* Photo Detail */
+#ypv-detail { margin:1px 0 10px; padding:8px 8px 14px; background:url("http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png") repeat-x 0 bottom #FFFFFF; }
+#ypv-detail h3 { margin-bottom:7px; font:bold 116%/1.3em arial; color:#314251; }
+#ypv-detail p.caption { margin:0; color:#303030; display:inline; line-height:1.4em; }
+#ypv-detail p.caption a { display:none; margin:0 2px; }
+#ypv-detail p.caption-hide .caption-second { display:none; }
+#ypv-detail p.caption-hide a,
+#ypv-detail p.caption-show a { display:inline; }
+#ypv-detail #captionCite { color:#6e6d6d; font-size:77%; }
+
+/* Social Buttons */
+#ymsb { height:30px; float:left; padding:0px;}
+#socialbutton {margin-top:15px;width:300px;overflow-x:hidden; margin-bottom:10px;}
+#socialbutton .bd { _overflow-x:hidden; }
+#socialbutton .ft { background: url(http://l.yimg.com/a/i/us/nws/pv/bullet-grey.gif) repeat-x; height:1px; clear:both; _overflow:hidden; }
+#socialbutton .ymsb-module { margin:0px; }
+#socialbutton .ymsb-retweet-module, #socialbutton .ymsb-mail-module, #socialbutton .ymsb-print-module { margin-top:4px; }
+#socialbutton .ymsb-facebook-module { width:90px; padding-top:2px; }
+#socialbutton .ymsb-retweet-module { margin-top:2px; width:93px;}
+#socialbutton .ymsb-mail-module { width:66px;}
+#socialbutton .yui3-ymsb { overflow:hidden; }
+
+/* photo tools */
+.tools h4 { display:none; }
+#purchase ul { padding:4px 0; min-height:14px; }
+#purchase li { float:left; padding-left:20px; font:bold 85% arial; margin-right:18px; background: url(http://l.yimg.com/a/i/us/nws/pv/ypv_sprite_main3.gif) no-repeat -8px -184px; }
+#purchase li.first { background:none; padding-left:2px; }
+#purchase li.last { margin-right:0; }
+#purchase li a.iim { display:none; }
+#recommend .vote { margin-right:8px; }
+#recommend .count { float:left; margin-left:5px; _display:inline; }
+
+/* north ads */
+#north { border: 1px solid #DDDDDD; display:none; text-align:left; margin-bottom:18px;background-color:#F7F7F7;}
+#north h4 { padding:12px 0 14px 16px;font-weight:bold; font-size:93%; color:#565656; }
+#north ul { padding-bottom:16px;  }
+#north ul li { font-size:96%; float:left;width:50%;*width:49%; }
+#north ul li a { font-weight:bold; text-decoration:none; margin: 0 15px; }
+#north ul li p { margin:1px 15px; line-height:14px;}
+#north ul li cite { font-weight:bold; color:#13850A; font-size:88%; margin: 0 15px; }
+#north ul li span { font-weight:bold; }
+
+/* Search Results */
+#ypv-search-results { margin:10px 14px 10px 0; }
+#ypv-search-results h3 { padding:7px 10px 5px 10px; border:1px solid #dcdcdc; border-width:1px 0; font-weight:bold; color:#314251; font-size:123.1%; background:#f6f6f6 url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) 0 -1750px repeat-x; }
+#ypv-search-results h4 { margin-bottom:5px; font-size:93%; font-weight:bold; color:#314251; }
+#ypv-search-results a { font-weight:bold; text-decoration:underline; }
+#ypv-search-results cite { font-weight:bold; color:#13850a; word-wrap:break-word; }
+#ypv-search-results p { margin-top:20px; }
+#ypv-search-results strong { font-weight:bold; }
+#ypv-search-results img { vertical-align:bottom; }
+#ypv-search-results .bd { padding:10px 0; }
+#ypv-search-results .col { float:left; width:430px; padding:5px 10px; overflow:hidden; }
+#ypv-search-results .col li p { margin:0; line-height:1.3em; } 
+#ypv-search-results .col cite { line-height:1.3em; }
+#ypv-search-results .col-first li { margin-bottom:25px; }
+#ypv-search-results .col-last { float:right; width:170px; background:url("http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png") no-repeat -17px -3500px; }
+#ypv-search-results .col-last li { margin-bottom:15px; font-size:85%; }
+#ypv-search-results .col-last li cite { font-weight:bold; }
+#ypv-search-results .no-ysm .search-cont { float:none; width:auto; }
+#ypv-search-results .no-ysm .ysm-cont { display:none; }
+
+/* Navigation */
+#navigation { position: relative; z-index: 2; }
+#navigation .primary { border-bottom:1px solid #d8d8dc; background:#366388 url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) 0 -250px repeat-x; }
+#navigation .primary li { float:left; }
+#navigation .primary a { position:relative; float:left; margin-right:8px; padding:6px 10px; color:#fff; font-size:85%; font-weight:bold; text-transform:uppercase; }
+#navigation .primary li.active a { padding:5px 9px 7px 9px; margin-bottom:-1px; border:1px solid #d8d8dc; border-width:1px 1px 0 1px; color:#314251; background:#fff; }
+#navigation .secondary { border:1px solid #dcdcdc; border-width:0 1px 1px 1px; background:#fff; }
+#navigation .secondary li { float:left; }
+#navigation .secondary a { float:left; margin-right:10px; padding:5px 9px; font-size:85%; font-weight:bold; }
+#navigation .secondary li.active a { color:#314251; }
+
+/* Search */
+.mod .search { position:relative; }
+.mod .search legend,
+.mod .search label { display:none; }
+.mod .search li.search-term { display:inline; float:right; width:144px; height:21px; margin-right:55px; }
+.mod .search li.search-term input { float:left; width:129px; border:1px solid #b9b9b9; padding:2px 3px; font-size:92%; }
+.mod .search li.search-type { display:inline; float:right; width:10em; margin-right:108px; *margin-right:107px; background:url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) 0 -740px repeat-x; }
+.mod .search li.search-type a { border:none; top:0; left:0; *left:1px; display:block; height:14px; margin-right:-2px; padding-left:6px; background:url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) 0 -720px no-repeat; }
+.mod .search li.search-type a:hover { text-decoration:none; }
+.mod .search li.search-type a span { position:relative; display:block; height:14px; padding-right:20px; background:url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) right -700px no-repeat; cursor:pointer; }
+.mod .search li button  { display:block; border:1px solid #ababab; background:#c6c6c6 url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) 0 -2933px repeat-x; line-height:8px; color:#3c4e5a; font-size:85%; font-weight:bold; font-family:arial,helvetica,clean,sans-serif; cursor:hand; cursor:pointer; }
+.mod .search li button span { display:block; line-height:17px; cursor:pointer; }
+.mod .search li.search-button { position:absolute; top:0px; right:7px; }
+.mod .search li.search-button button { width:53px; }
+.mod .search .search-inactive { color:#b9b9b9; }
+
+/* Menu Dropdown */
+.mod .yn-menu a, .mod .yn-menu-blog a  { position:relative; top:-2px; left:-2px; border:1px solid #fff; border-width:1px 1px 0 1px; outline:0; }
+.mod .yn-menu .menu-bd, .mod .yn-menu-blog .menu-bd  { display:none; }
+.mod .menu-active { z-index:999; margin-bottom:-2px; background-color:#ccc; position:relative; float:left; }
+.mod .menu-active a { z-index:4; padding-bottom:2px; border-color:#2574bc; background-color:#f5f6f7; }
+.mod .menu-active li { margin:0; padding:0; background:none; clear:left; }
+.mod .menu-active .menu-bd { position:absolute; top:13px; *top:14px; z-index:3; display:block; margin-top:2px; _padding:0 2px 2px 0; _overflow:hidden; }
+.mod .menu-active .menu-bd a { left:auto; top:auto; padding:0; border:0; }
+.mod .menu-active .menu-bd .menu-content { position:relative; z-index:5; border:1px solid #2574bc; background:#f5f6f7; }
+
+/* Iframe masks for menus */
+.mod .yn-menu iframe.yn-mask, 
+.mod .yn-menu-blog iframe.yn-mask { visibility:hidden; position:absolute; top:0; left:0; width:100%; height:100%; border:0; z-index:2; }
+.mod .yn-menu iframe.yn-mask2, 
+.mod .yn-menu-blog iframe.yn-mask2 { top:2px; left:2px; }
+.mod .yn-menu .shadow, 
+.mod .menu-active .menu-bd .shadow { position:absolute; width:100%; height:100%; _height:1000px; top:2px; left:2px; z-index:1; background:#ccc; zoom:1; }
+
+/* Menu Position */
+.mod .yn-menu1 .menu-bd, 
+.mod .yn-menu1 .menu-bd    { left:-2px; }
+.mod .yn-menu2 .menu-bd, 
+.mod .yn-menu2 .menu-bd    { right:2px; }
+
+/* Arrow Icon */
+.mod .yn-menu a span, .mod .yn-menu-blog a span       { background-image:url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png); background-repeat:no-repeat; }
+.mod .yn-menu .menu-hd1 span, .mod .yn-menu-blog .menu-hd1 span { background-position:right -1250px; padding-right:13px; }
+.mod .yn-menu .menu-hd2 span, .mod .yn-menu-blog .menu-hd2 span { background-position:-2px -946px; padding-left:23px; }
+.mod .menu-active .menu-hd1 span { background-position:right -1300px; }
+.mod .menu-active .menu-hd2 span { background-position:-2px -996px; }
+
+/* Popular Searches */
+/* NOTE: had to change #yn-popular-searches to .yn-popular-searches because there are two instances of the search box */
+.yn-popular-searches { background:url(http://l.yimg.com/a/i/us/nws/pv/ypv_sprite_vertical.gif) repeat-x left bottom; border:1px solid #dcdcdc; border-width:0 1px; padding:7px 0 7px 8px; *padding:6px 0 6px 8px; position:relative; z-index: 1; zoom:1; }
+.yn-popular-searches:after { content:"."; display:block; height:0; clear:both; visibility:hidden; }
+.yn-popular-searches h3 { float:left; text-transform:uppercase; font-weight:bold;  margin-left:20px; font-size:85%; padding: 8px 0 0 0; zoom:1; _display:inline; }
+.yn-popular-searches .popular-searches { height:2em; overflow:hidden; }
+.yn-popular-searches .popular-searches ul li { float:left;  padding:5px 0 0 25px; zoom:1; }
+.yn-popular-searches .popular-searches ul li.first { padding-left: 15px; }
+.yn-popular-searches .popular-searches ul li a { font-size:85%; color:#008EFB; font-weight:bold; white-space:nowrap; }
+.yn-popular-searches form { float:left; zoom:1; position:relative; }
+.yn-popular-searches form ul li { float:left; }
+.yn-popular-searches form input { font-weight:bold; background: #fff url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) no-repeat 5px -6594px; border:1px solid #1d99f8; font-size:85%; height:1.5em; margin-right:-1px; padding:4px 5px 3px 22px; *padding-top:5px; *padding-bottom:1px; width:18em; *width:17.5em; }
+.yn-popular-searches form .search-submit button { color:#fff; cursor:pointer; font-family: arial,helvetica,clean,sans-serif; font-weight:bold;background:#349bfe url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) repeat-x 0 -7321px; border:1px solid #1d99f8; *margin-top:1px; padding:3px 0; padding:3px 0 4px\9; *padding:2px 0 1px;  width:8em; }
+@media all and (-webkit-min-device-pixel-ratio:10000), not all and (-webkit-min-device-pixel-ratio:0){
+  .yn-popular-searches form .search-submit button { padding:4px 0; }
+}
+.yn-popular-searches form .yn-menu a.menu-trigger { display: none; padding:0; border: none; z-index: 0; position:absolute; width:23px; height:19px; top:4px; left:1px; text-indent:-9999px; background: url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) no-repeat 100% -7427px;}
+.yn-popular-searches form .yn-menu a.menu-trigger:hover { background: url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) no-repeat 100% -7397px; }
+/*.yn-popular-searches form .yn-menu a.menu-trigger span { display:none; }*/
+.yn-popular-searches form .menu-active a.menu-trigger { background: url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) no-repeat 100% -7397px; }
+.yn-popular-searches form .menu-active .menu-bd { position:absolute; top: 28px; left: 0px; font-size:85%; margin-top: 0px; z-index: 9999; _overflow: visible; }
+.yn-popular-searches form .menu-active .menu-bd fieldset { display: block; zoom: 1; position: relative; _overflow: visible; }
+.yn-popular-searches form .menu-active .menu-bd fieldset span { position: absolute; background: url(http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png) no-repeat 15px -7370px; width: 107px; top: -8px; *top:-7px; left: 0px; height: 8px; text-indent: -9999em; display: block; zoom: 1; }
+.yn-popular-searches form .menu-active .menu-bd fieldset legend { display:none; }
+.yn-popular-searches form .yn-menu .menu-bd .menu-content { border: 1px solid #9a9a9a; width: 107px; }
+.yn-popular-searches form .yn-menu .menu-bd input { position:absolute; top:0; left:-9999px; }
+.yn-popular-searches form .yn-menu .menu-bd label { display: block; padding: 5px; cursor: pointer; background: #fff; border-top: 1px dotted #ccc; color: #0058A6; }
+.yn-popular-searches form .yn-menu .menu-bd label:hover { background:#e2f0fc; text-decoration: none; }
+.yn-popular-searches form .yn-menu .menu-bd label.first { border-top: none; }
+.yn-popular-searches form .menu-active .menu-bd .shadow { _display: none; }
+.yn-popular-searches form .search-inactive { color: #888; }
+.yn-popular-searches form.search-js-enabled .yn-menu a.menu-trigger { display: block; }
+.yn-popular-searches form.search-js-enabled input { padding-left:28px; width:17.5em; *width:17em;}
+/* bottom search form */
+#yn-popular-searches-bottom { margin:40px 0; padding-top:5px; padding-bottom:5px; border-width:1px 0; border-color:#e3e3e3; background:none; }
+#yn-popular-searches-bottom form input { padding-bottom:4px; *padding-bottom:1px; }
+
+/* Miniassist (used on popular searches) - http://l.yimg.com/d/combo?s5/miniassist_200912081429.css */
+.miniassist *{position:static;margin:0;padding:0;border:0;font:13px arial,helvetica,clean,sans-serif;font-style:normal;font-weight:normal;float:none;}.miniassist li{list-style:none;}.miniassist{font:13px arial,helvetica,clean,sans-serif;background:#414e67;border:1px solid #222;color:#fff;line-height:18px;position:relative;text-align:left;display:none;z-index:1;}.open{display:block;}.hidden{display:none;}.miniassist a{color:#fff;text-decoration:none;}.miniassist ul{margin:6px;padding:0;}.miniassist li{margin-bottom:2px;white-space:nowrap;}.miniassist li a{display:block;padding:0 3px 1px 3px;_width:100%;}.miniassist li a:hover{background:#636f89;}.miniassist li a:focus{outline:#838da2 solid thin;}.miniassist li a:hover strong,.miniassist li a:focus strong{color:#fff;}.miniassist li a strong{color:#9ab3bc;font-weight:bold;}.miniassist li span{color:#fc0;text-decoration:none;}.miniassist li.spayt a,.miniassist li.spayt a strong,.miniassist li.spayt a:hover strong{color:#3ff;font-weight:bold;font-style:italic;}.miniassist .aria-live-region{position:absolute;left:-9999px;}
+/*bug 3407509 to fix pushdown ads z-index for miniassist*/
+.js .miniassist {z-index:1000001;_z-index:1000001 !important;}
+
+/* Clearfix */
+#ypv-detail .tools ul:after,
+#ypv-search-results .bd:after,
+.mod .menu-content:after,
+#navigation .primary:after,
+#navigation .secondary:after { content:"."; display:block; height:0; clear:both; visibility:hidden; }
+#ypv-detail .tools ul,
+#ypv-search-results .bd,
+.mod .menu-content,
+#navigation .primary,
+#navigation .secondary { zoom:1; }

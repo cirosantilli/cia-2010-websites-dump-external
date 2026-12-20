@@ -74,6 +74,92 @@
       }
     ]
   },
+  "https://web.archive.org/web/20130830020433id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130830020433/images/soc_1.jpg",
+    "used-by": [
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904191442",
+        "url": "http://cricket-enthusiast.com/icc-cwc2007.gif"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904201808",
+        "url": "http://cricket-enthusiast.com/index_02.jpg"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904230404",
+        "url": "http://cricket-enthusiast.com/index_01.jpg"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905003022",
+        "url": "http://cricket-enthusiast.com/blogs.php"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905015136",
+        "url": "http://cricket-enthusiast.com/howtoplay.php"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905021552",
+        "url": "http://cricket-enthusiast.com/index.php"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "keep-alive",
+        "content-length": "3278",
+        "date": "Fri, 30 Aug 2013 02:04:33 GMT",
+        "etag": "\"01415806bbccd1:0\"",
+        "last-modified": "Tue, 06 Nov 2012 22:10:16 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130904220049id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20130904220049/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904191442",
+        "url": "http://cricket-enthusiast.com/icc-cwc2007.gif"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904230404",
+        "url": "http://cricket-enthusiast.com/index_01.jpg"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905003022",
+        "url": "http://cricket-enthusiast.com/blogs.php"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905021552",
+        "url": "http://cricket-enthusiast.com/index.php"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "keep-alive",
+        "content-length": "20111",
+        "date": "Wed, 04 Sep 2013 22:00:48 GMT",
+        "etag": "\"08a1accfb4fce1:0\"",
+        "last-modified": "Mon, 13 May 2013 17:03:32 GMT",
+        "server": "ATS/3.2.4",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
   "https://web.archive.org/web/20130916020805id_/http://ak3.imgaft.com/images/soc_1.jpg": {
     "path": "ak3.imgaft.com/20130916020805/images/soc_1.jpg",
     "used-by": [
@@ -87,6 +173,11 @@
   "https://web.archive.org/web/20130916021003id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
     "path": "ak3.imgaft.com/20130916021003/images/WSB7_v1.jpg",
     "used-by": [
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905015136",
+        "url": "http://cricket-enthusiast.com/howtoplay.php"
+      },
       {
         "capture": "20130917112315",
         "site": "www.mygadgettech.com",

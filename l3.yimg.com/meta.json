@@ -1,4 +1,22 @@
 {
+  "https://web.archive.org/web/20120505205828id_/http://l3.yimg.com/bt/api/res/1.2/miQOCiPdxC4ijvHUmE3Hfw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Other/7535c121-62e0-442b-911e-9c0fbbfaed47.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120607000430id_/http://l3.yimg.com/bt/api/res/1.2/cNqoqQQP5Wc0x7ke3v_57A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/45d20d07-1552-473e-a11b-55668017b406.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l3.yimg.com/bt/api/res/1.2/MRY_.NhcDljdgOjdmp65Fw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_Arab_News/photo_1341916386781-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l3.yimg.com/bt/api/res/1.2/NR91Sm4e31n6Pv2gyS.Yxw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/ahramgate.xa/2012-634752118340255463-25_main_thumb150x95.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l3.yimg.com/bt/api/res/1.2/UJyOZIN0rgjs_5fHfj09lA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_Arab_News/photo_1341917518660-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l3.yimg.com/bt/api/res/1.2/ahQzAYq6H1Cdn5TifySfzA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/BBC_Arabic_Homepage/120710111333_paris_304x171_x_nocredit.jpg": {
+    "status": "missing"
+  },
   "https://web.archive.org/web/20130629232001id_/http://l3.yimg.com/bt/api/res/1.2/I5OCudNqY3NnV0Q1.giVmA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/92858730-1-400x240_original.jpg": {
     "status": "missing-lookup-only",
     "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
@@ -61,7 +79,6 @@
     ]
   },
   "https://web.archive.org/web/20131010103247id_/http://l3.yimg.com/bt/api/res/1.2/QQGpZEJA_REowDXnxi7sAA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/LiveScience.com/air-pollution-110224-02.jpg1348180509": {
-    "content_type": "image/jpeg",
     "path": "l3.yimg.com/20131010103247/bt/api/res/1.2/QQGpZEJA_REowDXnxi7sAA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/LiveScience.com/air-pollution-110224-02.jpg1348180509",
     "used-by": [
       {
@@ -69,7 +86,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/weather.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131015072359id_/http://l3.yimg.com/bt/api/res/1.2/TIU4hPwAJEFhjy7d.FZ9nQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/gma/us.abcnews.go.com/gty_vaccine_rf_kb_130926_16x9_992.jpg": {
     "path": "l3.yimg.com/20131015072359/bt/api/res/1.2/TIU4hPwAJEFhjy7d.FZ9nQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/gma/us.abcnews.go.com/gty_vaccine_rf_kb_130926_16x9_992.jpg",
@@ -262,7 +280,6 @@
     ]
   },
   "https://web.archive.org/web/20131224024315id_/http://l3.yimg.com/bt/api/res/1.2/78OtRjTDBwmYFWPt7Gis.w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/The%20Verge/Screen_Shot_2013-09-26_at_4.03.06_PM_large.png": {
-    "content_type": "image/jpeg",
     "path": "l3.yimg.com/20131224024315/bt/api/res/1.2/78OtRjTDBwmYFWPt7Gis.w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/The%20Verge/Screen_Shot_2013-09-26_at_4.03.06_PM_large.png",
     "used-by": [
       {
@@ -270,7 +287,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/tech.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131224030101id_/http://l3.yimg.com/bt/api/res/1.2/rWZXtSI2y2GLL1gS6hkBVA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T225659Z_1_CBRE98P1RR600_RTROPTP_2_USA.JPG": {
     "path": "l3.yimg.com/20131224030101/bt/api/res/1.2/rWZXtSI2y2GLL1gS6hkBVA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T225659Z_1_CBRE98P1RR600_RTROPTP_2_USA.JPG",
@@ -303,7 +321,6 @@
     ]
   },
   "https://web.archive.org/web/20131224030927id_/http://l3.yimg.com/bt/api/res/1.2/tLrTNVuDyUSrk_JPGO82tw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/SPACE.com/Source_of_Space_Weather,_Northern-f950e3e41cfe1d4aac419d57389d2ca8": {
-    "content_type": "image/jpeg",
     "path": "l3.yimg.com/20131224030927/bt/api/res/1.2/tLrTNVuDyUSrk_JPGO82tw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/SPACE.com/Source_of_Space_Weather,_Northern-f950e3e41cfe1d4aac419d57389d2ca8",
     "used-by": [
       {
@@ -311,7 +328,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/weather.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131224032805id_/http://l3.yimg.com/bt/api/res/1.2/dv_1tIRvg8AuZ_lFOZZzZg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/d8a77d317b457f203e0f6a7067009242.jpg": {
     "path": "l3.yimg.com/20131224032805/bt/api/res/1.2/dv_1tIRvg8AuZ_lFOZZzZg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/d8a77d317b457f203e0f6a7067009242.jpg",
@@ -324,7 +342,6 @@
     ]
   },
   "https://web.archive.org/web/20131224033510id_/http://l3.yimg.com/bt/api/res/1.2/nrFvtoQVP6RXXkwmHqAE8g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/LiveScience.com/Wildfire-grass.jpg1380218560": {
-    "content_type": "image/jpeg",
     "path": "l3.yimg.com/20131224033510/bt/api/res/1.2/nrFvtoQVP6RXXkwmHqAE8g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/LiveScience.com/Wildfire-grass.jpg1380218560",
     "used-by": [
       {
@@ -332,7 +349,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/weather.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131224035211id_/http://l3.yimg.com/bt/api/res/1.2/wrI5C5yZwRZ9bdyBM3vogw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/05f0d52997ef8d203e0f6a706700c294.jpg": {
     "path": "l3.yimg.com/20131224035211/bt/api/res/1.2/wrI5C5yZwRZ9bdyBM3vogw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/05f0d52997ef8d203e0f6a706700c294.jpg",
@@ -445,7 +463,6 @@
     ]
   },
   "https://web.archive.org/web/20131224050420id_/http://l3.yimg.com/bt/api/res/1.2/enamOAi.Jwzvzaz0fuxUwg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/The%20Verge/Clipboard02_large.png": {
-    "content_type": "image/jpeg",
     "path": "l3.yimg.com/20131224050420/bt/api/res/1.2/enamOAi.Jwzvzaz0fuxUwg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/The%20Verge/Clipboard02_large.png",
     "used-by": [
       {
@@ -453,7 +470,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/tech.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131224050604id_/http://l3.yimg.com/bt/api/res/1.2/HyRDd9pSS1ZP3kj15HOSJw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T204610Z_1_CBRE98P1LPD00_RTROPTP_2_CBUSINESS-US-ECONOMY-DEBT.JPG": {
     "path": "l3.yimg.com/20131224050604/bt/api/res/1.2/HyRDd9pSS1ZP3kj15HOSJw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T204610Z_1_CBRE98P1LPD00_RTROPTP_2_CBUSINESS-US-ECONOMY-DEBT.JPG",

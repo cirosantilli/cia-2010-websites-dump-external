@@ -1,0 +1,194 @@
+/*------------------------------------------------------*/
+/* Glassy Template */
+/* Design & Develpment By: Erik Stern */
+/* Version 1.0 */
+/*------------------------------------------------------*/
+
+/*------------------------------------------------------*/
+/* Reset Styles */
+/*------------------------------------------------------*/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, img, sub, sup, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, thead, tr, th, td, button {margin: 0;padding: 0;border: 0;outline: 0;font-weight: inherit;font-style: inherit;font-size: 100%;font-family: Century Gothic, Arial, Sans-Serif;vertical-align: baseline;}
+:focus {outline: 0;}
+body {line-height: 1;color: #333;padding:0;margin:0;font-family: Century Gothic, Arial, Sans-Serif;font-size:13px;height:100%; font-weight:normal;}
+ol, ul {list-style: none;}
+table {border-collapse: separate;border-spacing: 0;}
+caption, th, td {font-weight: normal;text-align: left;}
+
+/*------------------------------------------------------*/
+/* Link Styles */
+/*------------------------------------------------------*/
+a {color:#fff;text-decoration:none;}
+a:hover {text-decoration:underline;cursor:pointer;color:#ccc;}
+
+/*------------------------------------------------------*/
+/* General Styles */
+/*------------------------------------------------------*/
+.clear {clear: both;}
+.right {float:right;overflow:hidden;}
+.left {float:left;overflow:hidden;}
+input, textarea {border:1px solid #ccc;padding:2px;font-size:14px;color:#777;}
+
+/*------------------------------------------------------*/
+/* Header Styles */
+/*------------------------------------------------------*/
+#topColoredBar {height:18px;}
+#headerContent {margin:0 auto;width:1018px;}
+#logo {color:#fff;font-size:35px;height:50px;float:left;margin:-65px 0 0 15px;text-shadow:1px 1px #000;width:555px;overflow:hidden;line-height:40px;font-weight:normal;}
+#logo a{color:#fff;}
+#logoBadge a {color:#333;display:block;}
+#logo a:hover{color:#ccc;text-decoration:none;}
+#logoBadge a:hover {color:#555;text-decoration:none;}
+#logoBadge {text-shadow: 1px 1px #fff;color:#333;height:85px;width:81px;float:left;text-align:center;padding:10px 15px 0 1px;font-size:35px;font-weight:bold;margin-left:20px;}
+
+
+/* Search Box */
+#searchBox {float:right;margin-right:20px;}
+#searchBox form {height:78px;width:315px;}
+#searchBox form input {background:none;border:none;margin:23px 0 0 35px;color:#333;float:left;font-size:13px;width:218px;text-transform:uppercase;}
+#searchBox form .searchSubmit input {float:right;margin:24px 32px 0 0;width:14px;height:14px;}
+
+/*------------------------------------------------------*/
+/* Main Styles */
+/*------------------------------------------------------*/
+#main {min-height:391px;clear:both;}
+#mainContent {margin:0 auto;width:978px;padding-top:10px;}
+
+/*------------------------------------------------------*/
+/* Content Styles */
+/*------------------------------------------------------*/
+#leftCol {width:390px;margin:20px 0 0 29px;display:inline;}
+#rightCol {width:541px;}
+
+#fullCol {width:923px;background:red;margin:19px 0 0 27px;}
+#leftCol2 {width:617px;}
+#rightCol2 {width:287px;}
+
+/* Lander Left NaimageTitleLgv */
+#leftCol h2 {font-size:20px;height:29px;line-height:20px;text-transform:uppercase;text-shadow:1px 1px #333;color:#fff;padding:10px 15px;font-weight:normal;}
+#leftCol .leftNav {width:389px;margin:0;padding:0;z-index:999;position:relative;}
+#leftCol .leftNav ul li {padding:0 0 0 20px;color:#fff;font-size:22px;overflow:hidden;font-weight:600; }
+#leftCol .leftNav ul li a {display:block;padding:0;height:46px;line-height:36px;color:#fff;text-shadow:1px 1px #333;}
+#leftCol .leftNav ul li a:hover {text-decoration:none;color:#ddd;}
+
+/* Lander Right Nav */
+#rightCol .mainImage .mainImageInner {padding:19px;margin:21px 0 0 6px;}
+#rightCol .mainImage .mainImageInner .imageTitleLg {text-align:right;font-size:22px;height:45px;color:#fff;position:absolute;margin-top:204px;width:466px;line-height:45px;padding-right:15px;font-weight:600;}
+#rightCol .mainImage .mainImageInner .imageTitleLg a:hover {text-decoration:none;} /* Apply Color1 to hover */
+#rightCol .mainImage .mainImageInner .photo {border:1px solid #3d444c;position:relative;width:481px;}
+
+/* Bottom Section */
+.bottomSection {margin:0 auto;width:920px;margin-top:21px;}
+.bottomSection .smBox {width:253px;height:143px;margin: 0 20px 0 0;padding:17px;float:left;}
+.bottomSection .smBox .regImage {margin:0;padding:0;width:159px;height:65px;float:left;position:absolute;z-index:1;}
+.bottomSection .smBox .shadowImage {width:94px;overflow:hidden;position:absolute;z-index:2;margin-left:159px;}
+.bottomSection .smBox .shadowOverlay {width:94px;position:absolute;z-index:300;margin-left:159px;}
+.bottomSection .smBox .imageTitleSm {clear:both;text-align:right;font-size:22px;line-height:45px;height:45px;color:#fff;position:absolute;background: #000;width:241px;overflow:hidden;padding-right:12px;margin-top:65px;font-weight:600; }
+.bottomSection .smBox .imageTitleSm a:hover {text-decoration:none;}
+
+/* Lander Tag Clouds */
+.bottomSection .tags {color:#fff;}
+.bottomSection .tags .tagInner {width:286px;overflow:hidden;margin-bottom:15px;}
+.bottomSection .tags .tagInner h4 {font-size:20px;text-transform:uppercase;border-bottom:1px solid #000;padding:0 0 8px 0;margin:0;text-shadow:1px 1px #000;line-height:25px; font-weight:normal;}
+.bottomSection .tags .tagInner ul {padding-top:5px;border-top:1px solid #2f353c;}
+.bottomSection .tags .tagInner ul li, #rightCol2 .tagInner ul li, #rightCol3 .tagInner ul li {margin:0 12px 5px 0;line-height:20px;width:auto;text-shadow:1px 1px #000;font-weight:600;}
+.bottomSection .tags .tagInner ul li a, #rightCol2 .tagInner ul li a, #rightCol3 .tagInner ul li a {color:#fff;text-decoration:none;}
+.bottomSection .tags .tagInner ul li.size1, #rightCol2 .tagInner ul li.size1, #rightCol3 .tagInner ul li.size1 {font-size:22px;}
+.bottomSection .tags .tagInner ul li.size2, #rightCol2 .tagInner ul li.size2, #rightCol3 .tagInner ul li.size2 {font-size:20px;}
+.bottomSection .tags .tagInner ul li.size3, #rightCol2 .tagInner ul li.size3, #rightCol3 .tagInner ul li.size3 {font-size:18px;}
+.bottomSection .tags .tagInner ul li.size4, #rightCol2 .tagInner ul li.size4, #rightCol3 .tagInner ul li.size4 {font-size:16px;}
+.bottomSection .tags .tagInner ul li.size5, #rightCol2 .tagInner ul li.size5, #rightCol3 .tagInner ul li.size5 {font-size:14px;}
+.bottomSection .tags .tagInner ul li.size6, #rightCol2 .tagInner ul li.size6, #rightCol3 .tagInner ul li.size6 {font-size:12px;}
+#rightCol2 .tagInner h4, #rightCol3 .tagInner h4 {font-size:20px;text-transform:uppercase;border-bottom:1px solid #000;padding:0 0 8px 0;margin:0;text-shadow:1px 1px #000;color:#fff;}
+#rightCol2 .tagInner ul, #rightCol3 .tagInner ul  {padding-top:5px;border-top:1px solid #454a50;}
+
+
+/*Results Tag Clouds */
+.bottomSection .tags {color:#fff;}
+.bottomSection .tags .tagInner2 {width:286px;overflow:hidden;margin-bottom:15px;}
+.bottomSection .tags .tagInner2 h4 {font-size:20px;text-transform:uppercase;border-bottom:1px solid #000;padding:0 0 8px 0;margin:0;text-shadow:1px 1px #000;line-height:25px; font-weight:normal;}
+.bottomSection .tags .tagInner2 ul {padding-top:5px;border-top:1px solid #2f353c;}
+.bottomSection .tags .tagInner2 ul li, #rightCol2 .tagInner ul li, #rightCol3 .tagInner ul li {margin:0 12px 5px 0;width:auto;text-shadow:1px 1px #000;font-weight:normal;}
+.bottomSection .tags .tagInner2 ul li a, #rightCol2 .tagInner ul li a, #rightCol3 .tagInner ul li a {color:#fff;text-decoration:none;}
+.bottomSection .tags .tagInner2 ul li.size1, #rightCol2 .tagInner ul li.size1, #rightCol3 .tagInner ul li.size1 {font-size:22px;}
+.bottomSection .tags .tagInner2 ul li.size2, #rightCol2 .tagInner ul li.size2, #rightCol3 .tagInner ul li.size2 {font-size:20px;}
+.bottomSection .tags .tagInner2 ul li.size3, #rightCol2 .tagInner ul li.size3, #rightCol3 .tagInner ul li.size3 {font-size:18px;}
+.bottomSection .tags .tagInner2 ul li.size4, #rightCol2 .tagInner ul li.size4, #rightCol3 .tagInner ul li.size4 {font-size:16px;}
+.bottomSection .tags .tagInner2 ul li.size5, #rightCol2 .tagInner ul li.size5, #rightCol3 .tagInner ul li.size5 {font-size:14px;}
+.bottomSection .tags .tagInner2 ul li.size6, #rightCol2 .tagInner ul li.size6, #rightCol3 .tagInner ul li.size6 {font-size:12px;}
+#rightCol2 .tagInner h4, #rightCol3 .tagInner2 h4 {font-size:20px;text-transform:uppercase;border-bottom:1px solid #000;padding:0 0 8px 0;margin:0;text-shadow:1px 1px #000;color:#fff;}
+#rightCol2 .tagInner ul, #rightCol3 .tagInner2 ul  {padding-top:5px;border-top:1px solid #454a50;}
+
+
+
+
+
+/* Results Left Col */
+#leftCol2 h2 {height:45px;width:100%;line-height:40px;font-size:25px;color:#fff;text-shadow:1px 1px #000;padding:0 15px;font-weight:normal;margin-top:30px;overflow:hidden;}
+#leftCol2 h2 span {font-weight:normal;}
+/* Results Right Col */
+#rightCol2 {width:235px;height:500px;margin-top:20px;padding:27px 26px 27px 27px;}
+
+/* Results Left Nav */
+#leftCol2 .results {margin:20px 0 30px 19px;font-weight:normal;}
+#leftCol2 .resultsRow {width:576px;}
+#leftCol2 .resultsRow h3 a {font-size:20px;color:#fff;text-decoration:none;font-weight:normal; letter-spacing: 1px; }
+#leftCol2 .resultsRow h3 a:hover {text-decoration:none;color:#ccc;font-weight:normal;}
+#leftCol2 .resultsRow p {color:#979797;margin:10px 0;font-size:14px;line-height:18px;font-weight:normal;}
+#leftCol2 .resultsRow .link a {color:#fff;font-size:14px;padding:0 0 0 18px;font-weight:normal;}
+#leftCol2 .resultsRow .dividerBar {height:2px;margin:15px 0;}
+
+
+/*------------------------------------------------------*/
+/* Footer Styles */
+/*------------------------------------------------------*/
+#footer {color:#fff;height:400px;}
+#footerContent {margin:0 auto;width:920px;}
+#footerContentInner {margin:6px 37px 0 7px;font-size:15px;}
+
+/* Bottom Nav */
+#footerContent .copyright {float:right;font-size:15px;padding-top:39px;text-shadow:1px 1px #222;}
+#footerContent .bottomNav {float:right;font-size:15px;padding-top:39px;}
+#footerContent .bottomNav ul li {display:inline;}
+#footerContent .bottomNav ul li a {color:#fff;text-decoration:none;text-shadow:1px 1px #222;}
+#footerContent .bottomNav ul li a:hover {color:#999;}
+#footerContent .bottomNav ul li span {padding:0 10px;}
+
+/*------------------------------------------------------*/
+/* New Styles - 5-18-10 */
+/*------------------------------------------------------*/
+.headerSpacer {height:20px;}
+.headerText {margin:0 30px -17px 30px;background:#1d242c;padding:15px;color:#fff;font-size:13px;border:1px solid #171c22;text-shadow:1px 1px #000;}
+.footerText {margin:0 30px 20px 30px;background:#1d242c;padding:15px;color:#fff;font-size:13px;border:1px solid #293039;text-shadow:1px 1px #000;}
+
+.forSale {color:#fff;font-size:14px;padding:10px;font-weight:bold;width:978px;margin:0 auto;text-shadow:1px 1px #333;text-align:center; font-family:arial;}
+.forSale a {color:#fff;}
+
+#logo2 {color:#fff;font-size:40px;height:80px;float:left;margin:-68px 0 0 15px;text-shadow:1px 1px #000;width:552px;overflow:hidden; line-height:35px; font-weight:normal;}
+#logo2 a{color:#fff;}
+#logo2 a:hover{color:#ccc;text-decoration:none;}
+#slogan {margin:0px 0 10px 0;font-size:15px;text-indent:2px;color:#eee;text-shadow:1px 1px #000;height:30px;width:550px;overflow:hidden;}
+
+#bannerAd728x90 {width:728px;height:90px;border:1px solid #293039;margin:0 auto;margin-bottom:20px;}
+
+.shareThis img {vertical-align:middle;padding:0 0 4px;}
+
+#footerContent .bottomNav {margin-bottom:30px;}
+#footerContent .shareThis {float:right;font-size:15px;padding:8px 10px 5px;background:#3a4149;border:1px solid #323941;width:900px;}
+#footerContent .shareThis ul li {display:inline;float:right;}
+#footerContent .shareThis ul li a {color:#fff;text-decoration:none;text-shadow:1px 1px #222;}
+#footerContent .shareThis ul li a:hover {color:#999;}
+#footerContent .shareThis ul li span {padding:0 5px;}
+
+.contentText {color:#fff;width:580px;}
+.contentText p {margin-bottom:15px;}
+#rightCol3 {width:235px;margin-top:20px;padding:27px 26px 27px 27px;}
+.contentText form tr.row {height:50px;}
+.contentText form .input {margin-top:15px;color:#333;background:#fff;padding:5px;}
+.row2 {vertical-align:top;padding:20px 15px 0 0;}
+.sitemap {font-size:15px;line-height:20px;}
+
+#siteLinks {float:left; clear:both; margin:10px 0 0 15px; width:500px;}
+#siteLinks li {float:left; width:225px; padding:0px 10px 10px 0px;}
+#siteLinks li a {padding-right:16px;}
+
+#webResultsLabel{color:#fff;font-size:16px;}

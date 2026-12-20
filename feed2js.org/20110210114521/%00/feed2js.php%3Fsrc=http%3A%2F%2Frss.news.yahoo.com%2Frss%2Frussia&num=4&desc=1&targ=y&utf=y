@@ -1,0 +1,17 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/russia/*http://news.yahoo.com/s/afp/20110210/wl_afp/russiadisasterfire" target="_blank">Eight die in Russian warehouse fire (AFP)</a><br />');
+document.write('AFP - Eight people died early Thursday after a fire ripped through a warehouse storing household goods and cleaning products in the city of Perm in the Russian Urals, the emergency ministry said.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/russia/*http://news.yahoo.com/s/ap/20110210/ap_on_re_as/as_japan_russia" target="_blank">Japan FM slams Russian stance on disputed islands (AP)</a><br />');
+document.write('AP - Japan\'s foreign minister said Thursday that Russia has no legal right to occupy several disputed islands that have kept the two countries at odds for decades, despite Moscow\'s increasingly assertive stance.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/russia/*http://news.yahoo.com/s/nm/20110210/wl_nm/us_japan_russia" target="_blank">Japan watches Russian military near disputed isles (Reuters)</a><br />');
+document.write('Reuters - Japan is closely monitoring stepped-up activity by Russia\'s military near disputed islands, Japan\'s chief spokesman said Thursday after Moscow said it would deploy new weapons to the area.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/russia/*http://news.yahoo.com/s/ap/20110209/ap_on_re_eu/eu_russia_airport_bombing" target="_blank">Moscow airport bomber named, his siblings arrested (AP)</a><br />');
+document.write('AP - Russian authorities have named the suspected suicide bomber of Moscow\'s airport and arrested his teenage brother and sister, officials said Wednesday.');
+document.write('</li>');
+document.write('</ul></div>');

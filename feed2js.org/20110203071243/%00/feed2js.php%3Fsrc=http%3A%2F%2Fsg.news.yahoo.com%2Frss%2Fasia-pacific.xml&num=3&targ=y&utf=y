@@ -1,0 +1,11 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://sg.news.yahoo.com/afp/20110203/tap-australia-weather-storm-5a1703c.html" target="_blank">Australia reels from once-in-a-century cyclone</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://sg.news.yahoo.com/rtrs/20110203/tap-oukwd-uk-pakistan-usa-shooting-428a471.html" target="_blank">Pakistan court extends detention of U.S. diplomat</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://sg.news.yahoo.com/afp/20110203/tap-lifestyle-asia-holiday-lunar-2a5be5e.html" target="_blank">Fireworks, dances greet Year of the Rabbit</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

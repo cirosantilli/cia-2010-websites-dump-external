@@ -128,6 +128,9 @@
     "status": "missing-lookup-only",
     "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
   },
+  "https://web.archive.org/web/20110219174929id_/http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/exciting-travel.swf": {
+    "status": "missing"
+  },
   "https://web.archive.org/web/20110624175340id_/http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/autism-news.swf": {
     "status": "missing-lookup-only",
     "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."

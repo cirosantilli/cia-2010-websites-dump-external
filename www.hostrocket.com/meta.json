@@ -1,0 +1,66 @@
+{
+  "https://web.archive.org/web/20110202210311id_/http://www.hostrocket.com/images/bg_footer.gif": {
+    "path": "www.hostrocket.com/20110202210311/images/bg_footer.gif",
+    "used-by": [
+      {
+        "site": "feasting-today.com",
+        "capture": "20110202183557",
+        "url": "http://feasting-today.com/favicon.ico"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1412",
+        "date": "Wed, 02 Feb 2011 21:03:14 GMT",
+        "etag": "\"40a0047-584-45a4243e0f400\"",
+        "last-modified": "Mon, 27 Oct 2008 20:49:20 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202211559id_/http://www.hostrocket.com/images/bg_shadow.gif": {
+    "path": "www.hostrocket.com/20110202211559/images/bg_shadow.gif",
+    "used-by": [
+      {
+        "site": "feasting-today.com",
+        "capture": "20110202183557",
+        "url": "http://feasting-today.com/favicon.ico"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "87",
+        "date": "Wed, 02 Feb 2011 21:16:02 GMT",
+        "etag": "\"40a0061-57-45a4243f03640\"",
+        "last-modified": "Mon, 27 Oct 2008 20:49:21 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110203031906id_/http://www.hostrocket.com/style_new.css": {
+    "path": "www.hostrocket.com/20110203031906/style_new.css",
+    "used-by": [
+      {
+        "site": "feasting-today.com",
+        "capture": "20110202183557",
+        "url": "http://feasting-today.com/favicon.ico"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "38814",
+        "date": "Thu, 03 Feb 2011 03:19:11 GMT",
+        "etag": "\"4e58663-979e-499c25d3fa580\"",
+        "last-modified": "Thu, 13 Jan 2011 23:06:14 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "x-pad": "avoid browser bug"
+      }
+    }
+  }
+}

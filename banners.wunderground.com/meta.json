@@ -1,4 +1,58 @@
 {
+  "https://web.archive.org/web/20070122130016id_/http://banners.wunderground.com/banner/infobox_both/language/www/global/stations/40689.gif": {
+    "path": "banners.wunderground.com/20070122130016/banner/infobox_both/language/www/global/stations/40689.gif",
+    "used-by": [
+      {
+        "site": "mid-east-news.com",
+        "capture": "20100517071433",
+        "url": "http://mid-east-news.com/news.htm"
+      }
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 22 Jan 2007 13:00:13 GMT",
+        "expires": "Mon, 22 Jan 2007 13:20:13 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.4.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100530055435id_/http://banners.wunderground.com/banner/infobox_both/language/www/global/stations/40180.gif": {
+    "path": "banners.wunderground.com/20100530055435/banner/infobox_both/language/www/global/stations/40180.gif",
+    "used-by": [
+      {
+        "site": "mid-east-news.com",
+        "capture": "20100517071433",
+        "url": "http://mid-east-news.com/news.htm"
+      }
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 30 May 2010 05:54:36 GMT",
+        "expires": "Sun, 30 May 2010 06:14:36 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.4.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129203705id_/http://banners.wunderground.com/banner/infobox_both/language/www/global/stations/41194.gif": {
+    "path": "banners.wunderground.com/20110129203705/banner/infobox_both/language/www/global/stations/41194.gif",
+    "used-by": [
+      {
+        "site": "mid-east-news.com",
+        "capture": "20100517071433",
+        "url": "http://mid-east-news.com/news.htm"
+      }
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 29 Jan 2011 20:37:05 GMT",
+        "expires": "Sat, 29 Jan 2011 20:57:05 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.4.0"
+      }
+    }
+  },
   "https://web.archive.org/web/20110203080130id_/http://banners.wunderground.com/weathersticker/infobox_both/language/www/global/stations/67774.gif": {
     "path": "banners.wunderground.com/20110203080130/weathersticker/infobox_both/language/www/global/stations/67774.gif",
     "used-by": [
@@ -14,15 +68,25 @@
       }
     ]
   },
-  "https://web.archive.org/web/20110208181448id_/http://banners.wunderground.com/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif": {
+  "https://web.archive.org/web/20110208181210id_/http://banners.wunderground.com/weathersticker/infobox_both/language/farsi/global/stations/40754.gif": {
+    "path": "banners.wunderground.com/20110208181210/weathersticker/infobox_both/language/farsi/global/stations/40754.gif",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20110208071938",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
     "http": {
       "headers": {
         "connection": "close",
-        "date": "Tue, 08 Feb 2011 18:14:48 GMT",
-        "expires": "Tue, 08 Feb 2011 18:19:48 GMT",
+        "date": "Tue, 08 Feb 2011 18:12:10 GMT",
+        "expires": "Tue, 08 Feb 2011 18:32:10 GMT",
         "server": "Apache/1.3.33 (Unix) PHP/4.4.0"
       }
-    },
+    }
+  },
+  "https://web.archive.org/web/20110208181448id_/http://banners.wunderground.com/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif": {
     "path": "banners.wunderground.com/20110208181448/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif",
     "used-by": [
       {
@@ -30,17 +94,17 @@
         "site": "all-futbol.com",
         "url": "http://all-futbol.com/"
       }
-    ]
-  },
-  "https://web.archive.org/web/20130817104709id_/http://banners.wunderground.com/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif": {
+    ],
     "http": {
       "headers": {
         "connection": "close",
-        "date": "Sat, 17 Aug 2013 10:47:09 GMT",
-        "expires": "Sat, 17 Aug 2013 10:52:09 GMT",
-        "server": "Apache/1.3.42 (Unix) PHP/5.3.2"
+        "date": "Tue, 08 Feb 2011 18:14:48 GMT",
+        "expires": "Tue, 08 Feb 2011 18:19:48 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.4.0"
       }
-    },
+    }
+  },
+  "https://web.archive.org/web/20130817104709id_/http://banners.wunderground.com/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif": {
     "path": "banners.wunderground.com/20130817104709/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif",
     "used-by": [
       {
@@ -48,7 +112,33 @@
         "site": "all-futbol.com",
         "url": "http://all-futbol.com/"
       }
-    ]
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 17 Aug 2013 10:47:09 GMT",
+        "expires": "Sat, 17 Aug 2013 10:52:09 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/5.3.2"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130904185055id_/http://banners.wunderground.com/banner/infobox_both/language/www/global/stations/41194.gif": {
+    "path": "banners.wunderground.com/20130904185055/banner/infobox_both/language/www/global/stations/41194.gif",
+    "used-by": [
+      {
+        "site": "mid-east-news.com",
+        "capture": "20131014122658",
+        "url": "http://mid-east-news.com/news.php"
+      }
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 04 Sep 2013 18:50:55 GMT",
+        "expires": "Wed, 04 Sep 2013 19:10:55 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/5.3.2"
+      }
+    }
   },
   "https://web.archive.org/web/20130906203805id_/http://banners.wunderground.com/weathersticker/infobox_both/language/www/global/stations/67774.gif": {
     "path": "banners.wunderground.com/20130906203805/weathersticker/infobox_both/language/www/global/stations/67774.gif",
@@ -69,5 +159,41 @@
         "url": "http://financecentraltoday.com/index.php"
       }
     ]
+  },
+  "https://web.archive.org/web/20131126200918id_/http://banners.wunderground.com/banner/infobox_both/language/www/global/stations/40689.gif": {
+    "path": "banners.wunderground.com/20131126200918/banner/infobox_both/language/www/global/stations/40689.gif",
+    "used-by": [
+      {
+        "site": "mid-east-news.com",
+        "capture": "20131014122658",
+        "url": "http://mid-east-news.com/news.php"
+      }
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 26 Nov 2013 20:09:18 GMT",
+        "expires": "Tue, 26 Nov 2013 20:29:18 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/5.3.2"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131225130122id_/http://banners.wunderground.com/banner/infobox_both/language/www/global/stations/40180.gif": {
+    "path": "banners.wunderground.com/20131225130122/banner/infobox_both/language/www/global/stations/40180.gif",
+    "used-by": [
+      {
+        "site": "mid-east-news.com",
+        "capture": "20131014122658",
+        "url": "http://mid-east-news.com/news.php"
+      }
+    ],
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 25 Dec 2013 13:01:22 GMT",
+        "expires": "Wed, 25 Dec 2013 13:21:22 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/5.3.2"
+      }
+    }
   }
 }

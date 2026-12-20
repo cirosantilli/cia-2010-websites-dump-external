@@ -2,6 +2,9 @@
   "https://web.archive.org/web/20130217042232id_/http://hits.guardian.co.uk/b/ss/guardiangu-feeds/1/H.25.2d/7363?ns=guardian&pageName=Letters%3A+Hope+for+peace+in+Philippines%3AArticle%3A1867667&ch=World+news&c3=Guardian&c4=Philippines+%28News%29%2CAsia+Pacific+%28News%29%2CWorld+news%2CTerrorism+-+international&c5=Unclassified%2CNot+commercially+useful&c6=&c7=13-Feb-14&c8=1867667&c9=Article&c10=Letter&c11=World+news&c13=&c25=&c30=content&c42=News&h2=GU%2FNews%2FWorld+news%2FPhilippines": {
     "status": "failed-http-403"
   },
+  "https://web.archive.org/web/20130729071932id_/http://hits.guardian.co.uk/b/ss/guardiangu-feeds/1/H.25.4/86498?ns=guardian&pageName=Article%3Aegypt-time-back-down-editorial%3A1943072&ch=Comment+is+free&c3=Guardian&c4=Egypt+%28News%29%2CArab+and+Middle+East+unrest+%28News%29%2CMuslim+Brotherhood%2CMiddle+East+and+North+Africa+%28News%29+MENA%2CAfrica+%28News%29%2CMohamed+Morsi%2CWorld+news&c5=Unclassified%2CNot+commercially+useful&c6=Editorial+%28Guardian%29&c7=2013%2F07%2F28+10%3A15&c8=1943072&c9=Blog&c10=News%2CEditorial&c13=&c19=GUK&c25=Comment+is+free&c47=UK&c64=UK&c65=Egypt%3A+time+to+back+down&c66=Comment+is+free&c72=&c73=&c74=&c75=&h2=GU%2FComment+is+free%2FComment+is+free%2Fblog%2FComment+is+free": {
+    "status": "failed"
+  },
   "https://web.archive.org/web/20130814052418id_/http://hits.guardian.co.uk/b/ss/guardiangu-feeds/1/H.22.2/44033?ns=guardian&pageName=From+the+archive%252C+8+February+1964%253A+Mafia+setback%253A+alleged+leader+surrend%253AArticle%253A1516652&ch=From+the+Guardian&c3=Guardian&c4=Mafia+%2528News%2529%252CWorld+news%252CItaly+%2528News%2529&c5=Not+commercially+useful&c6=George+Armstrong&c7=11-Feb-08&c8=1516652&c9=Article&c10=&c11=From+the+Guardian&c13=From+the+archive+%2528Guardian+series%2529&c25=&c30=content&h2=GU%252FFrom+the+Guardian%252FMafia": {
     "http": {
       "headers": {
@@ -22,8 +25,6 @@
     }
   },
   "https://web.archive.org/web/20130814052426id_/http://hits.guardian.co.uk/b/ss/guardiangu-feeds/1/H.22.2/44033?ns=guardian&pageName=From+the+archive%2C+8+February+1964%3A+Mafia+setback%3A+alleged+leader+surrend%3AArticle%3A1516652&ch=From+the+Guardian&c3=Guardian&c4=Mafia+%28News%29%2CWorld+news%2CItaly+%28News%29&c5=Not+commercially+useful&c6=George+Armstrong&c7=11-Feb-08&c8=1516652&c9=Article&c10=&c11=From+the+Guardian&c13=From+the+archive+%28Guardian+series%29&c25=&c30=content&h2=GU%2FFrom+the+Guardian%2FMafia": {
-    "content_type": "image/gif",
-    "original_url": "http://hits.guardian.co.uk/b/ss/guardiangu-feeds/1/H.22.2/44033?AQB=1&pccr=true&vidn=29058A4105011B16-600016046012E69D&g=none&ns=guardian&pageName=From+the+archive%2C+8+February+1964%3A+Mafia+setback%3A+alleged+leader+surrend%3AArticle%3A1516652&ch=From+the+Guardian&c3=Guardian&c4=Mafia+%28News%29%2CWorld+news%2CItaly+%28News%29&c5=Not+commercially+useful&c6=George+Armstrong&c7=11-Feb-08&c8=1516652&c9=Article&c10=&c11=From+the+Guardian&c13=From+the+archive+%28Guardian+series%29&c25=&c30=content&h2=GU%2FFrom+the+Guardian%2FMafia&AQE=1",
     "path": "hits.guardian.co.uk/20130814052426/b/ss/guardiangu-feeds/1/H.22.2/44033%3F468bda270a7ed409b1772353d7506332681b12138ab6add705de630413f8dfb5",
     "used-by": [
       {
@@ -31,6 +32,8 @@
         "site": "networkofnews.com",
         "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.guardian.co.uk%2Fworld%2Frss&chan=y&targ=y&html=a"
       }
-    ]
+    ],
+    "original_url": "http://hits.guardian.co.uk/b/ss/guardiangu-feeds/1/H.22.2/44033?AQB=1&pccr=true&vidn=29058A4105011B16-600016046012E69D&g=none&ns=guardian&pageName=From+the+archive%2C+8+February+1964%3A+Mafia+setback%3A+alleged+leader+surrend%3AArticle%3A1516652&ch=From+the+Guardian&c3=Guardian&c4=Mafia+%28News%29%2CWorld+news%2CItaly+%28News%29&c5=Not+commercially+useful&c6=George+Armstrong&c7=11-Feb-08&c8=1516652&c9=Article&c10=&c11=From+the+Guardian&c13=From+the+archive+%28Guardian+series%29&c25=&c30=content&h2=GU%2FFrom+the+Guardian%2FMafia&AQE=1",
+    "content_type": "image/gif"
   }
 }

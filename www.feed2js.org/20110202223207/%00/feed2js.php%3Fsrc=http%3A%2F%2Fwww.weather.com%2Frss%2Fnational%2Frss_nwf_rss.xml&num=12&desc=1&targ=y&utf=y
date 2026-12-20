@@ -1,0 +1,26 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.weather.com/maps/maptype/currentweatherusnational/index_large.html?cm_ven=NWF&cm_cat=rss&cm_pla=map&cm_ite=cc_us&par=NWF_rss&site=map" target="_blank">Current Weather Conditions Across The 48 Contiguous United States</a><br />');
+document.write('Heavy snow for parts of the Northeast. For more details...');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.weather.com/newscenter/fcstsummary.html?cm_ven=NWF&cm_cat=rss&cm_pla=news&cm_ite=fcstsummary&par=NWF_rss&site=news" target="_blank">Your National Forecast Summary</a><br />');
+document.write('Midwest - However, due to the intense nature of the surface low it will continue to impact the region with strong winds, ... South - A cold front will push into the region by Wednesday morning with much of the rain unlikely to push east ... Northeast - The lone exceptions will be portions of New England and Upstate New York where a wintry mix of freezing rain, ... West - The lone exception may be the Sierra Nevada where some rain or snow showers will be possible with an upper-level ... For more details...');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.weather.com/multimedia/videoplayer.html?clip=364&collection=regwxforecast&cm_ven=NWF&cm_pla=video&cm_ite=us_4cast&site=video&par=NWF_rss&cm_cat=rss" target="_blank">Video: Your 3-Day National Weather Forecast</a><br />');
+document.write('Watch what the experts at The Weather Channel ® have to say about the weather trends in the United States for the next 3-days.');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.weather.com/newscenter/severeWxAlertsNational.html?cm_ven=NWF&cm_cat=rss&cm_pla=news&cm_ite=severe_alerts&par=NWF_rss&site=news" target="_blank">Severe Weather Alerts Across The Nation</a><br />');
+document.write('Alabama-Alaska-American Samoa-Arizona-Arkansas-California-Colorado-Connecticut-Delaware-District Of Columbia-Dummy-Federated States Of Micronesia-Florida-Georgia-Hawaii-Illinois-Indiana-Iowa-Kansas-Kentucky-Louisiana-Maine-Maryland-Massachusetts-Michigan-Minnesota-Mississippi-Missouri-Montana-Nebraska-New Hampshire-New Jersey-New Mexico-New York-North Carolina-North Dakota-Ohio-Oklahoma-Oregon-Palau-Pennsylvania-Rhode Island-South Carolina-South Dakota-Tennessee-Texas-Vermont-Virginia-West Virginia-Wisconsin-Wyoming. For more details...');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.weather.com/maps/activity/travel/index_large.html?cm_ven=NWF&cm_pla=map&cm_ite=airport_impact&site=map&par=NWF_rss&cm_cat=rss" target="_blank">Airport Impact Map</a><br />');
+document.write('A visual representation of possible weather-related delays at 24 major airports across the United States including Chicago\'s O\'Hare, Boston\'s Logan, Atlanta\'s Hartsfield-Jackson, Dallas/Fort Worth Int\', and Los Angeles Int\'l. For more details...');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.weather.com/mobile?cm_ven=NWF&cm_pla=adv&cm_ite=mobile&site=adv&par=NWF_rss&cm_cat=rss" target="_blank">ADV: Take the Weather with You</a><br />');
+document.write('The Weather Channel® understands that you need access to weather information on the go. Whether you\'re a business traveler or an avid weekend golfer, our mobile products and services will keep you prepared for anything Mother Nature has in store. For more details...');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://iwitness.weather.com/_Sunset-on-Beautiful-Lake-Barkley/PHOTO/9249811/148597.html" target="_blank">Weather & You: Our Photo Of The Day</a><br />');
+document.write('Submitted by: AliciaKaeLan, Photo Date: 2004-09-09 00:00:00, Photo Location: Kuttawa, KY');
+document.write('</li>');
+document.write('</ul></div>');

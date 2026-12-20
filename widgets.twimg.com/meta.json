@@ -1,0 +1,112 @@
+{
+  "https://web.archive.org/web/20110207144414id_/http://widgets.twimg.com/j/2/widget.js": {
+    "path": "widgets.twimg.com/20110207144414/j/2/widget.js",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207132330",
+        "url": "http://pc-games-4u.com/home.html"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "59455",
+        "connection": "close",
+        "content-length": "29952",
+        "date": "Sat, 29 Jan 2011 07:13:19 GMT",
+        "etag": "\"c02141e97f0cc82d13608bbc020f8322\"",
+        "last-modified": "Tue, 14 Dec 2010 23:09:56 GMT",
+        "server": "AmazonS3",
+        "via": "1.0 3271e339a6be51e6856e421ae66d02d8.cloudfront.net:11180 (CloudFront), 1.0 dffc5e53cc19111f8f1ed6535fb54441.cloudfront.net:11180 (CloudFront)",
+        "x-amz-cf-id": "40f5d3525c30555270fa8ad94683391616b870d3e14e2ba14c90daff68a77db279ebdebb28b6051e",
+        "x-amz-id-2": "QKY/+bPHwkzdnC5HCChooXgPC0Lzt/zm/UvaX7H4isXd1/2OLtNtS2yuCFSxx4cP",
+        "x-amz-request-id": "944A3E9650C47EF1",
+        "x-cache": "Hit from cloudfront"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207181502id_/http://widgets.twimg.com/j/2/widget.css": {
+    "path": "widgets.twimg.com/20110207181502/j/2/widget.css",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "44243",
+        "connection": "close",
+        "content-length": "3430",
+        "date": "Mon, 07 Feb 2011 05:57:40 GMT",
+        "etag": "\"9842b420d8c91a4cbb004d17a5d54054\"",
+        "last-modified": "Tue, 14 Dec 2010 23:10:03 GMT",
+        "server": "AmazonS3",
+        "via": "1.0 7acf1813f9ec06038d676de15fcfc28f.cloudfront.net:11180 (CloudFront), 1.0 b41814cfbf781c7c6ef41b1737f87630.cloudfront.net:11180 (CloudFront)",
+        "x-amz-cf-id": "8c8650d105b916b543eb49b73af1250ca2a7b9548eb5bda8370b494741fcdbd5ec4c49376feab1f4",
+        "x-amz-id-2": "Qc22dMUsxcTcLki+8e2WUjY5yTV16N2GQnMoerLQ+rG+IGa7b/Jq2dHBcgaWA3s+",
+        "x-amz-request-id": "40675758256E5A1C",
+        "x-cache": "Hit from cloudfront"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207181504id_/http://widgets.twimg.com/i/widget-logo.png": {
+    "path": "widgets.twimg.com/20110207181504/i/widget-logo.png",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "50142",
+        "connection": "close",
+        "content-length": "887",
+        "date": "Mon, 07 Feb 2011 04:19:23 GMT",
+        "etag": "\"59590353b42d3e5c636720e80ea07470\"",
+        "last-modified": "Tue, 02 Nov 2010 21:20:14 GMT",
+        "server": "AmazonS3",
+        "via": "1.0 b0bc7760fbc8819f90a0d193d97e7074.cloudfront.net:11180 (CloudFront), 1.0 b41814cfbf781c7c6ef41b1737f87630.cloudfront.net:11180 (CloudFront)",
+        "x-amz-cf-id": "bbb35df327438ae90033cb02c94bb9ffbb914395eb13e7a2c5e75caa4c42e19c16a24764d6ef239a",
+        "x-amz-id-2": "CJXRguaVlgy6t1Gp5c8AelfR3F8RV/USOUMECYG4u4gJAxhO/wGuY/h6Hp0jrclr",
+        "x-amz-request-id": "C9B0D3429EDACFF6",
+        "x-cache": "Hit from cloudfront"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207181506id_/http://widgets.twimg.com/j/1/default.gif": {
+    "path": "widgets.twimg.com/20110207181506/j/1/default.gif",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "69585",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Sun, 06 Feb 2011 22:55:22 GMT",
+        "etag": "\"df3e567d6f16d040326c7a0ea29a4f41\"",
+        "last-modified": "Thu, 23 Jul 2009 22:48:17 GMT",
+        "server": "AmazonS3",
+        "via": "1.0 f584966f1e691a7eeb97af955217244c.cloudfront.net:11180 (CloudFront), 1.0 b41814cfbf781c7c6ef41b1737f87630.cloudfront.net:11180 (CloudFront)",
+        "x-amz-cf-id": "dccde10d5a945ab2df24900be833ed4ccc37d9a18877869272ce4facb93871a19a7848dfcb7e5792",
+        "x-amz-id-2": "mIthfUPwZHHY06FxWiKBzG4EEUvltmuwZogjXJkyrIS3FIltrosaBeGvtQthhHk0",
+        "x-amz-meta-s3fox-filesize": "43",
+        "x-amz-meta-s3fox-modifiedtime": "1248389237000",
+        "x-amz-request-id": "4D9E48CA424A4D60",
+        "x-cache": "Hit from cloudfront"
+      }
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "https://web.archive.org/web/20100525164808id_/http://spi.domainsponsor.com/images/ja.png": {
+    "path": "spi.domainsponsor.com/20100525164808/images/ja.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "562",
+        "date": "Tue, 25 May 2010 16:48:09 GMT",
+        "etag": "\"8b96c-232-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 16:48:09 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525224159id_/http://spi.domainsponsor.com/images/zh.png": {
+    "path": "spi.domainsponsor.com/20100525224159/images/zh.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "542",
+        "date": "Tue, 25 May 2010 22:42:00 GMT",
+        "etag": "\"502e1-21e-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 22:42:00 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525224705id_/http://spi.domainsponsor.com/images/pt.png": {
+    "path": "spi.domainsponsor.com/20100525224705/images/pt.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "737",
+        "date": "Tue, 25 May 2010 22:47:06 GMT",
+        "etag": "\"8b971-2e1-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 22:47:06 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525225213id_/http://spi.domainsponsor.com/images/de.png": {
+    "path": "spi.domainsponsor.com/20100525225213/images/de.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "556",
+        "date": "Tue, 25 May 2010 22:52:14 GMT",
+        "etag": "\"70222-22c-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 22:52:14 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525230740id_/http://spi.domainsponsor.com/images/ko.png": {
+    "path": "spi.domainsponsor.com/20100525230740/images/ko.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "741",
+        "date": "Tue, 25 May 2010 23:07:40 GMT",
+        "etag": "\"6f803-2e5-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 23:07:40 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525231247id_/http://spi.domainsponsor.com/images/fr.png": {
+    "path": "spi.domainsponsor.com/20100525231247/images/fr.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "551",
+        "date": "Tue, 25 May 2010 23:12:47 GMT",
+        "etag": "\"6f6c5-227-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 23:12:47 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525231753id_/http://spi.domainsponsor.com/images/it.png": {
+    "path": "spi.domainsponsor.com/20100525231753/images/it.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "597",
+        "date": "Tue, 25 May 2010 23:17:54 GMT",
+        "etag": "\"4fe62-255-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 23:17:54 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525232301id_/http://spi.domainsponsor.com/images/nl.png": {
+    "path": "spi.domainsponsor.com/20100525232301/images/nl.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "559",
+        "date": "Tue, 25 May 2010 23:23:01 GMT",
+        "etag": "\"5058d-22f-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 23:23:01 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525232810id_/http://spi.domainsponsor.com/images/en.png": {
+    "path": "spi.domainsponsor.com/20100525232810/images/en.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "619",
+        "date": "Tue, 25 May 2010 23:28:10 GMT",
+        "etag": "\"5031d-26b-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 23:28:10 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525233314id_/http://spi.domainsponsor.com/images/es.png": {
+    "path": "spi.domainsponsor.com/20100525233314/images/es.png",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "621",
+        "date": "Tue, 25 May 2010 23:33:14 GMT",
+        "etag": "\"6f6c4-26d-486cfe4833940\"",
+        "expires": "Wed, 26 May 2010 23:33:14 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:57 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100525233830id_/http://spi.domainsponsor.com/favicon/mi_favicon.ico": {
+    "path": "spi.domainsponsor.com/20100525233830/favicon/mi_favicon.ico",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "content_type": "text/plain; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=300",
+        "connection": "close",
+        "content-length": "1150",
+        "date": "Tue, 25 May 2010 23:38:31 GMT",
+        "etag": "\"73186-47e-486cfe4927b80\"",
+        "expires": "Tue, 25 May 2010 23:43:31 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:58 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100527234238id_/http://spi.domainsponsor.com/css/0/landing/en.css": {
+    "path": "spi.domainsponsor.com/20100527234238/css/0/landing/en.css",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=300",
+        "connection": "close",
+        "content-length": "16240",
+        "date": "Thu, 27 May 2010 23:42:39 GMT",
+        "etag": "\"40b42-3f70-486cfe473f700\"",
+        "expires": "Thu, 27 May 2010 23:47:39 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:56 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100527234302id_/http://spi.domainsponsor.com/css/41/landing/en.css": {
+    "path": "spi.domainsponsor.com/20100527234302/css/41/landing/en.css",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100525223553",
+        "url": "http://searchportal.information.com/?a_id=48873&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=300",
+        "connection": "close",
+        "content-length": "8687",
+        "date": "Thu, 27 May 2010 23:43:03 GMT",
+        "etag": "\"92e04-21ef-486cfe473f700\"",
+        "expires": "Thu, 27 May 2010 23:48:03 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:56 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100527234602id_/http://spi.domainsponsor.com/images/41/bul_brown.gif": {
+    "path": "spi.domainsponsor.com/20100527234602/images/41/bul_brown.gif",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20100527234302",
+        "url": "http://spi.domainsponsor.com/css/41/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "101",
+        "date": "Thu, 27 May 2010 23:46:02 GMT",
+        "etag": "\"7318d-65-486cfe4927b80\"",
+        "expires": "Fri, 28 May 2010 23:46:02 GMT",
+        "last-modified": "Mon, 17 May 2010 20:15:58 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  }
+}

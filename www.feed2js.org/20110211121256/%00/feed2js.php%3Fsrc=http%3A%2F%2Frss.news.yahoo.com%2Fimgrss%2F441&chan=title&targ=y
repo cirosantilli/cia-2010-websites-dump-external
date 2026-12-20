@@ -1,0 +1,26 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<p class="rss-title"><a class="rss-title" href="http://news.yahoo.com/nphotos/Photo-Highlight/ss/441" target="_blank">Photo Highlight on Yahoo! News Photos</a></p>');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110206/481/urn_publicid_ap_org685368eeafe84703b763ef575a1c1f94" target="_blank">A Hindu boy looks on as he listens to the Guru, unseen, during ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110204/481/urn_publicid_ap_org180379f7720c47f2818eed77ab2be698" target="_blank">Iranian women perform Friday prayers in Tehran, Iran, Friday, ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg" target="_blank">Participants perform during the opening ceremony of the 7th ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110129/481/urn_publicid_ap_org_bdce63c27f9c44ea95826106ede21ffe" target="_blank">People enjoy the Arpoador beach at night in Rio de Janeiro, ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110118/ids_photos_wl/r3418448528.jpg" target="_blank">The full moon is pictured through trees as it shines over the ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110113/ids_photos_en/r3356578717.jpg" target="_blank">A man looks up at one of the 10 giant bronze sculptures entitled ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110123/ids_photos_wl/r3991914337.jpg" target="_blank">A girl wearing red dances as she joins anti-government &quot;red ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110113/photos_us_rank_afp/5290792903761d7c8c7891818ed98bb2" target="_blank">Balancing act : Ukraine&#39;s duo of acrobats Artvan performs ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110118/photos_us_rank_afp/d28b6f43a7ef64b2cf854f2098642bc2" target="_blank">Sunny stroll : Hikers walk along a jetty during sunny weather ...</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110113/photos_us_rank_afp/d5dcedb35631c5bbda9e631e2d4c99f5" target="_blank">Mountain sky : Clouds running over the mountain of l&#39;Oisan ...</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

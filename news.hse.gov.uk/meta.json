@@ -131,7 +131,6 @@
     "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
   },
   "https://web.archive.org/web/20101227075153id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.annahar.com%2Frss%2Frssarab.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20101227075153/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.annahar.com%2Frss%2Frssarab.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -149,10 +148,10 @@
         "site": "adilnews.net",
         "url": "http://adilnews.net/feed_arabnews.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20101227075203id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsci_tech%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20101227075203/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsci_tech%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -170,10 +169,10 @@
         "site": "adilnews.net",
         "url": "http://adilnews.net/feed_science.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20101230234133id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.alsabaah.com%2Frss.php&chan=title&num=1&desc=125&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20101230234133/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.alsabaah.com%2Frss.php&chan=title&num=1&desc=125&targ=y&utf=y",
     "used-by": [
       {
@@ -196,10 +195,10 @@
         "site": "www.todaysnewsreports.net",
         "url": "http://www.todaysnewsreports.net/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20101230234137id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fworld_news%2Frss.xml&chan=title&num=1&desc=125&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20101230234137/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fworld_news%2Frss.xml&chan=title&num=1&desc=125&targ=y&utf=y",
     "used-by": [
       {
@@ -222,10 +221,10 @@
         "site": "www.todaysnewsreports.net",
         "url": "http://www.todaysnewsreports.net/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20101230234140id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fipsinternational.org%2Frss%2Farabic.xml&chan=title&num=1&desc=125&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20101230234140/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fipsinternational.org%2Frss%2Farabic.xml&chan=title&num=1&desc=125&targ=y&utf=y",
     "used-by": [
       {
@@ -248,10 +247,10 @@
         "site": "www.todaysnewsreports.net",
         "url": "http://www.todaysnewsreports.net/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20101231032511id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20101231032511/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -274,10 +273,10 @@
         "site": "www.opensourcenewstoday.com",
         "url": "http://www.opensourcenewstoday.com/middleeastnews.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110109181838id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsci_tech%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110109181838/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsci_tech%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -285,10 +284,10 @@
         "site": "adilnews.net",
         "url": "http://adilnews.net/feed_science.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110109181843id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.annahar.com%2Frss%2Frssarab.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110109181843/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.annahar.com%2Frss%2Frssarab.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -296,10 +295,10 @@
         "site": "adilnews.net",
         "url": "http://adilnews.net/feed_arabnews.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110130162457id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Frss.news.yahoo.com%2Frss%2Ftopstories&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110130162457/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Frss.news.yahoo.com%2Frss%2Ftopstories&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -312,10 +311,10 @@
         "site": "currentcommunique.com",
         "url": "http://currentcommunique.com/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110202161300id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.arueda.com%2Findex.php%3Foption%3Dcom_rd_rss%26id%3D4&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110202161300/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.arueda.com%2Findex.php%3Foption%3Dcom_rd_rss%26id%3D4&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -323,10 +322,10 @@
         "site": "senderosdemontana.com",
         "url": "http://senderosdemontana.com/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110202190018id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fbusiness%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110202190018/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fbusiness%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -339,10 +338,10 @@
         "site": "www.opensourcenewstoday.com",
         "url": "http://www.opensourcenewstoday.com/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110202190145id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110202190145/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -350,10 +349,10 @@
         "site": "opensourcenewstoday.com",
         "url": "http://opensourcenewstoday.com/middleeastnews.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203022002id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fbusiness%2Frss.xml&desc=1&targ=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203022002/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fbusiness%2Frss.xml&desc=1&targ=y",
     "used-by": [
       {
@@ -361,10 +360,10 @@
         "site": "b2bworldglobal.com",
         "url": "http://b2bworldglobal.com/business_rss.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203022045id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.medicinenet.com%2Frss%2Fdailyhealth.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203022045/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.medicinenet.com%2Frss%2Fdailyhealth.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -382,10 +381,10 @@
         "site": "medicatechinfo.com",
         "url": "http://medicatechinfo.com/medinfo01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203022057id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.hermesnews.org%2FRSS%2FhermesNews.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203022057/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.hermesnews.org%2FRSS%2FhermesNews.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -393,10 +392,10 @@
         "site": "bcenews.com",
         "url": "http://bcenews.com/news01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025608id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&num=12&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025608/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&num=12&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -404,10 +403,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_featured.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025616id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fasia-pacific%2Frss.xml&num=5&desc=50&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025616/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fasia-pacific%2Frss.xml&num=5&desc=50&targ=y&utf=y",
     "used-by": [
       {
@@ -415,10 +414,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_other.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025630id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Famericas%2Frss.xml&num=5&desc=50&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025630/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Famericas%2Frss.xml&num=5&desc=50&targ=y&utf=y",
     "used-by": [
       {
@@ -426,10 +425,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_other.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025640id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fafrica%2Frss.xml&num=5&desc=50&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025640/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fafrica%2Frss.xml&num=5&desc=50&targ=y&utf=y",
     "used-by": [
       {
@@ -437,10 +436,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_other.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025650id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Feurope%2Frss.xml&num=5&desc=50&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025650/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Feurope%2Frss.xml&num=5&desc=50&targ=y&utf=y",
     "used-by": [
       {
@@ -448,10 +447,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_links.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025704id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fmiddle_east%2Frss.xml&num=5&desc=50&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025704/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fmiddle_east%2Frss.xml&num=5&desc=50&targ=y&utf=y",
     "used-by": [
       {
@@ -459,10 +458,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_links.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203025708id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fsouth_asia%2Frss.xml&num=5&desc=50&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203025708/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fsouth_asia%2Frss.xml&num=5&desc=50&targ=y&utf=y",
     "used-by": [
       {
@@ -470,10 +469,10 @@
         "site": "globedelivered.com",
         "url": "http://globedelivered.com/index_links.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203044019id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.google.com%2Fnews%3Ftopic%3Dw%26promo%3Dhouseads%26output%3Drss&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203044019/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.google.com%2Fnews%3Ftopic%3Dw%26promo%3Dhouseads%26output%3Drss&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -481,10 +480,10 @@
         "site": "thefreshnews.com",
         "url": "http://thefreshnews.com/world.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203050848id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fsports.yahoo.com%2Fnfl%2Frss.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203050848/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fsports.yahoo.com%2Fnfl%2Frss.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -502,10 +501,10 @@
         "site": "www.developmental-league.com",
         "url": "http://www.developmental-league.com/nflnews01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203052622id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Ftravel.sohu.com%2Frss%2Fshijie.xml&desc=1&chan=n&num=4&targ=y&utf=y&html=p": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203052622/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Ftravel.sohu.com%2Frss%2Fshijie.xml&desc=1&chan=n&num=4&targ=y&utf=y&html=p",
     "used-by": [
       {
@@ -513,10 +512,10 @@
         "site": "smart-travel-consultant.com",
         "url": "http://smart-travel-consultant.com/index.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110203132603id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnews.finance.ua%2Fru%2Frss&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110203132603/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnews.finance.ua%2Fru%2Frss&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -524,10 +523,10 @@
         "site": "financial-crisis-news.com",
         "url": "http://financial-crisis-news.com/financial01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110207223624id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110207223624/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -535,10 +534,10 @@
         "site": "weblognewsinfo.com",
         "url": "http://weblognewsinfo.com/news01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110207231055id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.adital.com.br%2Frss%2Findex.asp%3Flang%3DES&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110207231055/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.adital.com.br%2Frss%2Findex.asp%3Flang%3DES&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -546,10 +545,10 @@
         "site": "brazilian-news.com",
         "url": "http://brazilian-news.com/index-news01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110207232027id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.topix.com%2Frss%2Fbusiness%2Fconstruction.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110207232027/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.topix.com%2Frss%2Fbusiness%2Fconstruction.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -557,10 +556,10 @@
         "site": "construction-zones.com",
         "url": "http://construction-zones.com/news01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208084255id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208084255/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -573,10 +572,10 @@
         "site": "newsjaka.com",
         "url": "http://newsjaka.com/news01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208122807id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnews.yandex.ru%2Fsport.rss&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208122807/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnews.yandex.ru%2Fsport.rss&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -589,10 +588,10 @@
         "site": "www.russiansportsworld.com",
         "url": "http://www.russiansportsworld.com/rss-index3.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208122850id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&chan=y&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208122850/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&chan=y&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -600,10 +599,10 @@
         "site": "politicalfilesonline.com",
         "url": "http://politicalfilesonline.com/politics2.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208122909id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.elaph.com%2FElaphWeb%2FRss%2FRss-2.xml&chan=y&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208122909/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.elaph.com%2FElaphWeb%2FRss%2FRss-2.xml&chan=y&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -611,7 +610,8 @@
         "site": "politicalfilesonline.com",
         "url": "http://politicalfilesonline.com/politics3.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208153615id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fsportonline_world_edition%2Ffront_page%2Frss.xml&desc=1&targ=y": {
     "status": "missing-http-404"
@@ -620,7 +620,6 @@
     "status": "missing-http-404"
   },
   "https://web.archive.org/web/20110208163129id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Frss.goethe.de%2F%3Flang%3Den%26thema%3Daktuell&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208163129/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Frss.goethe.de%2F%3Flang%3Den%26thema%3Daktuell&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -638,10 +637,10 @@
         "site": "www.neighbour-news.com",
         "url": "http://www.neighbour-news.com/german01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208163139id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208163139/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fmiddle_east_news%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -649,10 +648,10 @@
         "site": "nejadnews.com",
         "url": "http://nejadnews.com/news_index1.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208163146id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fnews%2Frss.xml&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208163146/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fnews%2Frss.xml&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -660,10 +659,10 @@
         "site": "nejadnews.com",
         "url": "http://nejadnews.com/news_index2.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110208173731id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.aaknews.com%2FLOCALAAK.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110208173731/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.aaknews.com%2FLOCALAAK.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -671,10 +670,13 @@
         "site": "sandstormnews.com",
         "url": "http://sandstormnews.com/news02.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
+  },
+  "https://web.archive.org/web/20110210113526id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fin.jagran.yahoo.com%2Fnews%2Frss%2Ftravel%2Fgeneral.xml&targ=y&utf=y&html=a": {
+    "status": "missing"
   },
   "https://web.archive.org/web/20110211055704id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.bignewsnetwork.com%2F%3Frss%3D063707874900e969&desc=1&targ=y&utf=y&html=p": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110211055704/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.bignewsnetwork.com%2F%3Frss%3D063707874900e969&desc=1&targ=y&utf=y&html=p",
     "used-by": [
       {
@@ -682,10 +684,10 @@
         "site": "sportseurostyle.com",
         "url": "http://sportseurostyle.com/sports01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110306221859id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20110306221859/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnews.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -698,7 +700,8 @@
         "site": "weblognewsinfo.com",
         "url": "http://weblognewsinfo.com/news01.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20110525101639id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.cfl.ca%2Ffeed%2Fnews&targ=y&utf=y&html=a": {
     "status": "missing-lookup-only",
@@ -736,7 +739,6 @@
     "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
   },
   "https://web.archive.org/web/20130612064539id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Fwww.thelocal.de%2FRSS%2FtheLocal.xml&targ=y&utf=y&html=a": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20130612064539/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.thelocal.de%2FRSS%2FtheLocal.xml&targ=y&utf=y&html=a",
     "used-by": [
       {
@@ -749,10 +751,10 @@
         "site": "www.neighbour-news.com",
         "url": "http://www.neighbour-news.com/german05.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20140228201004id_/http://news.hse.gov.uk/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2FRBnews&desc=1&targ=y&utf=y": {
-    "content_type": "application/javascript",
     "path": "news.hse.gov.uk/20140228201004/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Ffeeds.feedburner.com%2FRBnews&desc=1&targ=y&utf=y",
     "used-by": [
       {
@@ -760,6 +762,7 @@
         "site": "construction-zones.com",
         "url": "http://construction-zones.com/road.html"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   }
 }

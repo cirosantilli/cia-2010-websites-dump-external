@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/iceberg-economies-and-shadow-selves" target="_blank">Iceberg Economies and Shadow Selves</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/everything-is-negotiable-except-with-nature" target="_blank">Everything is negotiable, except with nature</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/france-s-wars-over-women" target="_blank">France\'s wars over women</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/one-november-s-dead" target="_blank">One November\'s Dead</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/how-iranians-dodge-sanctions" target="_blank">How Iranians dodge sanctions</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/twelve-theses-on-wikileaks" target="_blank">Twelve Theses on Wikileaks</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/britain-goes-french-the-student-occupations" target="_blank">Britain goes French: the student occupations</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2010/12/23vargasllosa" target="_blank">Vargas Llosa, neocon with a Nobel</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2010/12/22housing" target="_blank">Cities for the rich</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2010/12/21profile" target="_blank">Company profile</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

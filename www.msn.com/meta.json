@@ -1,0 +1,22 @@
+{
+  "https://web.archive.org/web/20220517042406id_/http://www.msn.com/": {
+    "http": {
+      "status": 400,
+      "headers": {
+        "date": "Tue, 17 May 2022 04:24:05 GMT",
+        "transfer-encoding": "chunked",
+        "x-msedge-ref": "0ZiODYgAAAAAN0HJGaclaTIVdr8pJ9SfmQ08xRURHRTIwMDgARWRnZQ=="
+      }
+    }
+  },
+  "https://web.archive.org/web/20220517042409id_/http://www.msn.com/": {
+    "http": {
+      "status": 400,
+      "headers": {
+        "date": "Tue, 17 May 2022 04:24:09 GMT",
+        "transfer-encoding": "chunked",
+        "x-msedge-ref": "0aSODYgAAAACfIlXPWozyRLvaI5us4g6GQ08xRURHRTE2MTAARWRnZQ=="
+      }
+    }
+  }
+}

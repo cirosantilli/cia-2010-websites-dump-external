@@ -1,0 +1,49 @@
+{
+  "https://web.archive.org/web/20110208100344id_/http://p.chango.com/p.js": {
+    "path": "p.chango.com/20110208100344/p.js",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "922",
+        "date": "Tue, 08 Feb 2011 10:03:44 GMT",
+        "etag": "\"c25a1d92a90efc4868f3f5b3dde3d26d\"",
+        "last-modified": "Fri, 04 Feb 2011 22:08:52 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "ulaXm+ida02k28yvRqR6AwQkQ11RM2JlohJzzoFGvjnQk7MJ4UGogXNZ3HCHC5ft",
+        "x-amz-request-id": "96E1F21F22A31538"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130815162236id_/http://p.chango.com/p.js": {
+    "path": "p.chango.com/20130815162236/p.js",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "keep-alive",
+        "content-length": "1126",
+        "date": "Thu, 15 Aug 2013 16:22:36 GMT",
+        "etag": "\"b813ba0614340f17addbe105a96f1983\"",
+        "last-modified": "Tue, 07 Jun 2011 19:13:09 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "33hBQua4vEJDoJsgz5jNR5N86cCqX2QCJJM32OXWkjlSrza5AR5mC9zzJxdY/5AK",
+        "x-amz-request-id": "F7E7892567035925"
+      }
+    }
+  }
+}

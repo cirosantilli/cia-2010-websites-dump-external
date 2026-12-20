@@ -1,0 +1,32 @@
+function sa(url,headline_text,source,media_type,cluster,tagline,document_url,harvest_time,access_status,access_registration) 
+{
+   this.url = url;
+   this.headline_text = headline_text;
+   this.source = source;
+   this.media_type = media_type;
+   this.cluster = cluster;
+   this.tagline = tagline;
+   this.document_url = document_url;
+   this.harvest_time = harvest_time;
+   this.access_status = access_status;
+   this.access_registration = access_registration;
+}
+article = new Array(
+  new sa("http://c2.edapebaf.com/cgi-bin/clickthrough.cgi?db=context&position=7001&tid=bhnhbmnpblnkbinkbpnnzj&eid=1&id=86994331&query=Business%3A(General)&clickid=87087232&UNQ=00000116954249715206052000000106049055&cgroup=securitiesindustrynews","Webcasting: Onstream Media Corp","An industry leader in webcasting, streaming, and conferencing technology, Onstream Media serves more than 2,000 clients globally.&#13;&#10;&#13;&#10;. Sponsored Link - www.onstreammedia.com","text","Securities industry news"," ","http://c2.edapebaf.com/cgi-bin/clickthrough.cgi?db=context&position=7001&tid=bhnhbmnpblnkbinkbpnnzj&eid=1&id=86994331&query=Business%3A(General)&clickid=87087232&UNQ=00000116954249715206052000000106049055&cgroup=securitiesindustrynews",""," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779454028","A woman is all smiles at a securities company outlet in Shanghai yesterday. The benchmark Shanghai Composite I","EastDay","text","Securities industry news"," ","http://english.eastday.com","23 Jan 2007 08:19:36"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779423181","Credit Suisse to buy back stock as it seeks takeovers","International Herald Tribune","text","Securities industry news"," ","http://www.iht.com","23 Jan 2007 07:43:33"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779406365","Citigroup To Buy ABN AMRO Mortgage Group (AHN)","All Headline News","text","Securities industry news"," ","http://www.allheadlinenews.com","23 Jan 2007 07:24:09"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779406052","Pension funds hand off proxy voting to investment firms","Ein News","text","Securities industry news"," ","http://www.einnews.com","23 Jan 2007 07:23:52","sub","https://www.einnews.com/users/register.php"),
+  new sa("http://c.feeddirect.com/click/here.pl?j779336642","Pension funds hand off proxy voting to investment firms","Globe Investor","text","Securities industry news"," ","http://www.globeinvestor.com","23 Jan 2007 05:56:04"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779322888","Credit Suisse proposes to buy back more stock","Swisspolitics.org","text","Securities industry news"," ","http://www.swisspolitics.org","23 Jan 2007 05:39:58"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779315749","E*Trade's Business Is Clicking","Business Week","text","Securities industry news"," ","http://www.businessweek.com","23 Jan 2007 05:33:24"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779281738","CCIC: China's No.1 Investment Banks in 2006","Ein News","text","Securities industry news"," ","http://www.einnews.com","23 Jan 2007 04:48:05","sub","https://www.einnews.com/users/register.php"),
+  new sa("http://c.feeddirect.com/click/here.pl?j779204380","Howard Promotes Former Goldman Sachs Executive Turnbull in Cabinet Shuffle","Bloomberg","text","Securities industry news"," ","http://www.bloomberg.com","23 Jan 2007 03:08:22"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779204256","CORRECTING and REPLACING The Asia Tigers Fund, Inc. Announces Final Results of","Reuters","text","Securities industry news"," ","http://today.reuters.com","23 Jan 2007 03:08:14"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779195761","Merrill Raises China Mobile's Price Estimate 39 Percent on Growth Forecast","Bloomberg","text","Securities industry news"," ","http://www.bloomberg.com","23 Jan 2007 02:57:34"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779163160","NASD member firms give nod to merger with NYSE","Business Times Singapore","text","Securities industry news"," ","http://business-times.asiaone.com","23 Jan 2007 02:23:02"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779150512","Credit Suisse to propose US$6bil on buyback","TheStar.com.my","text","Securities industry news"," ","http://biz.thestar.com.my","23 Jan 2007 02:10:59"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779128299","Doha consensus is many weeks away - Schwab","IOL","text","Securities industry news"," ","http://www.iol.co.za","23 Jan 2007 01:51:28"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j779104411","Morgan Stanley private wealth management hires 10 for Latin America market","HaitiSun.com","text","Securities industry news"," ","http://story.haitisun.com","23 Jan 2007 01:25:41"," "," ")
+);
+ 

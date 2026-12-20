@@ -1,0 +1,23 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/us/politics/09giffords.html?partner=rss&emc=rss" target="_blank">In Attack’s Wake, Political Repercussions</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/us/politics/09profileweb.html?partner=rss&emc=rss" target="_blank">A Passionate Politician and a Friend to Colleagues, Bikers and Lost Mayors</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/us/politics/09capital.html?partner=rss&emc=rss" target="_blank">Bloodshed Puts New Focus on Vitriol in Politics</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/us/politics/09bai.html?partner=rss&emc=rss" target="_blank">A Turning Point in the Discourse, but in Which Direction?</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/us/politics/09shooter.html?partner=rss&emc=rss" target="_blank">Arizona Suspect’s Recent Acts Offer Hints of Alienation</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/world/africa/09sudan.html?partner=rss&emc=rss" target="_blank">Southern Sudan Feels Freedom Close at Hand</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/10/business/global/10iht-viet10.html?partner=rss&emc=rss" target="_blank">An Island of Economic Instability in Asia</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/world/europe/09paris.html?partner=rss&emc=rss" target="_blank">Smartphones Lure Sticky Fingers in Paris</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2011/01/09/world/asia/09military.html?partner=rss&emc=rss" target="_blank">U.S. Will Counter Chinese Arms Buildup</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

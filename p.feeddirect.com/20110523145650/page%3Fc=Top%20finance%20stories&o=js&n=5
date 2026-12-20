@@ -1,0 +1,22 @@
+function sa(url,headline_text,source,media_type,cluster,tagline,document_url,harvest_time,access_status,access_registration) 
+{
+   this.url = url;
+   this.headline_text = headline_text;
+   this.source = source;
+   this.media_type = media_type;
+   this.cluster = cluster;
+   this.tagline = tagline;
+   this.document_url = document_url;
+   this.harvest_time = harvest_time;
+   this.access_status = access_status;
+   this.access_registration = access_registration;
+}
+article = new Array(
+  new sa("http://click.pulse360.com/cgi-bin/clickthrough.cgi?db=context&position=7001&tid=bhnjbgnmbhnmbinmbhngza&eid=1&id=93076534&creative=1092177&query=business%20%26%20finance%3A(general)&clickid=88033284&tz=US&UNQ=00000130616261026125084000106049048048&value=67A5O2ZZM4TYC&origvalue=QUK4V2TPU3B6Y&cgroup=topfinancestories","New Issue Alert - OBJE","Sponsored Link","text","Top finance stories"," ","http://click.pulse360.com/cgi-bin/clickthrough.cgi?db=context&position=7001&tid=bhnjbgnmbhnmbinmbhngza&eid=1&id=93076534&creative=1092177&query=business%20%26%20finance%3A(general)&clickid=88033284&tz=US&UNQ=00000130616261026125084000106049048048&value=67A5O2ZZM4TYC&origvalue=QUK4V2TPU3B6Y&cgroup=topfinancestories",""," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4658867735","Ex-Fed Official to Join Barclays as Senior Policy Advisor","Wall Street Journal Online","text","Top finance stories","","http://blogs.wsj.com","23 May 2011 14:46:34","sub","http://interactive.wsj.com/std_regchoice.html"),
+  new sa("http://c.feeddirect.com/click/here.pl?j4658848296","Chicago Fed?s gauge of economic activity falls as Japanese quake hurts auto production","Washington Post","text","Top finance stories","","http://feeds.washingtonpost.com","23 May 2011 14:42:04","reg","http://www.washingtonpost.com/ac2/wp-dyn?node=admin/registration/login&destination=login&nextstep=gather"),
+  new sa("http://c.feeddirect.com/click/here.pl?j4658834787","?Quiet? Ferreira Takes Over at Vale as Conflict Hurts Stock","BusinessWeek","text","Top finance stories","","http://www.businessweek.com","23 May 2011 14:39:05"," "," "),
+  new sa("http://c.feeddirect.com/click/here.pl?j4658820642","Sir Martin Sorrell: World Economy Needs Balance","Wall Street Journal Online","video","Top finance stories","","http://online.wsj.com","23 May 2011 14:36:26","sub","http://interactive.wsj.com/std_regchoice.html"),
+  new sa("http://c.feeddirect.com/click/here.pl?j4658798865","Stocks sag on worries over European debt","MSNBC","text","Top finance stories","","http://pheedo.msnbc.msn.com","23 May 2011 14:31:47"," "," ")
+);
+ 

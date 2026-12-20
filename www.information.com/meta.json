@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20121109054115id_/http://www.information.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1220",
+        "date": "Fri, 09 Nov 2012 05:41:15 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "uid=www509c975a432405.90430045; expires=Sun, 09-Dec-2012 05:41:15 GMT",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121116052251id_/http://www.information.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1220",
+        "date": "Fri, 16 Nov 2012 05:22:51 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "uid=www50a5cd78afd613.21192924; expires=Sun, 16-Dec-2012 05:22:51 GMT",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    }
+  }
+}

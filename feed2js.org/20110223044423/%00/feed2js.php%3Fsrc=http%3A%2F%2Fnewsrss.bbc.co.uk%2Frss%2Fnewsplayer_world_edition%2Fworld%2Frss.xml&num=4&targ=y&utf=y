@@ -1,0 +1,13 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-asia-pacific-12548496" target="_blank">VIDEO: \'Narrow window\' to save quake lives</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-asia-pacific-12546961" target="_blank">VIDEO: Inside N Zealand\'s quake-hit cathedral</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-asia-pacific-12546323" target="_blank">VIDEO: Panda \'diplomats\' touch down in Japan</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.bbc.co.uk/go/rss/int/news/-/news/world-us-canada-12548120" target="_blank">VIDEO: Clinton \'deplores\' pirate killings</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

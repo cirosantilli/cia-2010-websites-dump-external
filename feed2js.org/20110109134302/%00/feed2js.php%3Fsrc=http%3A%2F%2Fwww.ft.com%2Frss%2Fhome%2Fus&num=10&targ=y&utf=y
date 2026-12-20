@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/1fee06f2-1b60-11e0-868c-00144feab49a.html?ftcamp=rss" target="_blank">US Congresswoman shot in Arizona</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/e93c9c20-1bb1-11e0-9b56-00144feab49a.html?ftcamp=rss" target="_blank">Gates warns over Chinese stealth aircraft</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/5025c5c8-1b77-11e0-868c-00144feab49a.html?ftcamp=rss" target="_blank">Duke Energy in advanced deal talks with Progress</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/745003f2-1aa8-11e0-b100-00144feab49a.html?ftcamp=rss" target="_blank">BP likely to face criminal charges</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/ffc4b606-1bea-11e0-9b56-00144feab49a.html?ftcamp=rss" target="_blank">Cameron says Banks must pay smaller bonuses</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/7edd3e2a-1b52-11e0-868c-00144feab49a.html?ftcamp=rss" target="_blank">US orders Twitter to hand over WikiLeaks records</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/e28cb9f0-1a6c-11e0-b003-00144feab49a.html?ftcamp=rss" target="_blank">US new jobs data hit recovery hopes</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/83150360-1aa3-11e0-b100-00144feab49a.html?ftcamp=rss" target="_blank">UK banks defiant on bonuses for chiefs</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/0/92f0e18e-1a9c-11e0-b100-00144feab49a.html?ftcamp=rss" target="_blank">US foreclosure ruling to reverberate</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.ft.com/cms/s/2/456a35f8-1a80-11e0-b100-00144feab49a.html?ftcamp=rss" target="_blank">TV makers seek to retune 3D revolution</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

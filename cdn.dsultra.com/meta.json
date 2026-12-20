@@ -1,0 +1,601 @@
+{
+  "https://web.archive.org/web/20110204105941id_/http://cdn.dsultra.com/css/785/landing/en.css": {
+    "path": "cdn.dsultra.com/20110204105941/css/785/landing/en.css",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 10:59:41 GMT",
+        "etag": "\"9eda3-21a6-49a9962cb3140\"",
+        "expires": "Fri, 04 Feb 2011 11:29:41 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:05 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204174015id_/http://cdn.dsultra.com/images/785/bg_main_2.gif": {
+    "path": "cdn.dsultra.com/20110204174015/images/785/bg_main_2.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110204105941",
+        "url": "http://cdn.dsultra.com/css/785/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "cneonction": "close",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 17:40:15 GMT",
+        "etag": "\"6fd06-91-49a9962e9b5c0\"",
+        "expires": "Fri, 04 Feb 2011 18:10:15 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204174016id_/http://cdn.dsultra.com/images/785/bul_arrow_green.gif": {
+    "path": "cdn.dsultra.com/20110204174016/images/785/bul_arrow_green.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110204105941",
+        "url": "http://cdn.dsultra.com/css/785/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "cneonction": "close",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 17:40:16 GMT",
+        "etag": "\"9ee00-a6-49a9962e9b5c0\"",
+        "expires": "Fri, 04 Feb 2011 18:10:16 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204174016id_/http://cdn.dsultra.com/images/785/bul_dot_blue.gif": {
+    "path": "cdn.dsultra.com/20110204174016/images/785/bul_dot_blue.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110204105941",
+        "url": "http://cdn.dsultra.com/css/785/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 17:40:16 GMT",
+        "etag": "\"9ee01-32-49a9962e9b5c0\"",
+        "expires": "Fri, 04 Feb 2011 18:10:16 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204174017id_/http://cdn.dsultra.com/images/785/bg_search_left.gif": {
+    "path": "cdn.dsultra.com/20110204174017/images/785/bg_search_left.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110204105941",
+        "url": "http://cdn.dsultra.com/css/785/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 17:40:17 GMT",
+        "etag": "\"6fd0f-17e-49a9962e9b5c0\"",
+        "expires": "Fri, 04 Feb 2011 18:10:17 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204174018id_/http://cdn.dsultra.com/images/785/div_blue.gif": {
+    "path": "cdn.dsultra.com/20110204174018/images/785/div_blue.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110204105941",
+        "url": "http://cdn.dsultra.com/css/785/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 17:40:18 GMT",
+        "etag": "\"502d9-43-49a9962e9b5c0\"",
+        "expires": "Fri, 04 Feb 2011 18:10:18 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204174019id_/http://cdn.dsultra.com/images/785/bg_search_right.gif": {
+    "path": "cdn.dsultra.com/20110204174019/images/785/bg_search_right.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110204105941",
+        "url": "http://cdn.dsultra.com/css/785/landing/en.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Fri, 04 Feb 2011 17:40:19 GMT",
+        "etag": "\"9edff-22e-49a9962e9b5c0\"",
+        "expires": "Fri, 04 Feb 2011 18:10:19 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115631id_/http://cdn.dsultra.com/favicon/mi_favicon.ico": {
+    "path": "cdn.dsultra.com/20110208115631/favicon/mi_favicon.ico",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "content_type": "text/plain; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:56:31 GMT",
+        "etag": "\"7331f-47e-49a9962e9b5c0\"",
+        "expires": "Tue, 08 Feb 2011 12:26:31 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:07 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115633id_/http://cdn.dsultra.com/images/icon_loading.gif": {
+    "path": "cdn.dsultra.com/20110208115633/images/icon_loading.gif",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:56:33 GMT",
+        "etag": "\"50618-1a76-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:26:33 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115640id_/http://cdn.dsultra.com/images/en.png": {
+    "path": "cdn.dsultra.com/20110208115640/images/en.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:56:40 GMT",
+        "etag": "\"7020e-26b-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:26:40 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115649id_/http://cdn.dsultra.com/images/es.png": {
+    "path": "cdn.dsultra.com/20110208115649/images/es.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:56:49 GMT",
+        "etag": "\"8bb99-26d-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:26:49 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115658id_/http://cdn.dsultra.com/images/fr.png": {
+    "path": "cdn.dsultra.com/20110208115658/images/fr.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:56:58 GMT",
+        "etag": "\"50617-227-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:26:58 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115701id_/http://cdn.dsultra.com/images/zh.png": {
+    "path": "cdn.dsultra.com/20110208115701/images/zh.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:01 GMT",
+        "etag": "\"4fe72-21e-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:01 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115710id_/http://cdn.dsultra.com/images/de.png": {
+    "path": "cdn.dsultra.com/20110208115710/images/de.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:10 GMT",
+        "etag": "\"7020b-22c-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:10 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115711id_/http://cdn.dsultra.com/images/pt.png": {
+    "path": "cdn.dsultra.com/20110208115711/images/pt.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:11 GMT",
+        "etag": "\"8b6a6-2e1-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:11 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115713id_/http://cdn.dsultra.com/images/ja.png": {
+    "path": "cdn.dsultra.com/20110208115713/images/ja.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:13 GMT",
+        "etag": "\"70213-232-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:13 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115714id_/http://cdn.dsultra.com/images/nl.png": {
+    "path": "cdn.dsultra.com/20110208115714/images/nl.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:14 GMT",
+        "etag": "\"502dd-22f-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:14 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115715id_/http://cdn.dsultra.com/images/it.png": {
+    "path": "cdn.dsultra.com/20110208115715/images/it.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:15 GMT",
+        "etag": "\"8bb9c-255-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:15 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208115735id_/http://cdn.dsultra.com/images/ko.png": {
+    "path": "cdn.dsultra.com/20110208115735/images/ko.png",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 11:57:35 GMT",
+        "etag": "\"8bb9e-2e5-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 12:27:35 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208181012id_/http://cdn.dsultra.com/css/0/landing/en.css": {
+    "path": "cdn.dsultra.com/20110208181012/css/0/landing/en.css",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20110208103225",
+        "url": "http://searchportal.information.com/?o_id=65901&domainname=referer_detect"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 18:10:12 GMT",
+        "etag": "\"a7463-4023-49a9962da7380\"",
+        "expires": "Tue, 08 Feb 2011 18:40:12 GMT",
+        "last-modified": "Mon, 24 Jan 2011 15:38:06 GMT",
+        "nncoection": "close",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111219001251id_/http://cdn.dsultra.com/js/registrar.js": {
+    "path": "cdn.dsultra.com/20111219001251/js/registrar.js",
+    "used-by": [
+      {
+        "site": "midfield-football.com",
+        "capture": "20111218225404",
+        "url": "http://midfield-football.com/robots.txt"
+      },
+      {
+        "site": "midfield-football.com",
+        "capture": "20111218225405",
+        "url": "http://www.midfield-football.com/robots.txt"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Mon, 19 Dec 2011 00:12:51 GMT",
+        "etag": "\"8bb99-5fd-4b385e5e73600\"",
+        "expires": "Mon, 19 Dec 2011 00:42:51 GMT",
+        "last-modified": "Wed, 07 Dec 2011 19:52:56 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120521081524id_/http://cdn.dsultra.com/js/registrar.js": {
+    "path": "cdn.dsultra.com/20120521081524/js/registrar.js",
+    "used-by": [
+      {
+        "site": "newsworldintl.com",
+        "capture": "20120511160346",
+        "url": "http://www.newsworldintl.com/robots.txt"
+      },
+      {
+        "site": "newsworldintl.com",
+        "capture": "20120511160347",
+        "url": "http://newsworldintl.com/robots.txt"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "private, max-age=1800",
+        "connection": "close",
+        "date": "Mon, 21 May 2012 08:15:24 GMT",
+        "etag": "\"4cb4d-5fd-4c00358420840\"",
+        "expires": "Mon, 21 May 2012 08:45:24 GMT",
+        "last-modified": "Mon, 14 May 2012 18:35:05 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "x-cdn": "Served by Cotendo"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120708132156id_/http://cdn.dsultra.com/js/registrar.js": {
+    "path": "cdn.dsultra.com/20120708132156/js/registrar.js",
+    "used-by": [
+      {
+        "site": "globalmotiononline.com",
+        "capture": "20120707064626",
+        "url": "http://globalmotiononline.com/robots.txt"
+      },
+      {
+        "site": "globalmotiononline.com",
+        "capture": "20120707064626",
+        "url": "http://www.globalmotiononline.com/robots.txt"
+      },
+      {
+        "site": "globalmotiononline.com",
+        "capture": "20120708033249",
+        "url": "http://globalmotiononline.com/robots.txt"
+      },
+      {
+        "site": "globalmotiononline.com",
+        "capture": "20120708033249",
+        "url": "http://www.globalmotiononline.com/robots.txt"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=300",
+        "cneonction": "close",
+        "connection": "close",
+        "content-length": "1533",
+        "date": "Sun, 08 Jul 2012 13:21:57 GMT",
+        "etag": "\"a75e4-5fd-4c28d27ef15c0\"",
+        "expires": "Sun, 08 Jul 2012 13:26:57 GMT",
+        "last-modified": "Sat, 16 Jun 2012 01:50:23 GMT",
+        "server": "Apache/2.0.52 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  }
+}

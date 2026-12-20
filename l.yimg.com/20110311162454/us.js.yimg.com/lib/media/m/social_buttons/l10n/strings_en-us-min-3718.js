@@ -1,0 +1,2 @@
+
+/* strings_en-us.js 3718 */ YUI.add("media:socialbuttons_en-US",function(a){a.Intl.add("media:socialbuttons","en-US",{YGSH_SHARE:"Share",YGSH_PRINT:"Print",YGSH_EMAIL:"Email"})},"1.0.0",{requires:["intl"]});

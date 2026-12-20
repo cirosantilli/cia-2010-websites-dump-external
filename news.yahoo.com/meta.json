@@ -1,0 +1,63 @@
+{
+  "https://web.archive.org/web/20110228114329id_/http://news.yahoo.com/nphotos/Photo-Highlight/ss/441": {
+    "http": {
+      "headers": {
+        "age": "2",
+        "cache-control": "private",
+        "date": "Mon, 28 Feb 2011 11:43:28 GMT",
+        "p3p": "policyref=\"http://info.yahoo.com/w3c/p3p.xml\", CP=\"CAO DSP COR CUR ADM DEV TAI PSA PSD IVAi IVDi CONi TELo OTPi OUR DELi SAMi OTRi UNRi PUBi IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC GOV\"",
+        "server": "YTS/1.19.4",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228114329id_/http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110123/ids_photos_wl/r3991914337.jpg": {
+    "path": "news.yahoo.com/20110228114329/nphotos/Photo-Highlight/ss/441",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110211121256",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.news.yahoo.com%2Fimgrss%2F441&chan=title&targ=y"
+      }
+    ],
+    "original_url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110301130804id_/http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "private",
+        "date": "Tue, 01 Mar 2011 13:08:04 GMT",
+        "p3p": "policyref=\"http://info.yahoo.com/w3c/p3p.xml\", CP=\"CAO DSP COR CUR ADM DEV TAI PSA PSD IVAi IVDi CONi TELo OTPi OUR DELi SAMi OTRi UNRi PUBi IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC GOV\"",
+        "server": "YTS/1.19.4",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110301130804id_/http://us.rd.yahoo.com/dailynews/rss/photos/categories/441/index/*http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg": {
+    "path": "news.yahoo.com/20110301130804/nphotos/Photo-Highlight/ss/441/im%3A/110130/ids_photos_sp/r2072375605.jpg",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110211121256",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.news.yahoo.com%2Fimgrss%2F441&chan=title&targ=y"
+      }
+    ],
+    "original_url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110301130840id_/http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110123/ids_photos_wl/r3991914337.jpg": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "age": "0",
+        "cache-control": "private",
+        "date": "Tue, 01 Mar 2011 13:08:40 GMT",
+        "p3p": "policyref=\"http://info.yahoo.com/w3c/p3p.xml\", CP=\"CAO DSP COR CUR ADM DEV TAI PSA PSD IVAi IVDi CONi TELo OTPi OUR DELi SAMi OTRi UNRi PUBi IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC GOV\"",
+        "server": "YTS/1.19.4",
+        "vary": "Accept-Encoding"
+      }
+    }
+  }
+}

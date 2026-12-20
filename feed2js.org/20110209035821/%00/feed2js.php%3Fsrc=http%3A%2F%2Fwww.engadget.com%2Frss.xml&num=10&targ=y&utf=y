@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/efos-diminutive-google-tv-keyboard-makes-us-laugh-cry-exclaim/" target="_blank">EFO\'s diminutive Google TV keyboard makes us laugh, cry, exclaim</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/lg-files-itc-complaint-against-sony-goes-blow-for-blow/" target="_blank">LG files ITC complaint against Sony, goes blow for blow</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/net-neutrality-expert-tim-wu-named-senior-advisor-to-the-ftc/" target="_blank">Net neutrality expert Tim Wu named senior advisor to the FTC</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/nikon-coolpix-s9100-extends-an-18x-zoom-from-a-compact-body-capa/" target="_blank">Nikon Coolpix S9100 extends an 18x zoom from a compact body capable of 1080p video</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/nikon-crams-36x-zoom-in-p500-full-manual-controls-in-p300-refr/" target="_blank">Nikon crams 36x zoom in P500, full manual controls in P300, refreshes Coolpix range with tons of color</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/reminder-hp-palms-webos-think-beyond-event-is-tomorrow/" target="_blank">Reminder: HP / Palm\'s webOS \'Think Beyond\' event is tomorrow (update: the countdown is on!)</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/" target="_blank">Nokia CEO Stephen Elop rallies troops in brutally honest \'burning platform\' memo? (update: it\'s real!)</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/wsj-ipad-2-in-production-features-facetime-camera-faster-proc/" target="_blank">WSJ: iPad 2 in production, features FaceTime camera, faster processor</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/new-htc-with-android-spotted-in-promotional-video-possibly-wild/" target="_blank">New HTC with Android spotted in promotional video, possibly Wildfire 2?</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.engadget.com/2011/02/08/google-translate-for-iphone-hits-the-app-store/" target="_blank">Google Translate for iPhone hits the App Store</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

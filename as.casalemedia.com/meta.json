@@ -1,5 +1,13 @@
 {
   "https://web.archive.org/web/20110202132141id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "path": "as.casalemedia.com/20110202132141/sd%3Fs=95308&f=1",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ],
     "content_type": "application/javascript",
     "http": {
       "headers": {
@@ -13,17 +21,17 @@
         "server": "Apache",
         "set-cookie": "CMD1=AAEDTE1JWkQAAP5rAANAUAECAAABN09NSVplAAF0TAAC0ekBAgAAATl-TUlaTgABf5YAAthUAQEA;domain=casalemedia.com;path=/;expires=Fri, 04 Mar 2011 13:21:41 GMT"
       }
-    },
-    "path": "as.casalemedia.com/20110202132141/sd%3Fs=95308&f=1",
-    "used-by": [
-      {
-        "capture": "20110202125222",
-        "site": "itechnewstoday.com",
-        "url": "http://itechnewstoday.com/favicon.ico"
-      }
-    ]
+    }
   },
   "https://web.archive.org/web/20110202135512id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "path": "as.casalemedia.com/20110202135512/sd%3Fs=95308&f=1",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ],
     "content_type": "application/javascript",
     "http": {
       "headers": {
@@ -37,15 +45,7 @@
         "server": "Apache",
         "set-cookie": "CMD1=AAEDTE1JYjwAAP5rAANAUAEBAAABN09NSWJAAAF0TAAC0ekBAQAAATl-TUliMgABf5YAAthUAQEA;domain=casalemedia.com;path=/;expires=Fri, 04 Mar 2011 13:55:12 GMT"
       }
-    },
-    "path": "as.casalemedia.com/20110202135512/sd%3Fs=95308&f=1",
-    "used-by": [
-      {
-        "capture": "20110202125218",
-        "site": "itechnewstoday.com",
-        "url": "http://itechnewstoday.com/"
-      }
-    ]
+    }
   },
   "https://web.archive.org/web/20110621224145id_/http://as.casalemedia.com/sd?s=95308&f=1": {
     "http": {
@@ -64,8 +64,6 @@
     }
   },
   "https://web.archive.org/web/20121019020248id_/http://as.casalemedia.com/sd?s=95308&f=1": {
-    "content_type": "application/javascript",
-    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
     "path": "as.casalemedia.com/20121019020248/sd%3Fs=95308&f=1&C=1",
     "used-by": [
       {
@@ -73,10 +71,11 @@
         "site": "www.sayaara-auto.com",
         "url": "http://www.sayaara-auto.com/"
       }
-    ]
+    ],
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20121101021124id_/http://as.casalemedia.com/sd?s=95308&f=1": {
-    "content_type": "application/javascript",
     "path": "as.casalemedia.com/20121101021124/sd%3Fs=95308&f=1",
     "used-by": [
       {
@@ -84,7 +83,8 @@
         "site": "www.sayaara-auto.com",
         "url": "http://www.sayaara-auto.com/forums.php"
       }
-    ]
+    ],
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20130506090918id_/http://as.casalemedia.com/sd?s=95308&f=1": {
     "http": {
@@ -103,8 +103,6 @@
     }
   },
   "https://web.archive.org/web/20130621223622id_/http://as.casalemedia.com/sd?s=95308&f=1": {
-    "content_type": "application/javascript",
-    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
     "path": "as.casalemedia.com/20130621223622/sd%3Fs=95308&f=1&C=1",
     "used-by": [
       {
@@ -112,11 +110,11 @@
         "site": "www.mygadgettech.com",
         "url": "http://www.mygadgettech.com/index.html"
       }
-    ]
+    ],
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20130701050353id_/http://as.casalemedia.com/sd?s=95308&f=1": {
-    "content_type": "application/javascript",
-    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
     "path": "as.casalemedia.com/20130701050353/sd%3Fs=95308&f=1&C=1",
     "used-by": [
       {
@@ -124,11 +122,11 @@
         "site": "www.mygadgettech.com",
         "url": "http://www.mygadgettech.com/"
       }
-    ]
+    ],
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20130701090447id_/http://as.casalemedia.com/sd?s=95308&f=1": {
-    "content_type": "application/javascript",
-    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
     "path": "as.casalemedia.com/20130701090447/sd%3Fs=95308&f=1&C=1",
     "used-by": [
       {
@@ -136,7 +134,9 @@
         "site": "www.mygadgettech.com",
         "url": "http://www.mygadgettech.com/index.html"
       }
-    ]
+    ],
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "content_type": "application/javascript"
   },
   "https://web.archive.org/web/20130719173943id_/http://as.casalemedia.com/sd?s=95308&f=1": {
     "http": {
@@ -219,8 +219,6 @@
     }
   },
   "https://web.archive.org/web/20130812122239id_/http://as.casalemedia.com/sd?s=95308&f=1": {
-    "content_type": "application/javascript",
-    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
     "path": "as.casalemedia.com/20130812122239/sd%3Fs=95308&f=1&C=1",
     "used-by": [
       {
@@ -228,6 +226,186 @@
         "site": "www.mygadgettech.com",
         "url": "http://www.mygadgettech.com/"
       }
-    ]
+    ],
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "content_type": "application/javascript"
+  },
+  "https://web.archive.org/web/20130822001915id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "path": "as.casalemedia.com/20130822001915/sd%3Fs=95308&f=1&C=1",
+    "used-by": [
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904191442",
+        "url": "http://cricket-enthusiast.com/icc-cwc2007.gif"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904230404",
+        "url": "http://cricket-enthusiast.com/index_01.jpg"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905003022",
+        "url": "http://cricket-enthusiast.com/blogs.php"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905015136",
+        "url": "http://cricket-enthusiast.com/howtoplay.php"
+      },
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130905021552",
+        "url": "http://cricket-enthusiast.com/index.php"
+      }
+    ],
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "content_type": "application/javascript"
+  },
+  "https://web.archive.org/web/20130822001915id_/http://as.casalemedia.com/sd?s=95308&f=1&C=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Thu, 22 Aug 2013 00:19:15 GMT",
+        "expires": "Thu, 22 Aug 2013 00:19:15 GMT",
+        "pragma": "no-cache",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130904190503id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Wed, 04 Sep 2013 19:05:03 GMT",
+        "expires": "Wed, 04 Sep 2013 19:05:03 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=UieEX8AoIkkAAB9T9V8AAACk;domain=casalemedia.com;path=/;expires=Thu, 04 Sep 2014 19:05:03 GMT",
+          "CMPS=175;domain=casalemedia.com;path=/;expires=Tue, 03 Dec 2013 19:05:03 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20130904220613id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Wed, 04 Sep 2013 22:06:13 GMT",
+        "expires": "Wed, 04 Sep 2013 22:06:13 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=Uieu1cAoIkgAAAJLHU8AAAAL;domain=casalemedia.com;path=/;expires=Thu, 04 Sep 2014 22:06:13 GMT",
+          "CMPS=174;domain=casalemedia.com;path=/;expires=Tue, 03 Dec 2013 22:06:13 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20130904230733id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Wed, 04 Sep 2013 23:07:33 GMT",
+        "expires": "Wed, 04 Sep 2013 23:07:33 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=Uie9NcAoIkkAAH3lG3kAAACz;domain=casalemedia.com;path=/;expires=Thu, 04 Sep 2014 23:07:33 GMT",
+          "CMPS=175;domain=casalemedia.com;path=/;expires=Tue, 03 Dec 2013 23:07:33 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20130905000916id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Thu, 05 Sep 2013 00:09:16 GMT",
+        "expires": "Thu, 05 Sep 2013 00:09:16 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=UifLrMAoIkgAADJXSk4AAABl;domain=casalemedia.com;path=/;expires=Fri, 05 Sep 2014 00:09:16 GMT",
+          "CMPS=174;domain=casalemedia.com;path=/;expires=Wed, 04 Dec 2013 00:09:16 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20130905011038id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Thu, 05 Sep 2013 01:10:38 GMT",
+        "expires": "Thu, 05 Sep 2013 01:10:38 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=UifaDsAoIkkAAC6OdYkAAAAi;domain=casalemedia.com;path=/;expires=Fri, 05 Sep 2014 01:10:38 GMT",
+          "CMPS=175;domain=casalemedia.com;path=/;expires=Wed, 04 Dec 2013 01:10:38 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20130905021238id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Thu, 05 Sep 2013 02:12:38 GMT",
+        "expires": "Thu, 05 Sep 2013 02:12:38 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=UifolsAoIkkAAEZwxTkAAAAX;domain=casalemedia.com;path=/;expires=Fri, 05 Sep 2014 02:12:38 GMT",
+          "CMPS=175;domain=casalemedia.com;path=/;expires=Wed, 04 Dec 2013 02:12:38 GMT"
+        ]
+      }
+    }
+  },
+  "https://web.archive.org/web/20130905051342id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Thu, 05 Sep 2013 05:13:42 GMT",
+        "expires": "Thu, 05 Sep 2013 05:13:42 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": [
+          "CMID=UigTBsAoIkkAAAlMA4gAAAA2;domain=casalemedia.com;path=/;expires=Fri, 05 Sep 2014 05:13:42 GMT",
+          "CMPS=175;domain=casalemedia.com;path=/;expires=Wed, 04 Dec 2013 05:13:42 GMT"
+        ]
+      }
+    }
   }
 }

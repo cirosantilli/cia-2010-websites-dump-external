@@ -1,5 +1,13 @@
 {
   "https://web.archive.org/web/20100104185508id_/http://l.yimg.com/ec/common/play.gif": {
+    "path": "l.yimg.com/20100104185508/ec/common/play.gif",
+    "used-by": [
+      {
+        "capture": "20101231171259",
+        "site": "musical-fortune.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.music.yahoo.com%2Fcharts%2FrssTopSongs.xml&chan=n&num=5&utf=y&targ=y&html=a"
+      }
+    ],
     "http": {
       "headers": {
         "accept-ranges": "bytes",
@@ -12,15 +20,669 @@
         "p3p": "policyref=\"http://info.yahoo.com/w3c/p3p.xml\", CP=\"CAO DSP COR CUR ADM DEV TAI PSA PSD IVAi IVDi CONi TELo OTPi OUR DELi SAMi OTRi UNRi PUBi IND PHY ONL UNI PUR FIN COM NAV INT DEM CNT STA POL HEA PRE LOC GOV\"",
         "server": "YTS/1.17.22"
       }
-    },
-    "path": "l.yimg.com/20100104185508/ec/common/play.gif",
+    }
+  },
+  "https://web.archive.org/web/20110218132528id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js": {
+    "path": "l.yimg.com/20110218132528/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js",
     "used-by": [
       {
-        "capture": "20101231171259",
-        "site": "musical-fortune.net",
-        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.music.yahoo.com%2Fcharts%2FrssTopSongs.xml&chan=n&num=5&utf=y&targ=y&html=a"
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
       }
-    ]
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "680187",
+        "cache-control": "max-age=315360000",
+        "content-length": "1034",
+        "date": "Thu, 10 Feb 2011 16:29:01 GMT",
+        "expires": "Sun, 07 Feb 2021 16:29:01 GMT",
+        "last-modified": "Wed, 13 Oct 2010 22:53:26 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218132539id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css": {
+    "path": "l.yimg.com/20110218132539/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "409594",
+        "cache-control": "max-age=315360000",
+        "content-length": "3287",
+        "date": "Sun, 13 Feb 2011 19:39:05 GMT",
+        "expires": "Wed, 10 Feb 2021 19:39:05 GMT",
+        "last-modified": "Fri, 28 Jan 2011 18:37:24 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218132548id_/http://l.yimg.com/a/i/el/nws/elexmex/ads/lrec/spacer.gif": {
+    "path": "l.yimg.com/20110218132548/a/i/el/nws/elexmex/ads/lrec/spacer.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "303568",
+        "cache-control": "max-age=315360000",
+        "content-length": "43",
+        "date": "Tue, 15 Feb 2011 01:06:20 GMT",
+        "expires": "Fri, 12 Feb 2021 01:06:20 GMT",
+        "last-modified": "Tue, 25 Apr 2006 19:19:01 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218133917id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3950.js": {
+    "path": "l.yimg.com/20110218133917/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3950.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110218132528",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "572342",
+        "cache-control": "max-age=315360000",
+        "content-length": "7005",
+        "date": "Fri, 11 Feb 2011 22:40:15 GMT",
+        "expires": "Mon, 08 Feb 2021 22:40:15 GMT",
+        "last-modified": "Wed, 13 Oct 2010 22:53:26 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134205id_/http://l.yimg.com/a/i/us/nws/pv/ypv_sprite_main3.gif": {
+    "path": "l.yimg.com/20110218134205/a/i/us/nws/pv/ypv_sprite_main3.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034141",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_infinite.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "416224",
+        "cache-control": "max-age=315360000",
+        "content-length": "15629",
+        "date": "Sun, 13 Feb 2011 18:05:01 GMT",
+        "expires": "Wed, 10 Feb 2021 18:05:01 GMT",
+        "last-modified": "Wed, 20 Feb 2008 00:17:18 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134231id_/http://l.yimg.com/a/i/us/nws/pv/ypv_sprite_vertical.gif": {
+    "path": "l.yimg.com/20110218134231/a/i/us/nws/pv/ypv_sprite_vertical.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034141",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_infinite.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "56054",
+        "cache-control": "max-age=315360000",
+        "content-length": "1196",
+        "date": "Thu, 17 Feb 2011 22:08:17 GMT",
+        "expires": "Sun, 14 Feb 2021 22:08:17 GMT",
+        "last-modified": "Thu, 11 Oct 2007 16:13:13 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134244id_/http://l.yimg.com/a/i/us/nws/pv/bullet-grey.gif": {
+    "path": "l.yimg.com/20110218134244/a/i/us/nws/pv/bullet-grey.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034141",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_infinite.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "476336",
+        "cache-control": "max-age=315360000",
+        "content-length": "43",
+        "date": "Sun, 13 Feb 2011 01:23:48 GMT",
+        "expires": "Wed, 10 Feb 2021 01:23:48 GMT",
+        "last-modified": "Thu, 11 Oct 2007 16:13:10 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134258id_/http://l.yimg.com/a/i/us/nws/common/sprite_universal2.png": {
+    "path": "l.yimg.com/20110218134258/a/i/us/nws/common/sprite_universal2.png",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "510087",
+        "cache-control": "max-age=315360000",
+        "content-length": "8476",
+        "date": "Sat, 12 Feb 2011 16:01:31 GMT",
+        "expires": "Tue, 09 Feb 2021 16:01:31 GMT",
+        "last-modified": "Mon, 06 Oct 2008 21:25:05 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134312id_/http://l.yimg.com/a/i/us/nws/pv/thumbs-active.png": {
+    "path": "l.yimg.com/20110218134312/a/i/us/nws/pv/thumbs-active.png",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "96632",
+        "cache-control": "max-age=315360000",
+        "content-length": "274",
+        "date": "Thu, 17 Feb 2011 10:52:40 GMT",
+        "expires": "Sun, 14 Feb 2021 10:52:40 GMT",
+        "last-modified": "Thu, 11 Oct 2007 16:13:10 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134326id_/http://l.yimg.com/a/i/ar/elections2007/loading.gif": {
+    "path": "l.yimg.com/20110218134326/a/i/ar/elections2007/loading.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "410149",
+        "cache-control": "max-age=315360000",
+        "content-length": "3208",
+        "date": "Sun, 13 Feb 2011 19:47:37 GMT",
+        "expires": "Wed, 10 Feb 2021 19:47:37 GMT",
+        "last-modified": "Wed, 19 Sep 2007 19:54:14 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134343id_/http://l.yimg.com/a/i/nt/ic/ut/alt3/vid12_1.gif": {
+    "path": "l.yimg.com/20110218134343/a/i/nt/ic/ut/alt3/vid12_1.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034136",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "2115127",
+        "cache-control": "max-age=315360000",
+        "content-length": "97",
+        "date": "Tue, 25 Jan 2011 02:11:36 GMT",
+        "expires": "Fri, 22 Jan 2021 02:11:36 GMT",
+        "last-modified": "Wed, 15 Oct 2008 20:11:26 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134357id_/http://l.yimg.com/a/i/us/mit/widgets/sprite_soc_btn.png": {
+    "path": "l.yimg.com/20110218134357/a/i/us/mit/widgets/sprite_soc_btn.png",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110218132539",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "134480",
+        "cache-control": "max-age=315360000",
+        "content-length": "1643",
+        "date": "Thu, 17 Feb 2011 00:22:37 GMT",
+        "expires": "Sun, 14 Feb 2021 00:22:37 GMT",
+        "last-modified": "Wed, 26 May 2010 18:57:12 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110218134409id_/http://l.yimg.com/a/i/us/mit/widgets/tweetmeme.gif": {
+    "path": "l.yimg.com/20110218134409/a/i/us/mit/widgets/tweetmeme.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110218132539",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "891190",
+        "cache-control": "max-age=315360000",
+        "content-length": "394",
+        "date": "Tue, 08 Feb 2011 06:10:59 GMT",
+        "expires": "Fri, 05 Feb 2021 06:10:59 GMT",
+        "last-modified": "Wed, 26 May 2010 18:57:14 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110223221557id_/http://l.yimg.com/a/p/us/news/editorial/d/0c/d0c3eb8ca18907492a4b337b5cec5193.jpeg": {
+    "path": "l.yimg.com/20110223221557/a/p/us/news/editorial/d/0c/d0c3eb8ca18907492a4b337b5cec5193.jpeg",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "400727",
+        "cache-control": "max-age=315360000",
+        "content-length": "2986",
+        "date": "Sat, 19 Feb 2011 06:57:10 GMT",
+        "expires": "Tue, 16 Feb 2021 06:57:10 GMT",
+        "last-modified": "Wed, 05 Jan 2011 21:08:19 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110224034136id_/http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_global.css": {
+    "path": "l.yimg.com/20110224034136/b/photo_static/1.9.2319/assets/css/ypv_global.css",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "165703",
+        "cache-control": "max-age=315360000",
+        "content-length": "27901",
+        "date": "Tue, 22 Feb 2011 05:39:53 GMT",
+        "expires": "Fri, 19 Feb 2021 05:39:53 GMT",
+        "last-modified": "Thu, 27 Jan 2011 02:54:07 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110224034141id_/http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_infinite.css": {
+    "path": "l.yimg.com/20110224034141/b/photo_static/1.9.2319/assets/css/ypv_infinite.css",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "92838",
+        "cache-control": "max-age=315360000",
+        "content-length": "16331",
+        "date": "Wed, 23 Feb 2011 01:54:23 GMT",
+        "expires": "Sat, 20 Feb 2021 01:54:23 GMT",
+        "last-modified": "Thu, 27 Jan 2011 02:54:10 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110224034149id_/http://l.yimg.com/b/photo_static/1.9.2319/assets/js/ypv_infinite.js": {
+    "path": "l.yimg.com/20110224034149/b/photo_static/1.9.2319/assets/js/ypv_infinite.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110228114329",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441"
+      },
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "93432",
+        "cache-control": "max-age=315360000",
+        "content-length": "191051",
+        "date": "Wed, 23 Feb 2011 01:44:37 GMT",
+        "expires": "Sat, 20 Feb 2021 01:44:37 GMT",
+        "last-modified": "Thu, 27 Jan 2011 02:54:11 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110224035849id_/http://l.yimg.com/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png": {
+    "path": "l.yimg.com/20110224035849/a/i/us/nws/2008/news/us/assets/common/images/map1.v16.png",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034141",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/css/ypv_infinite.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "1113863",
+        "cache-control": "max-age=315360000",
+        "content-length": "12711",
+        "date": "Fri, 11 Feb 2011 06:34:26 GMT",
+        "expires": "Mon, 08 Feb 2021 06:34:26 GMT",
+        "last-modified": "Wed, 18 Aug 2010 03:02:19 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110226012837id_/http://l.yimg.com/a/i/br/misc/16_loading.gif": {
+    "path": "l.yimg.com/20110226012837/a/i/br/misc/16_loading.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110224034149",
+        "url": "http://l.yimg.com/b/photo_static/1.9.2319/assets/js/ypv_infinite.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "529916",
+        "cache-control": "max-age=315360000",
+        "content-length": "729",
+        "date": "Sat, 19 Feb 2011 22:16:41 GMT",
+        "expires": "Tue, 16 Feb 2021 22:16:41 GMT",
+        "last-modified": "Wed, 20 Feb 2008 12:49:25 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311090514id_/http://l.yimg.com/a/i/us/mit/widgets/sprite_soc_btn.png": {
+    "path": "l.yimg.com/20110311090514/a/i/us/mit/widgets/sprite_soc_btn.png",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110311162418",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "285134",
+        "cache-control": "max-age=315360000",
+        "content-length": "1643",
+        "date": "Tue, 08 Mar 2011 01:53:00 GMT",
+        "expires": "Fri, 05 Mar 2021 01:53:00 GMT",
+        "last-modified": "Wed, 26 May 2010 18:57:12 GMT",
+        "server": "YTS/1.19.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311090523id_/http://l.yimg.com/a/i/us/mit/widgets/tweetmeme.gif": {
+    "path": "l.yimg.com/20110311090523/a/i/us/mit/widgets/tweetmeme.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110311162418",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "109879",
+        "cache-control": "max-age=315360000",
+        "content-length": "394",
+        "date": "Thu, 10 Mar 2011 02:34:04 GMT",
+        "expires": "Sun, 07 Mar 2021 02:34:04 GMT",
+        "last-modified": "Wed, 26 May 2010 18:57:14 GMT",
+        "server": "YTS/1.19.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311162418id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css": {
+    "path": "l.yimg.com/20110311162418/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3947.css",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "2207567",
+        "cache-control": "max-age=315360000",
+        "content-length": "3287",
+        "date": "Mon, 14 Feb 2011 03:11:31 GMT",
+        "expires": "Thu, 11 Feb 2021 03:11:31 GMT",
+        "last-modified": "Fri, 28 Jan 2011 18:37:24 GMT",
+        "server": "YTS/1.19.5",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311162428id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js": {
+    "path": "l.yimg.com/20110311162428/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "352842",
+        "cache-control": "max-age=315360000",
+        "content-length": "1034",
+        "date": "Mon, 07 Mar 2011 14:23:46 GMT",
+        "expires": "Thu, 04 Mar 2021 14:23:46 GMT",
+        "last-modified": "Wed, 13 Oct 2010 22:53:26 GMT",
+        "server": "YTS/1.19.5",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311162454id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/l10n/strings_en-us-min-3718.js": {
+    "path": "l.yimg.com/20110311162454/us.js.yimg.com/lib/media/m/social_buttons/l10n/strings_en-us-min-3718.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110311162428",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "170817",
+        "cache-control": "max-age=315360000",
+        "content-length": "208",
+        "date": "Wed, 09 Mar 2011 16:57:57 GMT",
+        "expires": "Sat, 06 Mar 2021 16:57:57 GMT",
+        "last-modified": "Fri, 28 Jan 2011 18:37:23 GMT",
+        "server": "YTS/1.19.5",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311162456id_/http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3950.js": {
+    "path": "l.yimg.com/20110311162456/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-min-3950.js",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110311162428",
+        "url": "http://l.yimg.com/us.js.yimg.com/lib/media/m/social_buttons/social-buttons-easy-min-3950.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "314139",
+        "cache-control": "max-age=315360000",
+        "content-length": "7005",
+        "date": "Tue, 08 Mar 2011 01:09:17 GMT",
+        "expires": "Fri, 05 Mar 2021 01:09:17 GMT",
+        "last-modified": "Wed, 13 Oct 2010 22:53:26 GMT",
+        "server": "YTS/1.19.5",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110311164847id_/http://l.yimg.com/a/i/el/nws/elexmex/ads/lrec/spacer.gif": {
+    "path": "l.yimg.com/20110311164847/a/i/el/nws/elexmex/ads/lrec/spacer.gif",
+    "used-by": [
+      {
+        "site": "wok-news.com",
+        "capture": "20110301130804",
+        "url": "http://news.yahoo.com/nphotos/Photo-Highlight/ss/441/im:/110130/ids_photos_sp/r2072375605.jpg"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "289919",
+        "cache-control": "max-age=315360000",
+        "content-length": "43",
+        "date": "Tue, 08 Mar 2011 08:16:48 GMT",
+        "expires": "Fri, 05 Mar 2021 08:16:48 GMT",
+        "last-modified": "Tue, 25 Apr 2006 19:19:01 GMT",
+        "server": "YTS/1.19.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/.iVByugGahTKnlq6P0_ZpA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/ce77c83f-29f2-4706-8948-4a415326f157.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/97rY55C0KPTwsRWghmd6eQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_Arab_News/photo_1336240996240-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/LeMGfHM0Q2SJ2CWlJLmuCQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_Arab_News/photo_1336243631195-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/PMqxdeUKYPLDYQg31dhI8w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/8eadc2e0-3a63-4029-a47a-3c2199bf33cc.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/SE5fO2ZytVEFN5OUC0O8Hg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Sport/fc87ac45-49ac-4cda-97c4-45116b2cad1b.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/geXoZ7fEvq2x3MEY8ljmCw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/649e017e-1ca7-4cca-9391-830635ead4bd.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/lO3eQNuBOWRMY4XxXrmVTA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_International/ec90b546-09b9-452e-b396-04ebaa1aaded.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/uAMQDGtawJicZHCM1SQUnQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_Arab_News/photo_1336245880287-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l.yimg.com/bt/api/res/1.2/vHTwh1RGabXCPxwbvmHjVg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Bus/9222d952-7c42-46fe-9b4e-46364a1e094c.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l.yimg.com/bt/api/res/1.2/81NFdqL1NPUUd82btiNp0A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_Sports/photo_1341917851380-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l.yimg.com/bt/api/res/1.2/K3HUvBOebm4hgUWF_9Aesg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/ahramgate.xa/2012-634654391596287892-628_main_thumb150x95.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l.yimg.com/bt/api/res/1.2/Qp6Y4fCxLolaPXbLXpYu1w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_International/photo_1341917007018-1-0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l.yimg.com/bt/api/res/1.2/TI.JNIlXrQLIs7VoA4nqcw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/c676b393-828a-4218-8516-c0c7e68e19b0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l.yimg.com/bt/api/res/1.2/TX32pY.oUOslkfqwVJ67Eg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/ahramgate.xa/2012-634775207466319448-631_thumb150x95.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l.yimg.com/bt/api/res/1.2/ZKsl.HQfZ9Z.myQP6Sy6NA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/AFP_International/photo_1341917282898-1-0.jpg": {
+    "status": "missing"
   },
   "https://web.archive.org/web/20130425212056id_/http://l.yimg.com/bt/api/res/1.2/ATsJhCQLb61Nicu_mwPDNA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/untitled-1-1-400x240_original.jpg": {
     "path": "l.yimg.com/20130425212056/bt/api/res/1.2/ATsJhCQLb61Nicu_mwPDNA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http%3A/%00/globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/untitled-1-1-400x240_original.jpg",
@@ -175,7 +837,6 @@
     ]
   },
   "https://web.archive.org/web/20131224014812id_/http://l.yimg.com/bt/api/res/1.2/CDvuRtnjZjkegI5JbdLk7A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en-US/video/video.abcnewsplus.com/2d4203062fec8802324b34f07ccb63a0": {
-    "content_type": "image/jpeg",
     "path": "l.yimg.com/20131224014812/bt/api/res/1.2/CDvuRtnjZjkegI5JbdLk7A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en-US/video/video.abcnewsplus.com/2d4203062fec8802324b34f07ccb63a0",
     "used-by": [
       {
@@ -183,7 +844,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/politics.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131224021039id_/http://l.yimg.com/bt/api/res/1.2/j1dCWebl5pFKpE33EOoCuQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Engadget/dsc05653.jpg": {
     "path": "l.yimg.com/20131224021039/bt/api/res/1.2/j1dCWebl5pFKpE33EOoCuQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Engadget/dsc05653.jpg",

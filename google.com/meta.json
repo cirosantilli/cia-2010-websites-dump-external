@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20130904163607id_/http://google.com/adsense/domains/caf.js": {
+    "http": {
+      "headers": {
+        "alternate-protocol": "80:quic",
+        "cache-control": "private, max-age=3600",
+        "date": "Wed, 04 Sep 2013 16:36:07 GMT",
+        "expires": "Wed, 04 Sep 2013 16:36:07 GMT",
+        "server": "amfe",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130904163607id_/http://www.google.com/adsense/domains/caf.js": {
+    "path": "google.com/20130904163607/adsense/domains/caf.js",
+    "used-by": [
+      {
+        "site": "cricket-enthusiast.com",
+        "capture": "20130904191442",
+        "url": "http://cricket-enthusiast.com/icc-cwc2007.gif"
+      }
+    ],
+    "original_url": "http://google.com/adsense/domains/caf.js",
+    "content_type": "application/javascript; charset=ISO-8859-1"
+  }
+}

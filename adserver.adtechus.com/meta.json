@@ -1,0 +1,22 @@
+{
+  "https://web.archive.org/web/20130820064754id_/http://adserver.adtechus.com/adserv/3.0/5215/863422/0/16/ADTECH;loc=300": {
+    "path": "adserver.adtechus.com/20130820064754/adserv/3.0/5215/863422/0/16/ADTECH;loc=300",
+    "used-by": [
+      {
+        "site": "newsworthynow.com",
+        "capture": "20130815174045",
+        "url": "http://newsworthynow.com/"
+      }
+    ],
+    "content_type": "application/octet-stream",
+    "http": {
+      "headers": {
+        "cache-control": "no-store, no-cache",
+        "connection": "keep-alive",
+        "content-length": "1",
+        "expires": "Mon, 15 Jun 1998 00:00:00 GMT",
+        "pragma": "no-cache"
+      }
+    }
+  }
+}

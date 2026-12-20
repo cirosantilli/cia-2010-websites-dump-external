@@ -1,0 +1,61 @@
+{
+  "https://web.archive.org/web/20001019082207id_/http://203.42.117.89/-wvdoc-01-/LiveApplet/LiveApplet.cab": {
+    "path": "203.42.117.89/20001019082207/-wvdoc-01-/LiveApplet/LiveApplet.cab",
+    "used-by": [
+      {
+        "site": "yourglobalecon.com",
+        "capture": "20040301025251",
+        "url": "http://yourglobalecon.com/"
+      },
+      {
+        "site": "yourglobalecon.com",
+        "capture": "20040302053850",
+        "url": "http://yourglobalecon.com/?obj.src:oldArray"
+      },
+      {
+        "site": "yourglobalecon.com",
+        "capture": "20040327024253",
+        "url": "http://yourglobalecon.com/"
+      },
+      {
+        "site": "yourglobalecon.com",
+        "capture": "20040414074652",
+        "url": "http://yourglobalecon.com/?obj.src:oldArray"
+      }
+    ],
+    "content_type": "application/octet-stream",
+    "http": {
+      "headers": {
+        "content-length": "35744",
+        "date": "Thu, 19 Oct 2000 09:23:36 GMT",
+        "last-modified": "Fri, 27 Nov 1998 07:11:02 GMT",
+        "livescope-status": "0 OK",
+        "server": "WvHttpServe/2.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040301025251id_/http://203.42.117.89/": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040301025251id_/http://203.42.117.89/-wvdoc-01-/LiveApplet/LiveApplet.zip": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040302053850id_/http://203.42.117.89/": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040302053850id_/http://203.42.117.89/-wvdoc-01-/LiveApplet/LiveApplet.zip": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040327024253id_/http://203.42.117.89/": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040327024253id_/http://203.42.117.89/-wvdoc-01-/LiveApplet/LiveApplet.zip": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040414074652id_/http://203.42.117.89/": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040414074652id_/http://203.42.117.89/-wvdoc-01-/LiveApplet/LiveApplet.zip": {
+    "status": "missing"
+  }
+}

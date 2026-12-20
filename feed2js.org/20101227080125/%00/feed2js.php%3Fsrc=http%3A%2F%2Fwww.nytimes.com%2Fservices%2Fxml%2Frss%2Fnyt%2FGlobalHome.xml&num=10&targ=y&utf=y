@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/world/asia/27policy.html?partner=rss&emc=rss" target="_blank">Taliban Fighters Appear Quieted in Afghanistan</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/world/asia/27nkorea.html?partner=rss&emc=rss" target="_blank">Visitors See North Korea Still Stunted by Its Isolation</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/world/asia/27karachi.html?partner=rss&emc=rss" target="_blank">Necessity Pushes Pakistani Women Into Jobs and Peril</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/reuters/2010/12/27/world/international-us-britain-arrests.html?partner=rss&emc=rss" target="_blank">Nine Charged With Plotting Terrorism in Britain</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/28/nyregion/28blizzard.html?partner=rss&emc=rss" target="_blank">Huge Blizzard Snarls Travel and Transit in the Northeast</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/world/europe/27turkey.html?partner=rss&emc=rss" target="_blank">Ship in Israel Raid Returns to Turkey</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/arts/design/27preserve.html?partner=rss&emc=rss" target="_blank">Critic’s Notebook: Preserving Heritage, and the Fabric of Life, in Syria</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/world/americas/27argentina.html?partner=rss&emc=rss" target="_blank">Conflict Over Squatters Divides Argentina</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/world/middleeast/27baghdad.html?partner=rss&emc=rss" target="_blank">Baghdad Journal: Iraq’s Wild Ones Are Mainly Looking to Impress</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2010/12/27/technology/27hack.html?partner=rss&emc=rss" target="_blank">Gadgets Bring New Opportunities for Hackers</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

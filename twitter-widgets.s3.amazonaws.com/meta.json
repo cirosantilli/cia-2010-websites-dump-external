@@ -1,0 +1,96 @@
+{
+  "https://web.archive.org/web/20110207181504id_/https://twitter-widgets.s3.amazonaws.com/j/2/widget.css": {
+    "path": "twitter-widgets.s3.amazonaws.com/20110207181504/j/2/widget.css",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3430",
+        "date": "Mon, 07 Feb 2011 18:15:05 GMT",
+        "etag": "\"9842b420d8c91a4cbb004d17a5d54054\"",
+        "last-modified": "Tue, 14 Dec 2010 23:10:03 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "oy0IJt8s64wkBGaJkl3QsNGqfeUt5KvRtjShkKdRGwdvLmQck3s/Zhw5w6+fEZ/Y",
+        "x-amz-request-id": "EF19EF84FD3374B8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207181506id_/https://twitter-widgets.s3.amazonaws.com/i/widget-logo.png": {
+    "path": "twitter-widgets.s3.amazonaws.com/20110207181506/i/widget-logo.png",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "887",
+        "date": "Mon, 07 Feb 2011 18:15:07 GMT",
+        "etag": "\"59590353b42d3e5c636720e80ea07470\"",
+        "last-modified": "Tue, 02 Nov 2010 21:20:14 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "CKjnRMPpJscy2cPuKJIkC1rorRA59yXk8eecF8H5o+oK1gUqTloKh/JyJsSOv5De",
+        "x-amz-request-id": "EF65DFEE164E2AFC"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207181508id_/https://twitter-widgets.s3.amazonaws.com/j/1/default.gif": {
+    "path": "twitter-widgets.s3.amazonaws.com/20110207181508/j/1/default.gif",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "43",
+        "date": "Mon, 07 Feb 2011 18:15:09 GMT",
+        "etag": "\"df3e567d6f16d040326c7a0ea29a4f41\"",
+        "last-modified": "Thu, 23 Jul 2009 22:48:17 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "QiBbgbHctJkeMHKbv2cXpz1xud+WSELdgbg+gMGENACrpz99LqQG9Jh35DNIId0d",
+        "x-amz-meta-s3fox-filesize": "43",
+        "x-amz-meta-s3fox-modifiedtime": "1248389237000",
+        "x-amz-request-id": "AE5F3BC5A9A4B126"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207181510id_/https://twitter-widgets.s3.amazonaws.com/i/widget-logo-fullscreen.png": {
+    "path": "twitter-widgets.s3.amazonaws.com/20110207181510/i/widget-logo-fullscreen.png",
+    "used-by": [
+      {
+        "site": "pc-games-4u.com",
+        "capture": "20110207144414",
+        "url": "http://widgets.twimg.com/j/2/widget.js"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "7119",
+        "date": "Mon, 07 Feb 2011 18:15:11 GMT",
+        "etag": "\"5b4768ca6de6d03fdd66d8964f1921b1\"",
+        "last-modified": "Wed, 03 Nov 2010 03:41:10 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "HSczso+Bxynvfy6KgS9Owp4w5eZs0oU1c4t1KuAAonbF+2gP4pIAa/RAITEs9dV7",
+        "x-amz-request-id": "2D9B3831411A0BAD"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/freedom-fighters-for-a-fading-empire" target="_blank">Freedom fighters for a fading empire</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/the-urge-to-surge" target="_blank">The Urge to Surge</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/openpage/sri-lanka-s-own-goal" target="_blank">Sri Lanka\'s own goal</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/16facebook" target="_blank">Facebook: the magic mirror</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/15italianobama" target="_blank">Nichi Vendola, the Italian Obama</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/14mafia" target="_blank">Italy\'s blood oranges</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/13celebrity" target="_blank">Household gods</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/12migrant" target="_blank">The migrant\'s long march</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/11hajj" target="_blank">Hajj diplomacy</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://mondediplo.com/2011/01/10chinasaudi" target="_blank">China and Saudi Arabia: just good friends</a><br />');
+document.write('</li>');
+document.write('</ul></div>');

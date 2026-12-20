@@ -1,0 +1,522 @@
+{
+  "https://web.archive.org/web/20120613040014id_/http://alayam.com/Issue/2012/8465/pic/p6-2.jpg": {
+    "path": "www.alayam.com/20120613040014/Issue/2012/8465/pic/p6-2.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/p6-2.jpg"
+  },
+  "https://web.archive.org/web/20120613040014id_/http://www.alayam.com/Issue/2012/8465/pic/p6-2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15834",
+        "date": "Wed, 13 Jun 2012 04:00:01 GMT",
+        "etag": "\"e98a14c1e048cd1:0\"",
+        "last-modified": "Tue, 12 Jun 2012 21:17:21 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120613040140id_/http://alayam.com/Issue/2012/8465/pic/p12-1.jpg": {
+    "path": "www.alayam.com/20120613040140/Issue/2012/8465/pic/p12-1.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/p12-1.jpg"
+  },
+  "https://web.archive.org/web/20120613040140id_/http://www.alayam.com/Issue/2012/8465/pic/p12-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20655",
+        "date": "Wed, 13 Jun 2012 04:01:27 GMT",
+        "etag": "\"3b68b445e748cd1:0\"",
+        "last-modified": "Tue, 12 Jun 2012 22:04:00 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120613040318id_/http://alayam.com/Issue/2012/8465/pic/p23-1.jpg": {
+    "path": "www.alayam.com/20120613040318/Issue/2012/8465/pic/p23-1.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/p23-1.jpg"
+  },
+  "https://web.archive.org/web/20120613040318id_/http://www.alayam.com/Issue/2012/8465/pic/p23-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16226",
+        "date": "Wed, 13 Jun 2012 04:03:06 GMT",
+        "etag": "\"5add3c67df48cd1:0\"",
+        "last-modified": "Tue, 12 Jun 2012 21:07:41 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033848id_/http://alayam.com/Issue/2012/8465/pic/AE1P8587.jpg": {
+    "path": "www.alayam.com/20120614033848/Issue/2012/8465/pic/AE1P8587.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/AE1P8587.jpg"
+  },
+  "https://web.archive.org/web/20120614033848id_/http://www.alayam.com/Issue/2012/8465/pic/AE1P8587.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "38901",
+        "date": "Thu, 14 Jun 2012 03:38:31 GMT",
+        "etag": "\"ad9dae965749cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 11:28:00 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033909id_/http://alayam.com/Issue/2012/8465/pic/455.jpg": {
+    "path": "www.alayam.com/20120614033909/Issue/2012/8465/pic/455.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/455.jpg"
+  },
+  "https://web.archive.org/web/20120614033909id_/http://www.alayam.com/Issue/2012/8465/pic/455.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6077",
+        "date": "Thu, 14 Jun 2012 03:38:52 GMT",
+        "etag": "\"39da4fad8b49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 17:40:52 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033910id_/http://alayam.com/Issue/2012/8465/pic/7(1).jpg": {
+    "path": "www.alayam.com/20120614033910/Issue/2012/8465/pic/7(1).jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/7(1).jpg"
+  },
+  "https://web.archive.org/web/20120614033910id_/http://www.alayam.com/Issue/2012/8465/pic/7(1).jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6631",
+        "date": "Thu, 14 Jun 2012 03:38:53 GMT",
+        "etag": "\"c4c670c08c49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 17:48:33 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033921id_/http://alayam.com/Issue/2012/8465/pic/IMG_3738.jpg": {
+    "path": "www.alayam.com/20120614033921/Issue/2012/8465/pic/IMG_3738.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/IMG_3738.jpg"
+  },
+  "https://web.archive.org/web/20120614033921id_/http://www.alayam.com/Issue/2012/8465/pic/IMG_3738.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "40903",
+        "date": "Thu, 14 Jun 2012 03:39:04 GMT",
+        "etag": "\"f8a16b476949cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 13:34:38 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033923id_/http://alayam.com/Issue/2012/8465/pic/655.jpg": {
+    "path": "www.alayam.com/20120614033923/Issue/2012/8465/pic/655.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/655.jpg"
+  },
+  "https://web.archive.org/web/20120614033923id_/http://www.alayam.com/Issue/2012/8465/pic/655.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13832",
+        "date": "Thu, 14 Jun 2012 03:39:05 GMT",
+        "etag": "\"f368f987849cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 15:24:16 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033934id_/http://alayam.com/Issue/2012/8465/pic/567.jpg": {
+    "path": "www.alayam.com/20120614033934/Issue/2012/8465/pic/567.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/567.jpg"
+  },
+  "https://web.archive.org/web/20120614033934id_/http://www.alayam.com/Issue/2012/8465/pic/567.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8769",
+        "date": "Thu, 14 Jun 2012 03:39:16 GMT",
+        "etag": "\"a0a727ae7649cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 15:10:34 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033947id_/http://alayam.com/Issue/2012/8465/pic/7.jpg": {
+    "path": "www.alayam.com/20120614033947/Issue/2012/8465/pic/7.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/7.jpg"
+  },
+  "https://web.archive.org/web/20120614033947id_/http://www.alayam.com/Issue/2012/8465/pic/7.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16815",
+        "date": "Thu, 14 Jun 2012 03:39:30 GMT",
+        "etag": "\"8c65ce7e4049cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 08:42:41 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614033954id_/http://alayam.com/Issue/2012/8465/pic/war%20in%20sky.png": {
+    "path": "www.alayam.com/20120614033954/Issue/2012/8465/pic/war%20in%20sky.png",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/war%20in%20sky.png"
+  },
+  "https://web.archive.org/web/20120614033954id_/http://www.alayam.com/Issue/2012/8465/pic/war%20in%20sky.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "56418",
+        "date": "Thu, 14 Jun 2012 03:39:36 GMT",
+        "etag": "\"b0de46594949cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 09:46:04 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034001id_/http://alayam.com/Issue/2012/8465/pic/for.%20min.jpg": {
+    "path": "www.alayam.com/20120614034001/Issue/2012/8465/pic/for.%20min.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/for.%20min.jpg"
+  },
+  "https://web.archive.org/web/20120614034001id_/http://www.alayam.com/Issue/2012/8465/pic/for.%20min.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "41996",
+        "date": "Thu, 14 Jun 2012 03:39:44 GMT",
+        "etag": "\"752d9ef05d49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 12:13:28 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034013id_/http://alayam.com/Issue/2012/8465/pic/iraqqqq.png": {
+    "path": "www.alayam.com/20120614034013/Issue/2012/8465/pic/iraqqqq.png",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/iraqqqq.png"
+  },
+  "https://web.archive.org/web/20120614034013id_/http://www.alayam.com/Issue/2012/8465/pic/iraqqqq.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "116609",
+        "date": "Thu, 14 Jun 2012 03:39:55 GMT",
+        "etag": "\"d216a2e14749cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 09:35:34 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034015id_/http://alayam.com/Issue/2012/8465/pic/699.jpg": {
+    "path": "www.alayam.com/20120614034015/Issue/2012/8465/pic/699.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/699.jpg"
+  },
+  "https://web.archive.org/web/20120614034015id_/http://www.alayam.com/Issue/2012/8465/pic/699.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6817",
+        "date": "Thu, 14 Jun 2012 03:39:57 GMT",
+        "etag": "\"afde3e277b49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 15:42:35 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034028id_/http://alayam.com/Issue/2012/8465/pic/study.png": {
+    "path": "www.alayam.com/20120614034028/Issue/2012/8465/pic/study.png",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/study.png"
+  },
+  "https://web.archive.org/web/20120614034028id_/http://www.alayam.com/Issue/2012/8465/pic/study.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "57068",
+        "date": "Thu, 14 Jun 2012 03:40:11 GMT",
+        "etag": "\"7dd1ac665c49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 12:02:27 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034048id_/http://alayam.com/Issue/2012/8465/pic/6.jpg": {
+    "path": "www.alayam.com/20120614034048/Issue/2012/8465/pic/6.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/6.jpg"
+  },
+  "https://web.archive.org/web/20120614034048id_/http://www.alayam.com/Issue/2012/8465/pic/6.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36327",
+        "date": "Thu, 14 Jun 2012 03:40:31 GMT",
+        "etag": "\"c4f0224e3a49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 07:58:23 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034104id_/http://alayam.com/Issue/2012/8465/pic/king222_595.jpg": {
+    "path": "www.alayam.com/20120614034104/Issue/2012/8465/pic/king222_595.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/king222_595.jpg"
+  },
+  "https://web.archive.org/web/20120614034104id_/http://www.alayam.com/Issue/2012/8465/pic/king222_595.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "32050",
+        "date": "Thu, 14 Jun 2012 03:40:47 GMT",
+        "etag": "\"c689cb376249cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 12:44:05 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034110id_/http://alayam.com/Issue/2012/8465/pic/5.jpg": {
+    "path": "www.alayam.com/20120614034110/Issue/2012/8465/pic/5.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/5.jpg"
+  },
+  "https://web.archive.org/web/20120614034110id_/http://www.alayam.com/Issue/2012/8465/pic/5.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22640",
+        "date": "Thu, 14 Jun 2012 03:40:52 GMT",
+        "etag": "\"4357ddb93849cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 07:47:04 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034113id_/http://alayam.com/Issue/2012/8465/pic/23.jpg": {
+    "path": "www.alayam.com/20120614034113/Issue/2012/8465/pic/23.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/23.jpg"
+  },
+  "https://web.archive.org/web/20120614034113id_/http://www.alayam.com/Issue/2012/8465/pic/23.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10915",
+        "date": "Thu, 14 Jun 2012 03:40:55 GMT",
+        "etag": "\"3a5f9577d49cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 15:58:15 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120614034115id_/http://alayam.com/Issue/2012/8465/pic/king.jpg": {
+    "path": "www.alayam.com/20120614034115/Issue/2012/8465/pic/king.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120613192652",
+        "url": "http://www.mideastgulfnews.com/bahrain.php"
+      }
+    ],
+    "original_url": "http://www.alayam.com/Issue/2012/8465/pic/king.jpg"
+  },
+  "https://web.archive.org/web/20120614034115id_/http://www.alayam.com/Issue/2012/8465/pic/king.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18421",
+        "date": "Thu, 14 Jun 2012 03:40:57 GMT",
+        "etag": "\"143d2e3c8749cd1:0\"",
+        "last-modified": "Wed, 13 Jun 2012 17:09:04 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-powered-by-plesk": "PleskWin"
+      }
+    }
+  }
+}

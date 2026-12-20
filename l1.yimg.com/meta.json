@@ -1,4 +1,51 @@
 {
+  "https://web.archive.org/web/20120505205828id_/http://l1.yimg.com/bt/api/res/1.2/1A.I3zoAQTLd5m62sxoJ7g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/b5de957a-dc74-4e49-85ac-70b43470d16c.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l1.yimg.com/bt/api/res/1.2/ePD5IMXT2YnpiRyVj2jPAQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Economics/66f82158-c684-49ec-a094-eb70bf67da3d.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l1.yimg.com/bt/api/res/1.2/vPonrsHeoZSNe3VSCDzCxA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/BBC_Arabic_Sports/120505190212_chelsea_fa_cup_304x171_reuters.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120505205828id_/http://l1.yimg.com/bt/api/res/1.2/zCKk8ujeP7DEjvdlaAqLww--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Arab/490f14f8-d1f7-4fc4-854a-d93a7135e1fe.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l1.yimg.com/bt/api/res/1.2/6dVrSq2Oi5_BsC4eJD4egQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Reports/aa7ffd86-d12d-4c29-9ce7-f63364af0585.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l1.yimg.com/bt/api/res/1.2/WHGgLdgI4ev5EfwBNB.xQw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/BBC_Arabic_Homepage/120710102143_congo_304x171_x_nocredit.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l1.yimg.com/bt/api/res/1.2/erzhlaiN_4VC1lfZv8YWOA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/ahramgate.xa/2012-634770141175311248-531_main_thumb150x95.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120710121451id_/http://l1.yimg.com/bt/api/res/1.2/zBON5z0yuf2JgTedZ2XRuw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/ahramgate.xa/2012-634667253113188487-318_main_thumb150x95.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120823200711id_/http://l1.yimg.com/bt/api/res/1.2/SM1O5hp2ERcfi4QhJwL8bw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/ar_XA/News/Aljazeera_Health/21b19761-de07-4a26-811c-ece77f12cf89.jpg": {
+    "path": "l1.yimg.com/20120823200711/bt/api/res/1.2/SM1O5hp2ERcfi4QhJwL8bw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/ar_XA/News/Aljazeera_Health/21b19761-de07-4a26-811c-ece77f12cf89.jpg",
+    "used-by": [
+      {
+        "site": "mideastgulfnews.com",
+        "capture": "20120505205828",
+        "url": "http://www.mideastgulfnews.com/maktoob.php"
+      }
+    ],
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "public, max-age=788923149",
+        "content-length": "5211",
+        "date": "Thu, 23 Aug 2012 20:07:11 GMT",
+        "expires": "Sun, 23 Aug 2037 21:26:20 GMT",
+        "last-modified": "Thu, 16 Aug 2012 11:53:59 GMT",
+        "server": "ATS/3.2.0",
+        "x-image-height": "86",
+        "x-image-width": "130"
+      }
+    }
+  },
   "https://web.archive.org/web/20130701084003id_/http://l1.yimg.com/bt/api/res/1.2/_N8Dx2wqNQEznNiCACR1Kw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/biz-round-up-logo-1-400x240_original.jpg": {
     "path": "l1.yimg.com/20130701084003/bt/api/res/1.2/_N8Dx2wqNQEznNiCACR1Kw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http%3A/%00/globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/biz-round-up-logo-1-400x240_original.jpg",
     "used-by": [
@@ -100,7 +147,6 @@
     ]
   },
   "https://web.archive.org/web/20131013011820id_/http://l1.yimg.com/bt/api/res/1.2/93qR.PE.8k.b7V.EhAX2kA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/LiveScience.com/PETERMANN-GLACIER-120717.jpg1343152721": {
-    "content_type": "image/jpeg",
     "path": "l1.yimg.com/20131013011820/bt/api/res/1.2/93qR.PE.8k.b7V.EhAX2kA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/LiveScience.com/PETERMANN-GLACIER-120717.jpg1343152721",
     "used-by": [
       {
@@ -108,7 +154,8 @@
         "site": "globalnewsbulletin.com",
         "url": "http://globalnewsbulletin.com/weather.php"
       }
-    ]
+    ],
+    "content_type": "image/jpeg"
   },
   "https://web.archive.org/web/20131023142610id_/http://l1.yimg.com/bt/api/res/1.2/ttLAk7ENVRziC1BF6_tGCg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-10-22T124546Z_1_CBRE99L0ZGG00_RTROPTP_2_TURKEY-REFORM.JPG": {
     "path": "l1.yimg.com/20131023142610/bt/api/res/1.2/ttLAk7ENVRziC1BF6_tGCg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-10-22T124546Z_1_CBRE99L0ZGG00_RTROPTP_2_TURKEY-REFORM.JPG",

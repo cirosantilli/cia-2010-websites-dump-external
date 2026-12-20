@@ -1,0 +1,78 @@
+{
+  "https://web.archive.org/web/20110709105614id_/http://www.feeddirect.com/wizard/conf/feeddirect/wizard_text.js": {
+    "path": "www.feeddirect.com/20110709105614/wizard/conf/feeddirect/wizard_text.js",
+    "used-by": [
+      {
+        "site": "e-global-opportunities.org",
+        "capture": "20110630221124",
+        "url": "http://e-global-opportunities.org/"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "157",
+        "date": "Sat, 09 Jul 2011 10:56:14 GMT",
+        "etag": "\"12a400b-9d-4937f657\"",
+        "last-modified": "Thu, 04 Dec 2008 15:25:11 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_perl/1.29"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110724172601id_/http://www.feeddirect.com/wizard/conf/feeddirect/wizard_text.js": {
+    "path": "www.feeddirect.com/20110724172601/wizard/conf/feeddirect/wizard_text.js",
+    "used-by": [
+      {
+        "site": "e-global-opportunities.org",
+        "capture": "20110926050418",
+        "url": "http://e-global-opportunities.org/distressed.htm"
+      },
+      {
+        "site": "e-global-opportunities.org",
+        "capture": "20111028004858",
+        "url": "http://e-global-opportunities.org/distressed.htm"
+      },
+      {
+        "site": "e-global-opportunities.org",
+        "capture": "20111127235521",
+        "url": "http://e-global-opportunities.org/distressed.htm"
+      }
+    ],
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "157",
+        "date": "Sun, 24 Jul 2011 17:26:01 GMT",
+        "etag": "\"12a400b-9d-4937f657\"",
+        "last-modified": "Thu, 04 Dec 2008 15:25:11 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_perl/1.29"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110728164020id_/http://www.feeddirect.com/wizard/conf/feeddirect/wizard_text.js": {
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110728164023id_/http://www.feeddirect.com/wizard/conf/feeddirect/wizard_text.js?99327530": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "close",
+        "content-length": "61436",
+        "date": "Thu, 28 Jul 2011 16:40:22 GMT",
+        "expires": "-1",
+        "pragma": "no-cache",
+        "server": "Microsoft-IIS/6.0",
+        "set-cookie": "fc=fcVal=8116697778088404920; domain=feeddirect.com; expires=Fri, 01-Jan-2038 07:00:00 GMT; path=/",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  }
+}

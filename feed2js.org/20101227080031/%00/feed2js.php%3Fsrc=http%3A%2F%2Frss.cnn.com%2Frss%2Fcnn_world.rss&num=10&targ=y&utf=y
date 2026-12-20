@@ -1,0 +1,25 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/9f--76fChpM/index.html" target="_blank">36 die in crash after funeral in India</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/0iUpBfSCHQE/index.html" target="_blank">9 charged in terror case to appear in UK court</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/FQOjqD69YDk/index.html" target="_blank">Report: Mossad chief to apologize over forged passports</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/elZa4bOAcyY/index.html" target="_blank">Report: Moscow rally urges end to ethnic violence</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/YEkdkJ_dZmc/index.html" target="_blank">U.S. tourists killed in Egypt bus crash</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/xBNLgOqQB-k/index.html" target="_blank">Palestinian officials: Israeli forces kill two militants</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/BWyGsOyzcJE/index.html" target="_blank">China raises benchmark interest rates</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/xLAVUP1SwxE/index.html" target="_blank">Israel says it will not apologize to Turkey over flotilla incident</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/QhTuE2-CxRc/index.html" target="_blank">Female suicide bomber blamed for deadly Pakistan blast</a><br />');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://rss.cnn.com/~r/rss/cnn_world/~3/y-k448z5hjM/index.html" target="_blank">Supply truck headed for Afghanistan attacked</a><br />');
+document.write('</li>');
+document.write('</ul></div>');
