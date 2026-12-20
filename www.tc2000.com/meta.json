@@ -1,0 +1,131 @@
+{
+  "https://web.archive.org/web/20210118234233id_/http://widgets.freestockcharts.com/WidgetServer/img/shadow.png": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "https://www.tc2000.com/",
+    "path": "www.tc2000.com/20210118234233/index.html",
+    "used-by": [
+      {
+        "capture": "20110202195310",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200"
+      },
+      {
+        "capture": "20110203002542",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153432id_/https://www.tc2000.com/cms/bundle/TC2000-JS-2020.js?v=20200610.1": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.tc2000.com/20210119153432/cms/bundle/TC2000-JS-2020.js%3Fv=20200610.1",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153433id_/https://www.tc2000.com/CMS_Static/Uploads/6E7A586D453831/TCLogo_160w.png": {
+    "path": "www.tc2000.com/20210119153433/CMS_Static/Uploads/6E7A586D453831/TCLogo_160w.png",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153434id_/https://www.tc2000.com/CMS_Static/Uploads/6E7A586D453831/homePageHeroBG_tablet_8bit.webp": {
+    "path": "www.tc2000.com/20210119153434/CMS_Static/Uploads/6E7A586D453831/homePageHeroBG_tablet_8bit.webp",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153435id_/https://www.tc2000.com/CMS_Static/Uploads/6E7A586D453831/ReFrsh_TC2000_White.png": {
+    "path": "www.tc2000.com/20210119153435/CMS_Static/Uploads/6E7A586D453831/ReFrsh_TC2000_White.png",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153436id_/https://www.tc2000.com/CMS_Static/Uploads/79436E59793448/homePageHeroBG_phone3.png": {
+    "path": "www.tc2000.com/20210119153436/CMS_Static/Uploads/79436E59793448/homePageHeroBG_phone3.png",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153437id_/https://www.tc2000.com/CMS_Static/Uploads/79436E59793448/TC2000HomePageBG3.webp": {
+    "path": "www.tc2000.com/20210119153437/CMS_Static/Uploads/79436E59793448/TC2000HomePageBG3.webp",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153439id_/https://www.tc2000.com/CMS_Static/Uploads/79436E59793448/homePageHeroBG_phone3.webp": {
+    "path": "www.tc2000.com/20210119153439/CMS_Static/Uploads/79436E59793448/homePageHeroBG_phone3.webp",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153440id_/https://www.tc2000.com/cms/bundle/materialize-js-with-init.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.tc2000.com/20210119153440/cms/bundle/materialize-js-with-init.js",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210119153442id_/https://www.tc2000.com/CMS_Static/Uploads/79436E59793448/TC2000HomePageBG3.png": {
+    "path": "www.tc2000.com/20210119153442/CMS_Static/Uploads/79436E59793448/TC2000HomePageBG3.png",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210128160553id_/https://www.tc2000.com/Content/font-awesome-5/css/all.min.css": {
+    "path": "www.tc2000.com/20210128160553/Content/font-awesome-5/css/all.min.css",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210129063640id_/https://www.tc2000.com/CMS_Static/Uploads/6E7A586D453831/homePageHeroBG_tablet_8bit.png": {
+    "path": "www.tc2000.com/20210129063640/CMS_Static/Uploads/6E7A586D453831/homePageHeroBG_tablet_8bit.png",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  }
+}

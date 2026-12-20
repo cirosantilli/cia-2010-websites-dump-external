@@ -1,0 +1,3239 @@
+{
+  "https://web.archive.org/web/20111025221132id_/http://elmira.edu/images/shared/header_photos/homePage/home_mainPhoto_32.jpg?action=scale&quality=60": {
+    "content_type": "image/jpg",
+    "original_url": "http://www.elmira.edu/images/shared/header_photos/homepage/home_mainphoto_32.jpg?action=scale&quality=60",
+    "path": "www.elmira.edu/20111025221132/images/shared/header_photos/homepage/home_mainphoto_32.jpg%3Faction=scale&quality=60",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111025221132id_/http://www.elmira.edu/images/shared/header_photos/homepage/home_mainphoto_32.jpg?action=scale&quality=60": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=0",
+        "connection": "close",
+        "content-length": "24734",
+        "date": "Tue, 25 Oct 2011 22:11:33 GMT",
+        "etag": "\"800000000e84c-609e-494b81757b421\"",
+        "expires": "Tue, 25 Oct 2011 22:11:33 GMT",
+        "last-modified": "Wed, 10 Nov 2010 19:44:53 GMT",
+        "server": "Apache/2.2.17 (Win32)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111025221956id_/http://elmira.edu/template_resources/shared/speed.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/speed.js",
+    "path": "www.elmira.edu/20111025221956/template_resources/shared/speed.js",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111025222031id_/http://elmira.edu/template_resources/shared/infinite_menus/imenus_code.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/infinite_menus/imenus_code.js",
+    "path": "www.elmira.edu/20111025222031/template_resources/shared/infinite_menus/imenus_code.js",
+    "used-by": [
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134125id_/http://elmira.edu/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg",
+    "path": "www.elmira.edu/20120204134125/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134147id_/http://elmira.edu/template_images/shared/layout/topNav_quicklinks_ovr.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_quicklinks_ovr.gif",
+    "path": "www.elmira.edu/20120204134147/template_images/shared/layout/topNav_quicklinks_ovr.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134151id_/http://elmira.edu/images/shared/Buttons/Give_Online_PurpBG.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Give_Online_PurpBG.jpg",
+    "path": "www.elmira.edu/20120204134151/images/shared/Buttons/Give_Online_PurpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134205id_/http://elmira.edu/images/shared/homepage/youtube01.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/homepage/youtube01.jpg",
+    "path": "www.elmira.edu/20120204134205/images/shared/homepage/youtube01.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134251id_/http://elmira.edu/images/shared/admissions/financial_aid/HPEstimator.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/admissions/financial_aid/HPEstimator.jpg",
+    "path": "www.elmira.edu/20120204134251/images/shared/admissions/financial_aid/HPEstimator.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134341id_/http://elmira.edu/images/shared/new_dorm/YRP.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/new_dorm/YRP.jpg",
+    "path": "www.elmira.edu/20120204134341/images/shared/new_dorm/YRP.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134349id_/http://elmira.edu/images/shared/USnewsfront_new.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/USnewsfront_new.jpg",
+    "path": "www.elmira.edu/20120204134349/images/shared/USnewsfront_new.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134356id_/http://elmira.edu/template_images/shared/layout/leftNav_admissions_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_admissions_nml.gif",
+    "path": "www.elmira.edu/20120204134356/template_images/shared/layout/leftNav_admissions_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134404id_/http://elmira.edu/template_images/shared/layout/topNav_alumni_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_alumni_nml.gif",
+    "path": "www.elmira.edu/20120204134404/template_images/shared/layout/topNav_alumni_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134508id_/http://elmira.edu/images/shared/Buttons/AThletic_Cal.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/AThletic_Cal.jpg",
+    "path": "www.elmira.edu/20120204134508/images/shared/Buttons/AThletic_Cal.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134552id_/http://elmira.edu/images/shared/Buttons/Apply_Online_purp_purpBG.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Apply_Online_purp_purpBG.jpg",
+    "path": "www.elmira.edu/20120204134552/images/shared/Buttons/Apply_Online_purp_purpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120204134640id_/http://elmira.edu/images/shared/Buttons/RequestMoreInfoPrpl.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/RequestMoreInfoPrpl.jpg",
+    "path": "www.elmira.edu/20120204134640/images/shared/Buttons/RequestMoreInfoPrpl.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120205154527id_/http://elmira.edu/images/shared/homepage/facebook03.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/homepage/facebook03.jpg",
+    "path": "www.elmira.edu/20120205154527/images/shared/homepage/facebook03.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120205154540id_/http://elmira.edu/images/shared/Buttons/Social_media.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Social_media.jpg",
+    "path": "www.elmira.edu/20120205154540/images/shared/Buttons/Social_media.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120205154551id_/http://elmira.edu/images/shared/homepage/flickr02.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/homepage/flickr02.jpg",
+    "path": "www.elmira.edu/20120205154551/images/shared/homepage/flickr02.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316002651id_/http://elmira.edu/template_images/shared/layout/topNav_quicklinks_ovr.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_quicklinks_ovr.gif",
+    "path": "www.elmira.edu/20120316002651/template_images/shared/layout/topNav_quicklinks_ovr.gif",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316002722id_/http://elmira.edu/template_images/shared/layout/mainCol_home_title_events.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/mainCol_home_title_events.gif",
+    "path": "www.elmira.edu/20120316002722/template_images/shared/layout/mainCol_home_title_events.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316002830id_/http://elmira.edu/template_resources/shared/common.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/common.js",
+    "path": "www.elmira.edu/20120316002830/template_resources/shared/common.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316002919id_/http://elmira.edu/template_resources/shared/styles_basic.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/styles_basic.css",
+    "path": "www.elmira.edu/20120316002919/template_resources/shared/styles_basic.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316002950id_/http://elmira.edu/images/shared/homepage/cowles.gif": {
+    "original_url": "http://www.elmira.edu/images/shared/homepage/cowles.gif",
+    "path": "www.elmira.edu/20120316002950/images/shared/homepage/cowles.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316003135id_/http://elmira.edu/images/shared/homepage/twitter04.jpg": {
+    "original_url": "http://www.elmira.edu//images/shared/homepage/twitter04.jpg",
+    "path": "www.elmira.edu/20120316003135/%00/images/shared/homepage/twitter04.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316003140id_/http://elmira.edu/generate_nav.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://www.elmira.edu/generate_nav.js",
+    "path": "www.elmira.edu/20120316003140/generate_nav.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316003145id_/http://elmira.edu/template_resources/shared/font_size_controls/styleswitcher.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/styleswitcher.js",
+    "path": "www.elmira.edu/20120316003145/template_resources/shared/font_size_controls/styleswitcher.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316003530id_/http://elmira.edu/template_resources/shared/news_common.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/news_common.js",
+    "path": "www.elmira.edu/20120316003530/template_resources/shared/news_common.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316003833id_/http://elmira.edu/template_resources/shared/speed.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/speed.js",
+    "path": "www.elmira.edu/20120316003833/template_resources/shared/speed.js",
+    "used-by": [
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316003847id_/http://elmira.edu/template_resources/shared/infinite_menus/imenus_code.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/infinite_menus/imenus_code.js",
+    "path": "www.elmira.edu/20120316003847/template_resources/shared/infinite_menus/imenus_code.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316005016id_/http://elmira.edu/template_resources/shared/font_size_controls/medium.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/medium.css",
+    "path": "www.elmira.edu/20120316005016/template_resources/shared/font_size_controls/medium.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316005131id_/http://elmira.edu/template_images/shared/layout/leftCol_home_logo.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftCol_home_logo.gif",
+    "path": "www.elmira.edu/20120316005131/template_images/shared/layout/leftCol_home_logo.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316005227id_/http://elmira.edu/images/shared/arrow_next.gif": {
+    "original_url": "http://www.elmira.edu/images/shared/arrow_next.gif",
+    "path": "www.elmira.edu/20120316005227/images/shared/arrow_next.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316005510id_/http://elmira.edu/template_images/shared/layout/leftNav_academics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_academics_nml.gif",
+    "path": "www.elmira.edu/20120316005510/template_images/shared/layout/leftNav_academics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120316010047id_/http://elmira.edu/template_images/shared/layout/mainCol_home_title_news.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/mainCol_home_title_news.gif",
+    "path": "www.elmira.edu/20120316010047/template_images/shared/layout/mainCol_home_title_news.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035303id_/http://elmira.edu/template_images/favicon.ico": {
+    "content_type": "image/x-icon",
+    "original_url": "http://www.elmira.edu/template_images/favicon.ico",
+    "path": "www.elmira.edu/20120320035303/template_images/favicon.ico",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035304id_/http://elmira.edu/template_resources/shared/font_size_controls/xx-small.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/xx-small.css",
+    "path": "www.elmira.edu/20120320035304/template_resources/shared/font_size_controls/xx-small.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035308id_/http://elmira.edu/template_resources/shared/calendar.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/calendar.js",
+    "path": "www.elmira.edu/20120320035308/template_resources/shared/calendar.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035315id_/http://elmira.edu/template_resources/shared/font_size_controls/small.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/small.css",
+    "path": "www.elmira.edu/20120320035315/template_resources/shared/font_size_controls/small.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035316id_/http://elmira.edu/template_resources/shared/font_size_controls/x-large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/x-large.css",
+    "path": "www.elmira.edu/20120320035316/template_resources/shared/font_size_controls/x-large.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035317id_/http://elmira.edu/template_resources/search.js": {
+    "original_url": "http://www.elmira.edu/template_resources/search.js",
+    "path": "www.elmira.edu/20120320035317/template_resources/search.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035323id_/http://elmira.edu/template_resources/shared/font_size_controls/xx-large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/xx-large.css",
+    "path": "www.elmira.edu/20120320035323/template_resources/shared/font_size_controls/xx-large.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035326id_/http://elmira.edu/template_resources/shared/speed.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/speed.js",
+    "path": "www.elmira.edu/20120320035326/template_resources/shared/speed.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035341id_/http://elmira.edu/template_images/shared/layout/button_search_yellow.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/button_search_yellow.gif",
+    "path": "www.elmira.edu/20120320035341/template_images/shared/layout/button_search_yellow.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035348id_/http://elmira.edu/template_resources/shared/font_size_controls/x-small.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/x-small.css",
+    "path": "www.elmira.edu/20120320035348/template_resources/shared/font_size_controls/x-small.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035351id_/http://elmira.edu/template_resources/shared/scriptaculous/scriptaculous.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/scriptaculous/scriptaculous.js",
+    "path": "www.elmira.edu/20120320035351/template_resources/shared/scriptaculous/scriptaculous.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120320035354id_/http://elmira.edu/template_resources/shared/font_size_controls/large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/large.css",
+    "path": "www.elmira.edu/20120320035354/template_resources/shared/font_size_controls/large.css",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323055529id_/http://elmira.edu/template_images/shared/layout/topNav_admissions_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_admissions_nml.gif",
+    "path": "www.elmira.edu/20120323055529/template_images/shared/layout/topNav_admissions_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323055535id_/http://elmira.edu/template_images/shared/layout/leftNav_athletics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_athletics_nml.gif",
+    "path": "www.elmira.edu/20120323055535/template_images/shared/layout/leftNav_athletics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323055758id_/http://elmira.edu/images/shared/arrow_prev.gif": {
+    "original_url": "http://www.elmira.edu/images/shared/arrow_prev.gif",
+    "path": "www.elmira.edu/20120323055758/images/shared/arrow_prev.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323060432id_/http://elmira.edu/images/shared/admissions/financial_aid/HPEstimator.jpg": {
+    "original_url": "http://www.elmira.edu//images/shared/admissions/financial_aid/HPEstimator.jpg",
+    "path": "www.elmira.edu/20120323060432/%00/images/shared/admissions/financial_aid/HPEstimator.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323060542id_/http://elmira.edu/template_images/shared/layout/leftNav_about_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_about_nml.gif",
+    "path": "www.elmira.edu/20120323060542/template_images/shared/layout/leftNav_about_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323061600id_/http://elmira.edu/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg": {
+    "original_url": "http://www.elmira.edu//images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg",
+    "path": "www.elmira.edu/20120323061600/%00/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323061941id_/http://elmira.edu/template_images/shared/layout/topNav_about_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_about_nml.gif",
+    "path": "www.elmira.edu/20120323061941/template_images/shared/layout/topNav_about_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323064440id_/http://elmira.edu/template_images/shared/layout/topNav_athletics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_athletics_nml.gif",
+    "path": "www.elmira.edu/20120323064440/template_images/shared/layout/topNav_athletics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323064449id_/http://elmira.edu/template_images/shared/layout/leftNav_alumni_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_alumni_nml.gif",
+    "path": "www.elmira.edu/20120323064449/template_images/shared/layout/leftNav_alumni_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323070445id_/http://elmira.edu/template_images/shared/layout/leftNav_campus_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_campus_nml.gif",
+    "path": "www.elmira.edu/20120323070445/template_images/shared/layout/leftNav_campus_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323070844id_/http://elmira.edu/template_resources/shared/font_size_controls/xx-large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/xx-large.css",
+    "path": "www.elmira.edu/20120323070844/template_resources/shared/font_size_controls/xx-large.css",
+    "used-by": [
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323071303id_/http://elmira.edu/template_images/shared/layout/topNav_alumni_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_alumni_nml.gif",
+    "path": "www.elmira.edu/20120323071303/template_images/shared/layout/topNav_alumni_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323073026id_/http://elmira.edu/template_images/shared/layout/topNav_campus_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_campus_nml.gif",
+    "path": "www.elmira.edu/20120323073026/template_images/shared/layout/topNav_campus_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323073407id_/http://elmira.edu/template_resources/shared/prototype.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/prototype.js",
+    "path": "www.elmira.edu/20120323073407/template_resources/shared/prototype.js",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323074503id_/http://elmira.edu/template_images/shared/layout/topNav_academics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_academics_nml.gif",
+    "path": "www.elmira.edu/20120323074503/template_images/shared/layout/topNav_academics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/"
+      },
+      {
+        "capture": "20120311012305",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/burit-clock-java/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323074524id_/http://elmira.edu/images/shared/Buttons/Apply_Online_purp_purpBG.jpg": {
+    "original_url": "http://www.elmira.edu//images/shared/Buttons/Apply_Online_purp_purpBG.jpg",
+    "path": "www.elmira.edu/20120323074524/%00/images/shared/Buttons/Apply_Online_purp_purpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323074756id_/http://elmira.edu/images/shared/Buttons/RequestMoreInfoPrpl.jpg": {
+    "original_url": "http://www.elmira.edu//images/shared/Buttons/RequestMoreInfoPrpl.jpg",
+    "path": "www.elmira.edu/20120323074756/%00/images/shared/Buttons/RequestMoreInfoPrpl.jpg",
+    "used-by": [
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120323110253id_/http://elmira.edu/template_images/shared/layout/leftNav_admissions_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_admissions_nml.gif",
+    "path": "www.elmira.edu/20120323110253/template_images/shared/layout/leftNav_admissions_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/"
+      },
+      {
+        "capture": "20120311012300",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/rwc-wwwteamhannaorgckuryu/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120404113924id_/http://elmira.edu/template_images/shared/layout/leftNav_academics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_academics_nml.gif",
+    "path": "www.elmira.edu/20120404113924/template_images/shared/layout/leftNav_academics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120404122717id_/http://elmira.edu/template_images/shared/layout/topNav_athletics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_athletics_nml.gif",
+    "path": "www.elmira.edu/20120404122717/template_images/shared/layout/topNav_athletics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418215546id_/http://elmira.edu/template_images/shared/layout/topNav_quicklinks_ovr.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_quicklinks_ovr.gif",
+    "path": "www.elmira.edu/20120418215546/template_images/shared/layout/topNav_quicklinks_ovr.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418223126id_/http://elmira.edu/template_images/shared/layout/leftNav_academics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_academics_nml.gif",
+    "path": "www.elmira.edu/20120418223126/template_images/shared/layout/leftNav_academics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418224649id_/http://elmira.edu/template_images/shared/layout/topNav_admissions_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_admissions_nml.gif",
+    "path": "www.elmira.edu/20120418224649/template_images/shared/layout/topNav_admissions_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418224655id_/http://elmira.edu/template_images/shared/layout/leftNav_athletics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_athletics_nml.gif",
+    "path": "www.elmira.edu/20120418224655/template_images/shared/layout/leftNav_athletics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418230112id_/http://elmira.edu/template_images/shared/layout/leftNav_about_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_about_nml.gif",
+    "path": "www.elmira.edu/20120418230112/template_images/shared/layout/leftNav_about_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418231523id_/http://elmira.edu/template_images/shared/layout/topNav_about_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_about_nml.gif",
+    "path": "www.elmira.edu/20120418231523/template_images/shared/layout/topNav_about_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418233948id_/http://elmira.edu/template_images/shared/layout/topNav_athletics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_athletics_nml.gif",
+    "path": "www.elmira.edu/20120418233948/template_images/shared/layout/topNav_athletics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120418233951id_/http://elmira.edu/template_images/shared/layout/leftNav_alumni_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_alumni_nml.gif",
+    "path": "www.elmira.edu/20120418233951/template_images/shared/layout/leftNav_alumni_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120419000622id_/http://elmira.edu/template_images/shared/layout/leftNav_campus_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_campus_nml.gif",
+    "path": "www.elmira.edu/20120419000622/template_images/shared/layout/leftNav_campus_nml.gif",
+    "used-by": [
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/"
+      },
+      {
+        "capture": "20120311012255",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/attchment-unsaturated-soil/index.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120419002236id_/http://elmira.edu/template_images/shared/layout/topNav_alumni_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_alumni_nml.gif",
+    "path": "www.elmira.edu/20120419002236/template_images/shared/layout/topNav_alumni_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120419004643id_/http://elmira.edu/template_images/shared/layout/topNav_campus_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_campus_nml.gif",
+    "path": "www.elmira.edu/20120419004643/template_images/shared/layout/topNav_campus_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120419005027id_/http://elmira.edu/template_resources/shared/prototype.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/prototype.js",
+    "path": "www.elmira.edu/20120419005027/template_resources/shared/prototype.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120419010426id_/http://elmira.edu/template_images/shared/layout/topNav_academics_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/topNav_academics_nml.gif",
+    "path": "www.elmira.edu/20120419010426/template_images/shared/layout/topNav_academics_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120419052240id_/http://elmira.edu/template_images/shared/layout/leftNav_admissions_nml.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftNav_admissions_nml.gif",
+    "path": "www.elmira.edu/20120419052240/template_images/shared/layout/leftNav_admissions_nml.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120527214655id_/http://elmira.edu/template_images/shared/layout/page_bg.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/page_bg.gif",
+    "path": "www.elmira.edu/20120527214655/template_images/shared/layout/page_bg.gif",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224023id_/http://elmira.edu/images/shared/homepage/cowles.gif": {
+    "original_url": "http://www.elmira.edu/images/shared/homepage/cowles.gif",
+    "path": "www.elmira.edu/20120721224023/images/shared/homepage/cowles.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224038id_/http://elmira.edu/template_resources/shared/font_size_controls/medium.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/medium.css",
+    "path": "www.elmira.edu/20120721224038/template_resources/shared/font_size_controls/medium.css",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224051id_/http://elmira.edu/template_resources/shared/font_size_controls/styleswitcher.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/styleswitcher.js",
+    "path": "www.elmira.edu/20120721224051/template_resources/shared/font_size_controls/styleswitcher.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224116id_/http://elmira.edu/template_images/shared/layout/button_search_yellow.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/button_search_yellow.gif",
+    "path": "www.elmira.edu/20120721224116/template_images/shared/layout/button_search_yellow.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224155id_/http://elmira.edu/template_resources/shared/speed.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/speed.js",
+    "path": "www.elmira.edu/20120721224155/template_resources/shared/speed.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224206id_/http://elmira.edu/images/shared/Buttons/Apply_Online_purp_purpBG.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Apply_Online_purp_purpBG.jpg",
+    "path": "www.elmira.edu/20120721224206/images/shared/Buttons/Apply_Online_purp_purpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224209id_/http://elmira.edu/template_images/shared/layout/leftCol_home_logo.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftCol_home_logo.gif",
+    "path": "www.elmira.edu/20120721224209/template_images/shared/layout/leftCol_home_logo.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224224id_/http://elmira.edu/template_resources/shared/infinite_menus/imenus_code.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/infinite_menus/imenus_code.js",
+    "path": "www.elmira.edu/20120721224224/template_resources/shared/infinite_menus/imenus_code.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224254id_/http://elmira.edu/template_resources/shared/common.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/common.js",
+    "path": "www.elmira.edu/20120721224254/template_resources/shared/common.js",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224319id_/http://elmira.edu/template_resources/shared/font_size_controls/x-small.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/x-small.css",
+    "path": "www.elmira.edu/20120721224319/template_resources/shared/font_size_controls/x-small.css",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224334id_/http://elmira.edu/generate_nav.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://www.elmira.edu/generate_nav.js",
+    "path": "www.elmira.edu/20120721224334/generate_nav.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224340id_/http://elmira.edu/template_resources/shared/scriptaculous/scriptaculous.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/scriptaculous/scriptaculous.js",
+    "path": "www.elmira.edu/20120721224340/template_resources/shared/scriptaculous/scriptaculous.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224349id_/http://elmira.edu/images/shared/arrow_next.gif": {
+    "original_url": "http://www.elmira.edu/images/shared/arrow_next.gif",
+    "path": "www.elmira.edu/20120721224349/images/shared/arrow_next.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224419id_/http://elmira.edu/template_resources/shared/font_size_controls/large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/large.css",
+    "path": "www.elmira.edu/20120721224419/template_resources/shared/font_size_controls/large.css",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224422id_/http://elmira.edu/images/shared/arrow_prev.gif": {
+    "original_url": "http://www.elmira.edu/images/shared/arrow_prev.gif",
+    "path": "www.elmira.edu/20120721224422/images/shared/arrow_prev.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224427id_/http://elmira.edu/template_images/shared/layout/mainCol_home_title_events.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/mainCol_home_title_events.gif",
+    "path": "www.elmira.edu/20120721224427/template_images/shared/layout/mainCol_home_title_events.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224431id_/http://elmira.edu/images/shared/admissions/financial_aid/HPEstimator.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/admissions/financial_aid/HPEstimator.jpg",
+    "path": "www.elmira.edu/20120721224431/images/shared/admissions/financial_aid/HPEstimator.jpg",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224436id_/http://elmira.edu/template_images/shared/layout/mainCol_home_title_news.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/mainCol_home_title_news.gif",
+    "path": "www.elmira.edu/20120721224436/template_images/shared/layout/mainCol_home_title_news.gif",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224439id_/http://elmira.edu/template_resources/shared/calendar.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/calendar.js",
+    "path": "www.elmira.edu/20120721224439/template_resources/shared/calendar.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224455id_/http://elmira.edu/images/shared/Buttons/Social_media.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Social_media.jpg",
+    "path": "www.elmira.edu/20120721224455/images/shared/Buttons/Social_media.jpg",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224528id_/http://elmira.edu/template_images/favicon.ico": {
+    "content_type": "image/x-icon",
+    "original_url": "http://www.elmira.edu/template_images/favicon.ico",
+    "path": "www.elmira.edu/20120721224528/template_images/favicon.ico",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224540id_/http://elmira.edu/template_resources/shared/font_size_controls/xx-small.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/xx-small.css",
+    "path": "www.elmira.edu/20120721224540/template_resources/shared/font_size_controls/xx-small.css",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224551id_/http://elmira.edu/template_resources/shared/font_size_controls/xx-large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/xx-large.css",
+    "path": "www.elmira.edu/20120721224551/template_resources/shared/font_size_controls/xx-large.css",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224554id_/http://elmira.edu/template_resources/shared/news_common.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/news_common.js",
+    "path": "www.elmira.edu/20120721224554/template_resources/shared/news_common.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224613id_/http://elmira.edu/template_resources/shared/font_size_controls/small.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/small.css",
+    "path": "www.elmira.edu/20120721224613/template_resources/shared/font_size_controls/small.css",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721224622id_/http://elmira.edu/template_resources/shared/font_size_controls/x-large.css": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/font_size_controls/x-large.css",
+    "path": "www.elmira.edu/20120721224622/template_resources/shared/font_size_controls/x-large.css",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120825232914id_/http://elmira.edu/resources/shared/fonts/Sorts-Mill-Goudy/stylesheet.css": {
+    "original_url": "http://www.elmira.edu/resources/shared/fonts/Sorts-Mill-Goudy/stylesheet.css",
+    "path": "www.elmira.edu/20120825232914/resources/shared/fonts/Sorts-Mill-Goudy/stylesheet.css",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130510032816id_/http://elmira.edu/template_resources/shared/common.js": {
+    "original_url": "http://www.elmira.edu/template_resources/shared/common.js",
+    "path": "www.elmira.edu/20130510032816/template_resources/shared/common.js",
+    "used-by": [
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130103232000",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130514155705id_/http://elmira.edu/template_images/shared/layout/container_BG.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/container_BG.gif",
+    "path": "www.elmira.edu/20130514155705/template_images/shared/layout/container_BG.gif",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130514155737id_/http://elmira.edu/template_images/shared/layout/leftCol_Watermark.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/leftCol_Watermark.gif",
+    "path": "www.elmira.edu/20130514155737/template_images/shared/layout/leftCol_Watermark.gif",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130514160132id_/http://elmira.edu/template_images/shared/layout/portalBar_tabBG.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/portalBar_tabBG.gif",
+    "path": "www.elmira.edu/20130514160132/template_images/shared/layout/portalBar_tabBG.gif",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130514161306id_/http://elmira.edu/template_images/shared/layout/portalBar_barBG.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/portalBar_barBG.gif",
+    "path": "www.elmira.edu/20130514161306/template_images/shared/layout/portalBar_barBG.gif",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130514171140id_/http://elmira.edu/template_images/shared/layout/container_BG_home.gif": {
+    "original_url": "http://www.elmira.edu/template_images/shared/layout/container_BG_home.gif",
+    "path": "www.elmira.edu/20130514171140/template_images/shared/layout/container_BG_home.gif",
+    "used-by": [
+      {
+        "capture": "20130115060742",
+        "site": "newsincirculation.com",
+        "url": "http://elmira.edu/template_resources/shared/styles_basic.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130516054657id_/http://elmira.edu/images/shared/Buttons/RequestMoreInfoPrpl.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/RequestMoreInfoPrpl.jpg",
+    "path": "www.elmira.edu/20130516054657/images/shared/Buttons/RequestMoreInfoPrpl.jpg",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130516192755id_/http://elmira.edu/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg": {
+    "original_url": "http://www.elmira.edu/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg",
+    "path": "www.elmira.edu/20130516192755/images/shared/Buttons/Visit_EC_Gold_PurpBG.jpg",
+    "used-by": [
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/"
+      },
+      {
+        "capture": "20130106211309",
+        "site": "newsincirculation.com",
+        "url": "http://newsincirculation.com/spect-venisilae-vyapari/index.html"
+      },
+      {
+        "capture": "20130209001935",
+        "site": "newsincirculation.com",
+        "url": "http://www.newsincirculation.com/sencers/carroll-baker-lezioni-private-1975-filmi-izle-bedavatorrent.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130525002424id_/http://www.elmira.edu/resources/shared/fonts/Sorts-Mill-Goudy/GoudyStM-webfont.eot": {
+    "content_type": "application/vnd.ms-fontobject",
+    "path": "www.elmira.edu/20130525002424/resources/shared/fonts/Sorts-Mill-Goudy/GoudyStM-webfont.eot",
+    "used-by": [
+      {
+        "capture": "20120825232914",
+        "site": "newsincirculation.com",
+        "url": "http://www.elmira.edu/resources/shared/fonts/Sorts-Mill-Goudy/stylesheet.css"
+      }
+    ]
+  }
+}

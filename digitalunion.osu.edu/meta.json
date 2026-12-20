@@ -1,0 +1,127 @@
+{
+  "https://web.archive.org/web/20090629065818id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Fhealth%2Frss.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065843id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.news.com.au%2Fpublic%2Frss%2F2.0%2Ffs_breaking_news_13.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065848id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Ftechnology%2Frss.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065853id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.news.com.au%2Fpublic%2Frss%2F2.0%2Ftrav_health_617.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065947id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fwww.worldpress.org%2Ffeeds%2Fwprw.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20091004002739id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.news.com.au%2Fpublic%2Frss%2F2.0%2Ftrav_health_617.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002756id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fwww.worldpress.org%2Ffeeds%2Fwprw.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002854id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Fhealth%2Frss.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002919id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.news.com.au%2Fpublic%2Frss%2F2.0%2Ffs_breaking_news_13.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002931id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Ftechnology%2Frss.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110113135202id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fwww.voanews.com%2Furdu%2FcustomCF%2FRecentStoriesRSS.cfm%3Fkeyword%3DSouth%2520Asia&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "digitalunion.osu.edu/20110113135202/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.voanews.com%2Furdu%2FcustomCF%2FRecentStoriesRSS.cfm%3Fkeyword%3DSouth%2520Asia&targ=y&utf=y&html=a",
+    "used-by": [
+      {
+        "capture": "20101226183051",
+        "site": "theworld-news.net",
+        "url": "http://theworld-news.net/asia_news.html"
+      },
+      {
+        "capture": "20110109205350",
+        "site": "theworld-news.net",
+        "url": "http://theworld-news.net/asia_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129130500id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.news.com.au%2Fpublic%2Frss%2F2.0%2Fnews_mostpopular_business_404.xml&targ=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "digitalunion.osu.edu/20110129130500/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Ffeeds.news.com.au%2Fpublic%2Frss%2F2.0%2Fnews_mostpopular_business_404.xml&targ=y&html=a",
+    "used-by": [
+      {
+        "capture": "20090629065808",
+        "site": "24hoursprimenews.com",
+        "url": "http://www.24hoursprimenews.com/business_news.html"
+      },
+      {
+        "capture": "20090629175149",
+        "site": "24hoursprimenews.com",
+        "url": "http://www.24hoursprimenews.com/world_news.html"
+      },
+      {
+        "capture": "20091003215057",
+        "site": "24hoursprimenews.com",
+        "url": "http://www.24hoursprimenews.com/world_news.html"
+      },
+      {
+        "capture": "20091004002708",
+        "site": "24hoursprimenews.com",
+        "url": "http://www.24hoursprimenews.com/business_news.html"
+      },
+      {
+        "capture": "20110128180424",
+        "site": "24hoursprimenews.com",
+        "url": "http://24hoursprimenews.com/world_news.html"
+      },
+      {
+        "capture": "20090629065808",
+        "site": "www.24hoursprimenews.com",
+        "url": "http://www.24hoursprimenews.com/business_news.html"
+      },
+      {
+        "capture": "20090629175149",
+        "site": "www.24hoursprimenews.com",
+        "url": "http://www.24hoursprimenews.com/world_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208194846id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Fworld%2Feurope%2Frss.xml&targ=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "digitalunion.osu.edu/20110208194846/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Fworld%2Feurope%2Frss.xml&targ=y&html=a",
+    "used-by": [
+      {
+        "capture": "20110208071729",
+        "site": "newsupdatesite.com",
+        "url": "http://newsupdatesite.com/world.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211134440id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsport%2Frss.xml&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "digitalunion.osu.edu/20110211134440/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsport%2Frss.xml&targ=y&utf=y&html=a",
+    "used-by": [
+      {
+        "capture": "20110210071450",
+        "site": "worldsportsite.com",
+        "url": "http://worldsportsite.com/world_sports_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111020220422id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fwww.voanews.com%2Furdu%2FcustomCF%2FRecentStoriesRSS.cfm%3Fkeyword%3DSouth%2520Asia&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "digitalunion.osu.edu/20111020220422/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.voanews.com%2Furdu%2FcustomCF%2FRecentStoriesRSS.cfm%3Fkeyword%3DSouth%2520Asia&targ=y&utf=y&html=a",
+    "used-by": [
+      {
+        "capture": "20111020220120",
+        "site": "theworld-news.net",
+        "url": "http://theworld-news.net/asia_news.html"
+      }
+    ]
+  }
+}

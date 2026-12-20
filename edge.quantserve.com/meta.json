@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20100511095838id_/http://edge.quantserve.com/quant.js": {
+    "original_url": "https://edge.quantserve.com/quant.js",
+    "path": "edge.quantserve.com/20100511095838/quant.js",
+    "used-by": [
+      {
+        "capture": "20100511111253",
+        "site": "lesummumdelafinance.com",
+        "url": "http://www.sanebull.com/widget_world_watch.jsp?market=all"
+      }
+    ]
+  }
+}

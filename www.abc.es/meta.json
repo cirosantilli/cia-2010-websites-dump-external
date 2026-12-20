@@ -1,0 +1,507 @@
+{
+  "https://web.archive.org/web/20110202162036id_/http://www.abc.es/Media/02/OBJ1613733_1--478x270.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20110202162036id_/http://www.abc.es/Media/201102/02/17133712--644x362.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20110202162036id_/http://www.abc.es/Media/201102/02/agui--644x362.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20110202162036id_/http://www.abc.es/Media/201102/02/cess_kim_kardashian_01_v--478x350.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20110202162036id_/http://www.abc.es/Media/201102/02/pedrosa--644x362.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20110202174039id_/http://www.abc.es/Media/201102/02/pedro-leon-real-madrid--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "67170",
+        "date": "Wed, 02 Feb 2011 17:40:39 GMT",
+        "etag": "\"b4aa7e3ac6c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 10:44:55 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110202174039/Media/201102/02/pedro-leon-real-madrid--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202180833id_/http://www.abc.es/Media/201102/02/03UB2490--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "36364",
+        "date": "Wed, 02 Feb 2011 18:08:33 GMT",
+        "etag": "\"401a489f0c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 15:47:46 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110202180833/Media/201102/02/03UB2490--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202190822id_/http://www.abc.es/Media/201102/02/didi--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "42797",
+        "date": "Wed, 02 Feb 2011 19:08:22 GMT",
+        "etag": "\"ac77ce3ed2c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 12:10:56 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110202190822/Media/201102/02/didi--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202211509id_/http://www.abc.es/Media/201102/02/capa--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "21069",
+        "date": "Wed, 02 Feb 2011 21:15:09 GMT",
+        "etag": "\"f67bde9bcfc2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 11:52:03 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110202211509/Media/201102/02/capa--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204122626id_/http://www.abc.es/Media/201102/02/BlakeLively18--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "32187",
+        "date": "Fri, 04 Feb 2011 12:26:26 GMT",
+        "etag": "\"e064b39f1c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 15:52:41 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110204122626/Media/201102/02/BlakeLively18--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110206155703id_/http://www.abc.es/Media/201102/02/red-bull-ferrari--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "41885",
+        "date": "Sun, 06 Feb 2011 15:57:03 GMT",
+        "etag": "\"485d79b2c2c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 10:19:38 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110206155703/Media/201102/02/red-bull-ferrari--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110207144459id_/http://www.abc.es/Media/201102/02/shyamalan--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "38742",
+        "date": "Mon, 07 Feb 2011 14:44:59 GMT",
+        "etag": "\"a431c86cfc2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 11:51:27 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110207144459/Media/201102/02/shyamalan--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208010232id_/http://www.abc.es/Media/201102/02/elisabetta-canalis-cavalli1--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "46171",
+        "date": "Tue, 08 Feb 2011 01:02:32 GMT",
+        "etag": "\"7ea8d1c3d5c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 12:36:07 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110208010232/Media/201102/02/elisabetta-canalis-cavalli1--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110214203018id_/http://www.abc.es/Media/201102/02/gasol-pau--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "41329",
+        "date": "Mon, 14 Feb 2011 20:30:18 GMT",
+        "etag": "\"84ba782ab4c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 08:35:37 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110214203018/Media/201102/02/gasol-pau--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110903225544id_/http://www.abc.es/Media/201102/02/iphone_caja_negra--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "52776",
+        "date": "Sat, 03 Sep 2011 22:55:44 GMT",
+        "etag": "\"b63cc7cd7c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 12:48:26 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20110903225544/Media/201102/02/iphone_caja_negra--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150424214036id_/http://www.abc.es/Media/201102/02/hitler-eva--478x270.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "18822",
+        "date": "Fri, 24 Apr 2015 21:40:37 GMT",
+        "etag": "\"0a2a7db4c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 08:37:56 GMT",
+        "server": "Microsoft-IIS/8.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20150424214036/Media/201102/02/hitler-eva--478x270.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150528182143id_/http://www.abc.es/Media/201102/02/12275620--644x362.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "38475",
+        "date": "Thu, 28 May 2015 18:21:44 GMT",
+        "etag": "\"805a8e9ce7c2cb1:0\"",
+        "last-modified": "Wed, 02 Feb 2011 14:43:53 GMT",
+        "server": "Microsoft-IIS/8.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.abc.es/20150528182143/Media/201102/02/12275620--644x362.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220601005747id_/http://www.abc.es/Media/201102/02/cess_kim_kardashian_01_v--478x350.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:57:47 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005807id_/http://www.abc.es/Media/201102/02/agui--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:07 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005812id_/http://www.abc.es/Media/201102/02/17133712--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:12 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie",
+        "x-n": "S"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005826id_/http://www.abc.es/Media/02/OBJ1613733_1--478x270.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:26 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005826id_/http://www.abc.es/Media/201102/02/17133712--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:26 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie",
+        "x-n": "S"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005826id_/http://www.abc.es/Media/201102/02/agui--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:26 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005826id_/http://www.abc.es/Media/201102/02/cess_kim_kardashian_01_v--478x350.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:26 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005828id_/http://www.abc.es/Media/201102/02/brasil--478x270.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:28 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005830id_/http://www.abc.es/Media/02/OBJ1613733_1--478x270.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:30 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005831id_/http://www.abc.es/Media/201102/02/pedrosa--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:58:31 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005909id_/http://www.abc.es/Media/02/OBJ1613733_1--478x270.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:59:09 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005909id_/http://www.abc.es/Media/201102/02/agui--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:59:09 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005909id_/http://www.abc.es/Media/201102/02/cess_kim_kardashian_01_v--478x350.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:59:09 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005909id_/http://www.abc.es/Media/201102/02/pedrosa--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:59:09 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220601005944id_/http://www.abc.es/Media/201102/02/17133712--644x362.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Wed, 01 Jun 2022 00:59:44 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie",
+        "x-n": "S"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20240321111155id_/http://www.abc.es/Media/201102/02/brasil--478x270.jpg": {
+    "http": {
+      "headers": {
+        "akamai-request-bc": "[a=184.31.15.175,b=332792658,c=g,n=SE_AB_STOCKHOLM,o=20940]",
+        "cache-control": "max-age=0",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Thu, 21 Mar 2024 11:11:55 GMT",
+        "server": "AkamaiGHost",
+        "vary": "User-Agent,Cookie"
+      },
+      "status": 301
+    }
+  }
+}

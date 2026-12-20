@@ -1,0 +1,82 @@
+{
+  "https://web.archive.org/web/20110107174951id_/http://cn.yimg.com/i/news/061229/bgn.gif": {
+    "path": "cn.yimg.com/20110107174951/i/news/061229/bgn.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175010id_/http://cn.yimg.com/i/news/061229/dotted.gif": {
+    "path": "cn.yimg.com/20110107175010/i/news/061229/dotted.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175030id_/http://cn.yimg.com/i/news/060906/bgbt.gif": {
+    "path": "cn.yimg.com/20110107175030/i/news/060906/bgbt.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175034id_/http://cn.yimg.com/i/news/061229/srh-border.gif": {
+    "path": "cn.yimg.com/20110107175034/i/news/061229/srh-border.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175038id_/http://cn.yimg.com/i/news/061229/quote_l.gif": {
+    "path": "cn.yimg.com/20110107175038/i/news/061229/quote_l.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175043id_/http://cn.yimg.com/i/news/061229/quote_r.gif": {
+    "path": "cn.yimg.com/20110107175043/i/news/061229/quote_r.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175048id_/http://cn.yimg.com/i/news/0608/bg_dot.gif": {
+    "path": "cn.yimg.com/20110107175048/i/news/0608/bg_dot.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107175052id_/http://cn.yimg.com/i/news/061229/uldot.gif": {
+    "path": "cn.yimg.com/20110107175052/i/news/061229/uldot.gif",
+    "used-by": [
+      {
+        "capture": "20110106021601",
+        "site": "dylandon.net",
+        "url": "http://dylandon.net/dylandonsite.css"
+      }
+    ]
+  }
+}

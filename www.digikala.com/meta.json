@@ -1,0 +1,17 @@
+{
+  "https://web.archive.org/web/20110203082741id_/http://www.digikala.com/Images/DigiKala-120x80.gif": {
+    "path": "www.digikala.com/20110203082741/Images/DigiKala-120x80.gif",
+    "used-by": [
+      {
+        "capture": "20110204140004",
+        "site": "pars-technews.com",
+        "url": "http://pars-technews.com/"
+      },
+      {
+        "capture": "20110204140004",
+        "site": "pars-technews.com",
+        "url": "http://pars-technews.com/index.html"
+      }
+    ]
+  }
+}

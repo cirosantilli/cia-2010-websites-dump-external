@@ -1,0 +1,44 @@
+{
+  "https://web.archive.org/web/20090629065757id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fafrica%2Frss.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065803id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.topix.com%2Frss%2Fworld%2Foceania&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065813id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fedition_europe.rss&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065828id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.bi-me.com%2Frss%2F34%2Frss.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065833id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.ipsnews.net%2Frss%2Fnorth.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20090629065838id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.lapress.org%2Ffeedweb2.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20091004002657id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Fafrica%2Frss.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002703id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.topix.com%2Frss%2Fworld%2Foceania&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002713id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fedition_europe.rss&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002723id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.bi-me.com%2Frss%2F34%2Frss.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002903id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.ipsnews.net%2Frss%2Fnorth.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20091004002914id_/http://www.cliopse.co.uk/feeds/feed2js.php?src=http%3A%2F%2Fwww.lapress.org%2Ffeedweb2.xml&targ=y&html=a": {
+    "status": "missing-http-404"
+  }
+}

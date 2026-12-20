@@ -1,0 +1,36 @@
+{
+  "https://web.archive.org/web/20100426161854id_/http://pixel.quantserve.com/pixel/p-d5Jx7v2GUyT6Y.gif": {
+    "path": "pixel.quantserve.com/20100426161854/pixel/p-d5Jx7v2GUyT6Y.gif",
+    "used-by": [
+      {
+        "capture": "20100511111253",
+        "site": "lesummumdelafinance.com",
+        "url": "http://www.sanebull.com/widget_world_watch.jsp?market=all"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101231171248id_/http://pixel.quantserve.com/pixel/p-8bUhLiluj0fAw.gif?labels=pub.29764.rss.TechCons.15297,cat.TechCons.rss%5C": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110202143831id_/http://pixel.quantserve.com/pixel/p-8bUhLiluj0fAw.gif?labels=pub.29764.rss.TechCons.15297,cat.TechCons.rss": {
+    "http": {
+      "headers": {
+        "cache-control": "private, no-cache, no-store, proxy-revalidate",
+        "connection": "close",
+        "content-length": "35",
+        "date": "Wed, 02 Feb 2011 14:38:32 GMT",
+        "expires": "Fri, 04 Aug 1978 12:00:00 GMT",
+        "pragma": "no-cache",
+        "server": "QS"
+      }
+    },
+    "path": "pixel.quantserve.com/20110202143831/pixel/p-8bUhLiluj0fAw.gif%3Flabels=pub.29764.rss.TechCons.15297,cat.TechCons.rss",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

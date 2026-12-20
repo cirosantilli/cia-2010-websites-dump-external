@@ -1,0 +1,117 @@
+{
+  "https://web.archive.org/web/20101231193215id_/http://images.pheedo.com/images/mm/reddit.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "600",
+        "date": "Fri, 31 Dec 2010 19:32:15 GMT",
+        "etag": "\"1526911906\"",
+        "expires": "Sun, 30 Jan 2011 19:32:15 GMT",
+        "last-modified": "Thu, 11 Jan 2007 21:10:04 GMT",
+        "server": "lighttpd/1.4.18"
+      }
+    },
+    "path": "images.pheedo.com/20101231193215/images/mm/reddit.png",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101231193221id_/http://images.pheedo.com/images/mm/stumbleit.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "1057",
+        "date": "Fri, 31 Dec 2010 19:32:21 GMT",
+        "etag": "\"2247159951\"",
+        "expires": "Sun, 30 Jan 2011 19:32:21 GMT",
+        "last-modified": "Mon, 16 Jul 2007 10:25:26 GMT",
+        "server": "lighttpd/1.4.18"
+      }
+    },
+    "path": "images.pheedo.com/20101231193221/images/mm/stumbleit.gif",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101231193224id_/http://images.pheedo.com/images/mm/emailthis.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "488",
+        "date": "Fri, 31 Dec 2010 19:32:24 GMT",
+        "etag": "\"4127560450\"",
+        "expires": "Sun, 30 Jan 2011 19:32:24 GMT",
+        "last-modified": "Mon, 16 Jul 2007 10:25:26 GMT",
+        "server": "lighttpd/1.4.18"
+      }
+    },
+    "path": "images.pheedo.com/20101231193224/images/mm/emailthis.png",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101231193227id_/http://images.pheedo.com/images/mm/digg.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "177",
+        "date": "Fri, 31 Dec 2010 19:32:27 GMT",
+        "etag": "\"107057756\"",
+        "expires": "Sun, 30 Jan 2011 19:32:27 GMT",
+        "last-modified": "Mon, 16 Jul 2007 10:25:26 GMT",
+        "server": "lighttpd/1.4.18"
+      }
+    },
+    "path": "images.pheedo.com/20101231193227/images/mm/digg.gif",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101231193231id_/http://images.pheedo.com/images/mm/slashdot.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "193",
+        "date": "Fri, 31 Dec 2010 19:32:31 GMT",
+        "etag": "\"2545040056\"",
+        "expires": "Sun, 30 Jan 2011 19:32:31 GMT",
+        "last-modified": "Thu, 05 Jul 2007 20:08:00 GMT",
+        "server": "lighttpd/1.4.18"
+      }
+    },
+    "path": "images.pheedo.com/20101231193231/images/mm/slashdot.png",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

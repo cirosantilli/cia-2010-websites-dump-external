@@ -1,0 +1,32 @@
+{
+  "https://web.archive.org/web/20210817130850id_/https://s0.2mdn.net/instream/video/client.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "private, max-age=900",
+        "content-length": "44701",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 13:08:50 GMT",
+        "expires": "Tue, 17 Aug 2021 13:08:50 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "s0.2mdn.net/20210817130850/instream/video/client.js",
+    "used-by": [
+      {
+        "capture": "20210817130619",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      },
+      {
+        "capture": "20210817130731",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      }
+    ]
+  }
+}

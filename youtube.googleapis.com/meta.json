@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20130529113107id_/http://www.youtube.com/v/XyFbA7-JgGw&rel=0&color1=0xd6d6d6&color2=0xf0f0f0": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "http://youtube.googleapis.com/v/XyFbA7-JgGw&rel=0&color1=0xd6d6d6&color2=0xf0f0f0?ytsession=kA300vKYudU2RSxctHtvG8GHBMlnlqb6qsqFj3qN-MriIySBpeD31yK3MlPFzje7eR5hsGIIaCMMEH94zr9dThQlwnwt9jft5M3NYqnvw2R5v-tCsDZavo55T70DDLGD_td7sBMoA26k_gXHxrnlug",
+    "path": "youtube.googleapis.com/20130529113107/v/XyFbA7-JgGw&rel=0&color1=0xd6d6d6&color2=0xf0f0f0%3Fytsession=kA300vKYudU2RSxctHtvG8GHBMlnlqb6qsqFj3qN-MriIySBpeD31yK3MlPFzje7eR5hsGIIaCMMEH94zr9dThQlwnwt9jft5M3NYqnvw2R5v-tCsDZavo55T70DDLGD_td7sBMoA26k_gXHxrnlug",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113107id_/http://youtube.googleapis.com/v/XyFbA7-JgGw&rel=0&color1=0xd6d6d6&color2=0xf0f0f0?ytsession=kA300vKYudU2RSxctHtvG8GHBMlnlqb6qsqFj3qN-MriIySBpeD31yK3MlPFzje7eR5hsGIIaCMMEH94zr9dThQlwnwt9jft5M3NYqnvw2R5v-tCsDZavo55T70DDLGD_td7sBMoA26k_gXHxrnlug": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "content-length": "1242",
+        "date": "Wed, 29 May 2013 11:31:07 GMT",
+        "expires": "Tue, 27 Apr 1971 19:44:06 EST",
+        "server": "Apache",
+        "x-content-type-options": "nosniff"
+      }
+    }
+  }
+}

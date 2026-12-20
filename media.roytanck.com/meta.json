@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110202130635id_/http://media.roytanck.com/flickrwidget.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "media.roytanck.com/20110202130635/flickrwidget.swf",
+    "used-by": [
+      {
+        "capture": "20110202114501",
+        "site": "fabu-foto.com",
+        "url": "http://fabu-foto.com/"
+      },
+      {
+        "capture": "20110202114501",
+        "site": "fabu-foto.com",
+        "url": "http://fabu-foto.com/index.html"
+      }
+    ]
+  }
+}

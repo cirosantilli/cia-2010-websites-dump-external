@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20101231165547id_/http://webtools.cmt.com/image/cmt-rss-feed-country-music-news-ib-288x160.jpg": {
+    "content_type": "image/pjpeg",
+    "path": "webtools.cmt.com/20101231165547/image/cmt-rss-feed-country-music-news-ib-288x160.jpg",
+    "used-by": [
+      {
+        "capture": "20101230150939",
+        "site": "musical-fortune.net",
+        "url": "http://musical-fortune.net/home.html"
+      }
+    ]
+  }
+}

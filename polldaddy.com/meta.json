@@ -1,0 +1,25 @@
+{
+  "https://web.archive.org/web/20220513202100id_/https://polldaddy.com/polls/spacer.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "keep-alive",
+        "content-length": "43",
+        "date": "Fri, 13 May 2022 20:21:00 GMT",
+        "etag": "\"61381d24-2b\"",
+        "expires": "Sun, 12 Jun 2022 20:21:00 GMT",
+        "last-modified": "Wed, 08 Sep 2021 02:17:08 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "polldaddy.com/20220513202100/polls/spacer.gif",
+    "used-by": [
+      {
+        "capture": "20220513195655",
+        "site": "dailywellnessnews.com",
+        "url": "http://static.polldaddy.com/p/4330433.js"
+      }
+    ]
+  }
+}

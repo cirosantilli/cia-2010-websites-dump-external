@@ -1,0 +1,31 @@
+{
+  "https://web.archive.org/web/20101230210553id_/http://haku.vizu.com/a.gif?cid=1361;adid=300x250;siteid=pheedo;": {
+    "content_type": "image/gif;charset=binary",
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "Close",
+        "content-language": "en-US",
+        "content-length": "43",
+        "date": "Thu, 30 Dec 2010 21:05:53 GMT",
+        "etag": "W/\"43-1286834766000\"",
+        "last-modified": "Mon, 11 Oct 2010 22:06:06 GMT",
+        "p3p": "CP=\"DSP NID OTP UNR STP NON\", policyref=\"/w3c/p3p.xml\"",
+        "pragma": "no-cache",
+        "server": "Apache-Coyote/1.1",
+        "set-cookie": "ptc= 1361%3D300x250-1%3B; expires=Fri, 30 Dec 2011 16:5:53 GMT; path=/; domain=.vizu.com;"
+      }
+    },
+    "path": "haku.vizu.com/20101230210553/a.gif%3Fcid=1361;adid=300x250;siteid=pheedo;",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101231171248id_/http://haku.vizu.com/a.gif?cid=1361;adid=300x250;siteid=pheedo;%5C": {
+    "status": "missing-http-404"
+  }
+}

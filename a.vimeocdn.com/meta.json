@@ -1,0 +1,132 @@
+{
+  "https://web.archive.org/web/20130312175807id_/http://a.vimeocdn.com/p/1.4.31/css/player.overlays.opt.css": {
+    "http": {
+      "headers": {
+        "access-control-allow-headers": "X-Requested-With",
+        "access-control-allow-origin": "*",
+        "connection": "close",
+        "content-length": "1938",
+        "date": "Tue, 12 Mar 2013 17:58:07 GMT",
+        "etag": "\"ff5ce074a5e3446254640b19402ae752:1361825937\"",
+        "last-modified": "Mon, 25 Feb 2013 20:58:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "a.vimeocdn.com/20130312175807/p/1.4.31/css/player.overlays.opt.css",
+    "used-by": [
+      {
+        "capture": "20130313034208",
+        "site": "rokan-news.com",
+        "url": "http://player.vimeo.com/video/35472413?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130312180039id_/http://a.vimeocdn.com/p/1.4.31/images/plus_icon.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "89",
+        "date": "Tue, 12 Mar 2013 18:00:39 GMT",
+        "etag": "\"0bcfec2653b3485e9075478c78b406ad:1361825942\"",
+        "last-modified": "Mon, 25 Feb 2013 20:59:01 GMT",
+        "server": "Apache",
+        "x-n": "S"
+      }
+    },
+    "path": "a.vimeocdn.com/20130312180039/p/1.4.31/images/plus_icon.gif",
+    "used-by": [
+      {
+        "capture": "20130313042024",
+        "site": "rokan-news.com",
+        "url": "http://a.vimeocdn.com/p/1.4.31/css/player.core.opt.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130312180044id_/http://a.vimeocdn.com/p/1.4.31/images/pro_icon.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "84",
+        "date": "Tue, 12 Mar 2013 18:00:44 GMT",
+        "etag": "\"42213b081065cbcb59386a3e00137bcd:1361825942\"",
+        "last-modified": "Mon, 25 Feb 2013 20:59:00 GMT",
+        "server": "Apache",
+        "x-n": "S"
+      }
+    },
+    "path": "a.vimeocdn.com/20130312180044/p/1.4.31/images/pro_icon.gif",
+    "used-by": [
+      {
+        "capture": "20130313042024",
+        "site": "rokan-news.com",
+        "url": "http://a.vimeocdn.com/p/1.4.31/css/player.core.opt.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130313042024id_/http://a.vimeocdn.com/p/1.4.31/css/player.core.opt.css": {
+    "http": {
+      "headers": {
+        "access-control-allow-headers": "X-Requested-With",
+        "access-control-allow-origin": "*",
+        "connection": "keep-alive",
+        "content-length": "7725",
+        "date": "Wed, 13 Mar 2013 04:20:24 GMT",
+        "etag": "\"bcf6ba0fda1c127502475738fd650c29:1361825937\"",
+        "last-modified": "Mon, 25 Feb 2013 20:58:57 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "a.vimeocdn.com/20130313042024/p/1.4.31/css/player.core.opt.css",
+    "used-by": [
+      {
+        "capture": "20130313034208",
+        "site": "rokan-news.com",
+        "url": "http://player.vimeo.com/video/35472413?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130313073011id_/http://a.vimeocdn.com/p/1.4.31/js/player.core.opt.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 13 Mar 2013 07:30:11 GMT",
+        "etag": "\"6d8caaeef6f79471e7e0b1896b3b03fe:1361825943\"",
+        "last-modified": "Mon, 25 Feb 2013 20:59:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "a.vimeocdn.com/20130313073011/p/1.4.31/js/player.core.opt.js",
+    "used-by": [
+      {
+        "capture": "20130313034208",
+        "site": "rokan-news.com",
+        "url": "http://player.vimeo.com/video/35472413?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130314052316id_/http://a.vimeocdn.com/p/1.4.31/images/staff_icon.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "92",
+        "date": "Thu, 14 Mar 2013 05:23:16 GMT",
+        "etag": "\"ce6c984ee9e4a5e1f3c12f06ae15ef06:1361825942\"",
+        "last-modified": "Mon, 25 Feb 2013 20:59:01 GMT",
+        "server": "Apache",
+        "x-n": "S"
+      }
+    },
+    "path": "a.vimeocdn.com/20130314052316/p/1.4.31/images/staff_icon.gif",
+    "used-by": [
+      {
+        "capture": "20130313042024",
+        "site": "rokan-news.com",
+        "url": "http://a.vimeocdn.com/p/1.4.31/css/player.core.opt.css"
+      }
+    ]
+  }
+}

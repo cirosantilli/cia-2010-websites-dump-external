@@ -1,0 +1,58 @@
+{
+  "https://web.archive.org/web/20110127152540id_/http://www.iranpressnews.com/source/images/01/bikari-3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18612",
+        "date": "Thu, 27 Jan 2011 15:25:37 GMT",
+        "etag": "\"478526-48b4-49ad023013780\"",
+        "last-modified": "Thu, 27 Jan 2011 08:57:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.iranpressnews.com/20110127152540/source/images/01/bikari-3.jpg",
+    "used-by": [
+      {
+        "capture": "20110107200716",
+        "site": "pondernews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.iranpressnews.com%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202092106id_/http://www.iranpressnews.com/source/images/01/marg%20bar%20asl%20velayat.jpg": {
+    "path": "www.iranpressnews.com/20110202092106/source/images/01/marg%20bar%20asl%20velayat.jpg",
+    "used-by": [
+      {
+        "capture": "20110107200716",
+        "site": "pondernews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.iranpressnews.com%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131005120020id_/http://www.iranpressnews.com/source/images/01/5plus1_Iran.aliiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "b89f36e72580719",
+        "connection": "close",
+        "content-length": "17660",
+        "date": "Sat, 05 Oct 2013 12:00:20 GMT",
+        "etag": "\"320714-44fc-4e750bc112deb\"",
+        "expires": "Sat, 05 Oct 2013 16:00:20 GMT",
+        "last-modified": "Thu, 26 Sep 2013 22:17:25 GMT",
+        "server": "cloudflare-nginx"
+      }
+    },
+    "path": "www.iranpressnews.com/20131005120020/source/images/01/5plus1_Iran.aliiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii.jpg",
+    "used-by": [
+      {
+        "capture": "20110107200716",
+        "site": "pondernews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.iranpressnews.com%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

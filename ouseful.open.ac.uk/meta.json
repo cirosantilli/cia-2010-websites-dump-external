@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20110203014712id_/http://ouseful.open.ac.uk/xmltools/feed2js.php?src=http%3A%2F%2Fwww.fifa.com%2Frss%2Findex.xml&num=10&desc=1&date=y&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "path": "ouseful.open.ac.uk/20110203014712/xmltools/feed2js.php%3Fsrc=http%3A%2F%2Fwww.fifa.com%2Frss%2Findex.xml&num=10&desc=1&date=y&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20110202102805",
+        "site": "thebeautiful-game.com",
+        "url": "http://thebeautiful-game.com/index-news.html"
+      }
+    ]
+  }
+}

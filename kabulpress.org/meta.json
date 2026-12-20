@@ -1,0 +1,71 @@
+{
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/IMG/jpg/mohsen_maisam.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L135xH150/arton97370-eef4c.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L140xH150/arton97364-12c14.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L147xH150/arton97362-7db78.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L150xH101/arton97368-a7732.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L150xH150/abbas-diljo2cfde-4caf7.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L150xH85/arton17185-88471-f7ddd.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L154xH250/Abdur_Rahmand2dc-c241f.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L224xH280/1201311051311ee3-d525c.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L224xH280/1201311056506ee7-ac822.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L261xH147/1110070526377a44-979b4.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L304xH171/12010917170699d9-5f1d1.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L409xH204/imagesCAS3M054e9-82560.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L480xH319/hazara1-480xde37-564ca.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L480xH350/Fig_4-1_colobdea-c00a4.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120204040903id_/http://kabulpress.org/my/local/cache-vignettes/L480xH354/Bamiyan1-4807191-09601.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120921090821id_/http://kabulpress.org/my/local/cache-vignettes/L500xH375/i49715945-_szw1280h1280_-52202.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "32417",
+        "date": "Fri, 21 Sep 2012 09:08:21 GMT",
+        "etag": "\"57f92c9-7ea1-4c9df91b08f80\"",
+        "last-modified": "Mon, 17 Sep 2012 06:06:06 GMT",
+        "server": "Apache/2.2.21 (Unix) mod_ssl/2.2.21 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "kabulpress.org/20120921090821/my/local/cache-vignettes/L500xH375/i49715945-_szw1280h1280_-52202.jpg",
+    "used-by": [
+      {
+        "capture": "20120204040903",
+        "site": "rokan-news.com",
+        "url": "http://rokan-news.com/n2_kabulpress.php"
+      }
+    ]
+  }
+}

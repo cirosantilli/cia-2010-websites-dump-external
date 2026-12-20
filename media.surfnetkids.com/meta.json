@@ -1,0 +1,11 @@
+{
+  "https://web.archive.org/web/20101129222916id_/http://media.surfnetkids.com/img/cpotd2.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20101129222916id_/http://media.surfnetkids.com/img/fkc2.jpg": {
+    "status": "failed-http-403"
+  },
+  "https://web.archive.org/web/20101129222916id_/http://media.surfnetkids.com/img/woman_shoe.gif": {
+    "status": "missing-http-404"
+  }
+}

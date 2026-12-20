@@ -1,0 +1,264 @@
+{
+  "https://web.archive.org/web/20110203072127id_/http://www.beta.rs/ftp/slikeS/josipovich%20govori.jpg": {
+    "path": "www.beta.rs/20110203072127/ftp/slikeS/josipovich%20govori.jpg",
+    "used-by": [
+      {
+        "capture": "20110203060420",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssvd.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203072134id_/http://www.beta.rs/ftp/slikeS/djelich-sstibgen.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "50577",
+        "date": "Thu, 03 Feb 2011 07:21:34 GMT",
+        "etag": "\"1483ede2eec2cb1:7fd\"",
+        "last-modified": "Wed, 02 Feb 2011 15:35:57 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20110203072134/ftp/slikeS/djelich-sstibgen.jpg",
+    "used-by": [
+      {
+        "capture": "20110203060420",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssvd.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203072155id_/http://www.beta.rs/ftp/slikeS/dejan%20vasiljevic%20ambasador.JPG": {
+    "path": "www.beta.rs/20110203072155/ftp/slikeS/dejan%20vasiljevic%20ambasador.JPG",
+    "used-by": [
+      {
+        "capture": "20110203060420",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssvd.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203072204id_/http://www.beta.rs/ftp/slikeS/malovichka-ok.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "35499",
+        "date": "Thu, 03 Feb 2011 07:22:04 GMT",
+        "etag": "\"1ca8cee4f4accb1:7fd\"",
+        "last-modified": "Wed, 05 Jan 2011 16:23:32 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20110203072204/ftp/slikeS/malovichka-ok.jpg",
+    "used-by": [
+      {
+        "capture": "20110203060420",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssvd.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625090854id_/http://www.beta.rs/ftp/slikeS/menjac_nica.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "46846",
+        "date": "Mon, 25 Jun 2012 09:08:51 GMT",
+        "etag": "\"a0f8f7faac52cd1:92d\"",
+        "last-modified": "Mon, 25 Jun 2012 08:31:56 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625090854/ftp/slikeS/menjac_nica.jpg",
+    "used-by": [
+      {
+        "capture": "20120625090851",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssek.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625090854id_/http://www.beta.rs/ftp/slikeS/tv_manijak.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "43574",
+        "date": "Mon, 25 Jun 2012 09:08:51 GMT",
+        "etag": "\"907d1fbbaf52cd1:92d\"",
+        "last-modified": "Mon, 25 Jun 2012 08:51:37 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625090854/ftp/slikeS/tv_manijak.jpg",
+    "used-by": [
+      {
+        "capture": "20120625090851",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssek.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625090857id_/http://www.beta.rs/ftp/slikeS/nbs-ulaz.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "57985",
+        "date": "Mon, 25 Jun 2012 09:08:55 GMT",
+        "etag": "\"ec67b2b962ecd1:92d\"",
+        "last-modified": "Thu, 10 May 2012 10:17:57 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625090857/ftp/slikeS/nbs-ulaz.jpg",
+    "used-by": [
+      {
+        "capture": "20120625090851",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssek.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625090900id_/http://www.beta.rs/ftp/slikeS/menjaccnica4.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "52135",
+        "date": "Mon, 25 Jun 2012 09:08:57 GMT",
+        "etag": "\"403c6e88562bcd1:92d\"",
+        "last-modified": "Sun, 06 May 2012 07:04:51 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625090900/ftp/slikeS/menjaccnica4.jpg",
+    "used-by": [
+      {
+        "capture": "20120625090851",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssek.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625090900id_/http://www.beta.rs/ftp/slikeS/ministarstvo_finansija.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "33119",
+        "date": "Mon, 25 Jun 2012 09:08:57 GMT",
+        "etag": "\"c949ca6b38cd1:92d\"",
+        "last-modified": "Tue, 22 May 2012 11:11:35 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625090900/ftp/slikeS/ministarstvo_finansija.jpg",
+    "used-by": [
+      {
+        "capture": "20120625090851",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frssek.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625091003id_/http://www.beta.rs/ftp/slikeS/vimbldon_travica.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "54638",
+        "date": "Mon, 25 Jun 2012 09:10:01 GMT",
+        "etag": "\"4a1445bad52cd1:92d\"",
+        "last-modified": "Mon, 25 Jun 2012 08:34:37 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625091003/ftp/slikeS/vimbldon_travica.jpg",
+    "used-by": [
+      {
+        "capture": "20120625091001",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frsssp.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625091004id_/http://www.beta.rs/ftp/slikeS/italija_ep.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "41255",
+        "date": "Mon, 25 Jun 2012 09:10:01 GMT",
+        "etag": "\"a69551ccac52cd1:92d\"",
+        "last-modified": "Mon, 25 Jun 2012 08:30:37 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625091004/ftp/slikeS/italija_ep.jpg",
+    "used-by": [
+      {
+        "capture": "20120625091001",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frsssp.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625091007id_/http://www.beta.rs/ftp/slikeS/alonso-pobbb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "15374",
+        "date": "Mon, 25 Jun 2012 09:10:05 GMT",
+        "etag": "\"3aa819b2352cd1:92d\"",
+        "last-modified": "Sun, 24 Jun 2012 16:04:32 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625091007/ftp/slikeS/alonso-pobbb.jpg",
+    "used-by": [
+      {
+        "capture": "20120625091001",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frsssp.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625091007id_/http://www.beta.rs/ftp/slikeS/odbojkasi_srbije.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "53049",
+        "date": "Mon, 25 Jun 2012 09:10:05 GMT",
+        "etag": "\"78641978ac52cd1:92d\"",
+        "last-modified": "Mon, 25 Jun 2012 08:28:16 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625091007/ftp/slikeS/odbojkasi_srbije.jpg",
+    "used-by": [
+      {
+        "capture": "20120625091001",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frsssp.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625091009id_/http://www.beta.rs/ftp/slikeS/nole_vimbl_radovanje.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "19199",
+        "date": "Mon, 25 Jun 2012 09:10:07 GMT",
+        "etag": "\"92aebd61b52cd1:92d\"",
+        "last-modified": "Sun, 24 Jun 2012 13:15:10 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "www.beta.rs/20120625091009/ftp/slikeS/nole_vimbl_radovanje.jpg",
+    "used-by": [
+      {
+        "capture": "20120625091001",
+        "site": "balkanbulletin.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.beta.rs%2Frsssp.asp&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

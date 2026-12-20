@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20130421140856id_/http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "ads.investingchannel.com/20130421140856/adtags/sanebull/quotepages/120x60.js%3Fkval=content_ad",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130608160329id_/http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "ads.investingchannel.com/20130608160329/adtags/sanebull/quotepages/120x60.js%3Fkval=content_ad",
+    "used-by": [
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "https://web.archive.org/web/20090505181516id_/http://www.oleole.com/widgets/scoreswidget/league/9/results/1/upcomings/1/": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.oleole.com/20090505181516/widgets/scoreswidget/league/9/results/1/upcomings/1/index",
+    "used-by": [
+      {
+        "capture": "20130728202149",
+        "site": "bailsnboots.com",
+        "url": "http://bailsnboots.com/football.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090522091453id_/http://www.oleole.com/widgets/scoreswidget/league/15/results/1/upcomings/1/": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.oleole.com/20090522091453/widgets/scoreswidget/league/15/results/1/upcomings/1/index",
+    "used-by": [
+      {
+        "capture": "20130728202149",
+        "site": "bailsnboots.com",
+        "url": "http://bailsnboots.com/football.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091211011925id_/http://www.oleole.com/widgets/scoreswidget/league/13/results/1/upcomings/1/": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.oleole.com/20091211011925/widgets/scoreswidget/league/13/results/1/upcomings/1/index",
+    "used-by": [
+      {
+        "capture": "20130728202149",
+        "site": "bailsnboots.com",
+        "url": "http://bailsnboots.com/football.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091228055252id_/http://www.oleole.com/css/scoreswidget.css": {
+    "path": "www.oleole.com/20091228055252/css/scoreswidget.css",
+    "used-by": [
+      {
+        "capture": "20090505181516",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/widgets/scoreswidget/league/9/results/1/upcomings/1/"
+      },
+      {
+        "capture": "20090522091453",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/widgets/scoreswidget/league/15/results/1/upcomings/1/"
+      },
+      {
+        "capture": "20091211011925",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/widgets/scoreswidget/league/13/results/1/upcomings/1/"
+      },
+      {
+        "capture": "20100525163019",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/widgets/scoreswidget/league/7/results/1/upcomings/1/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100525163019id_/http://www.oleole.com/widgets/scoreswidget/league/7/results/1/upcomings/1/": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.oleole.com/20100525163019/widgets/scoreswidget/league/7/results/1/upcomings/1/index",
+    "used-by": [
+      {
+        "capture": "20130728202149",
+        "site": "bailsnboots.com",
+        "url": "http://bailsnboots.com/football.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101021015222id_/http://www.oleole.com/images/widget_table_bg.gif": {
+    "path": "www.oleole.com/20101021015222/images/widget_table_bg.gif",
+    "used-by": [
+      {
+        "capture": "20091228055252",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101021053413id_/http://www.oleole.com/images/widget_header_150_flat.gif": {
+    "path": "www.oleole.com/20101021053413/images/widget_header_150_flat.gif",
+    "used-by": [
+      {
+        "capture": "20091228055252",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101021053418id_/http://www.oleole.com/images/widget_header_team.gif": {
+    "path": "www.oleole.com/20101021053418/images/widget_header_team.gif",
+    "used-by": [
+      {
+        "capture": "20091228055252",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101021053444id_/http://www.oleole.com/images/widget_bottom_150.gif": {
+    "path": "www.oleole.com/20101021053444/images/widget_bottom_150.gif",
+    "used-by": [
+      {
+        "capture": "20091228055252",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120701215938id_/http://www.oleole.com/widgets/scoreswidget/league/4/results/1/upcomings/1/": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.oleole.com/20120701215938/widgets/scoreswidget/league/4/results/1/upcomings/1/index",
+    "used-by": [
+      {
+        "capture": "20130728202149",
+        "site": "bailsnboots.com",
+        "url": "http://bailsnboots.com/football.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120708091635id_/http://www.oleole.com/css/scoreswidget.css": {
+    "path": "www.oleole.com/20120708091635/css/scoreswidget.css",
+    "used-by": [
+      {
+        "capture": "20120701215938",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/widgets/scoreswidget/league/4/results/1/upcomings/1/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721203042id_/http://www.oleole.com/images/widget_bottom_150.gif": {
+    "path": "www.oleole.com/20120721203042/images/widget_bottom_150.gif",
+    "used-by": [
+      {
+        "capture": "20120708091635",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721203044id_/http://www.oleole.com/images/widget_header_team.gif": {
+    "path": "www.oleole.com/20120721203044/images/widget_header_team.gif",
+    "used-by": [
+      {
+        "capture": "20120708091635",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721203046id_/http://www.oleole.com/images/widget_table_bg.gif": {
+    "path": "www.oleole.com/20120721203046/images/widget_table_bg.gif",
+    "used-by": [
+      {
+        "capture": "20120708091635",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120721203049id_/http://www.oleole.com/images/widget_header_150_flat.gif": {
+    "path": "www.oleole.com/20120721203049/images/widget_header_150_flat.gif",
+    "used-by": [
+      {
+        "capture": "20120708091635",
+        "site": "bailsnboots.com",
+        "url": "http://www.oleole.com/css/scoreswidget.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130728202149id_/http://www.oleole.com/widgets/scoreswidget/league/118/results/1/upcomings/1/": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130728202149id_/http://www.oleole.com/widgets/scoreswidget/league/227/results/1/upcomings/1/": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130728202149id_/http://www.oleole.com/widgets/scoreswidget/league/378/results/1/upcomings/1/": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  }
+}

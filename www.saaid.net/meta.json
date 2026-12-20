@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110207141724id_/http://www.saaid.net/news/newsscroll.php": {
+    "content_type": "text/html",
+    "path": "www.saaid.net/20110207141724/news/newsscroll.php",
+    "used-by": [
+      {
+        "capture": "20110207141715",
+        "site": "just-the-news.com",
+        "url": "http://just-the-news.com/"
+      },
+      {
+        "capture": "20110207141715",
+        "site": "just-the-news.com",
+        "url": "http://just-the-news.com/index.html"
+      }
+    ]
+  }
+}

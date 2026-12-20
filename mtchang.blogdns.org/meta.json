@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20100511072110id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Fwww.annahar.com%2Frss%2Frssmain.xml&chan=title&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20100511072138id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fnews%2Frss.xml&chan=title&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20100511072305id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Fwww.assafir.com%2Frss.aspx&chan=title&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20100511072749id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Farabic.cnn.com%2Frss%2Fcnnarabic_mideast.rss&chan=title&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110207212946id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Fwww.al-akhbar.com%2Far%2Ftaxonomy%2Fterm%2F6%2F1%2Ffeed&chan=title&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110208085846id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Farabic%2Fsport%2Frss.xml&chan=title&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  }
+}

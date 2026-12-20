@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20120318024629id_/http://media.pussycash.com/js/swfobject.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "5895",
+        "date": "Sun, 18 Mar 2012 02:46:29 GMT",
+        "etag": "\"586755218\"",
+        "expires": "Sun, 25 Mar 2012 02:46:29 GMT",
+        "last-modified": "Wed, 06 Oct 2010 13:57:37 GMT",
+        "server": "ECAcc (sjc/4EBA)",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "media.pussycash.com/20120318024629/js/swfobject.js",
+    "used-by": [
+      {
+        "capture": "20120323123347",
+        "site": "middle-east-newstoday.com",
+        "url": "http://ads.sexier.com/BannerV2.ashx?template=56&wid=125123907930&LinkID=1078&cid=10&QueryID=6&promocode=BCODEEC76H2BH_00000&landing=1"
+      }
+    ]
+  }
+}

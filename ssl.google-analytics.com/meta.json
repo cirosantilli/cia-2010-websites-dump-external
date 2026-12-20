@@ -1,0 +1,12 @@
+{
+  "https://web.archive.org/web/20100511140155id_/https://ssl.google-analytics.com/__utm.gif": {
+    "path": "ssl.google-analytics.com/20100511140155/__utm.gif",
+    "used-by": [
+      {
+        "capture": "20100511140124",
+        "site": "lesummumdelafinance.com",
+        "url": "http://www.google-analytics.com/urchin.js"
+      }
+    ]
+  }
+}

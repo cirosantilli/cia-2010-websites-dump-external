@@ -1,0 +1,138 @@
+{
+  "https://web.archive.org/web/20101230152510id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20101230152510/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20101230165001",
+        "site": "noticiasmusica.net",
+        "url": "http://noticiasmusica.net/index.html"
+      },
+      {
+        "capture": "20101230165046",
+        "site": "noticiasmusica.net",
+        "url": "http://noticiasmusica.net/feed_mtv.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110105155821id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20110105155821/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20110106042939",
+        "site": "fixashion.net",
+        "url": "http://fixashion.net/stylenews.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129001157id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20110129001157/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20110128213808",
+        "site": "autonewsarabia.com",
+        "url": "http://autonewsarabia.com/"
+      },
+      {
+        "capture": "20110128213808",
+        "site": "autonewsarabia.com",
+        "url": "http://autonewsarabia.com/index.html"
+      },
+      {
+        "capture": "20110128213815",
+        "site": "autonewsarabia.com",
+        "url": "http://autonewsarabia.com/carnews.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202115652id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20110202115652/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20110201215754",
+        "site": "techtopnews.com",
+        "url": "http://techtopnews.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203015537id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "path": "yui.yahooapis.com/20110203015537/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20110203021154",
+        "site": "fightskillsresource.com",
+        "url": "http://fightskillsresource.com/"
+      },
+      {
+        "capture": "20110203021154",
+        "site": "fightskillsresource.com",
+        "url": "http://fightskillsresource.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110207195354id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "176307",
+        "cache-control": "max-age=315360000",
+        "content-length": "15272",
+        "date": "Sat, 05 Feb 2011 18:55:27 GMT",
+        "expires": "Tue, 02 Feb 2021 18:55:27 GMT",
+        "last-modified": "Tue, 29 Sep 2009 21:14:01 GMT",
+        "server": "YTS/1.17.23.1",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "yui.yahooapis.com/20110207195354/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20110208002444",
+        "site": "playonnews.com",
+        "url": "http://playonnews.com/football_news.html"
+      },
+      {
+        "capture": "20110209191424",
+        "site": "spectranewsonline.com",
+        "url": "http://spectranewsonline.com/"
+      },
+      {
+        "capture": "20110209191424",
+        "site": "spectranewsonline.com",
+        "url": "http://spectranewsonline.com/index.html"
+      },
+      {
+        "capture": "20110208110213",
+        "site": "stylishlydressed.com",
+        "url": "http://stylishlydressed.com/"
+      },
+      {
+        "capture": "20110208112936",
+        "site": "subcontinentnews.com",
+        "url": "http://subcontinentnews.com/main-page.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111011200523id_/http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "17348",
+        "cache-control": "max-age=315360000",
+        "content-length": "15272",
+        "date": "Tue, 11 Oct 2011 15:16:15 GMT",
+        "expires": "Fri, 08 Oct 2021 15:16:15 GMT",
+        "last-modified": "Tue, 29 Sep 2009 21:14:01 GMT",
+        "server": "YTS/1.19.5",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "yui.yahooapis.com/20111011200523/3.0.0/build/yui/yui-min.js",
+    "used-by": [
+      {
+        "capture": "20111018002703",
+        "site": "noticiasmusica.net",
+        "url": "http://www.noticiasmusica.net/feed_mtv.html"
+      }
+    ]
+  }
+}

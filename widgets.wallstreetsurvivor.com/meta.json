@@ -1,0 +1,1350 @@
+{
+  "https://web.archive.org/web/20110107134549id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110107134549/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110108051601",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107134552id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110107134552/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110108051601",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107134556id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110107134556/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110108051601",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107134559id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110107134559/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110108051601",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110108051601id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110108051601/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20110107091638",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110119022156id_/http://sanebull.com/widget_currencies.jsp": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110119022156/WidgetCurrencies.aspx",
+    "used-by": [
+      {
+        "capture": "20110107091638",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110119022159id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110119022159/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110119022156",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110119022202id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110119022202/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110119022156",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110119022206id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110119022206/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110119022156",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110119022212id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110119022212/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110119022156",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128103822id_/http://sanebull.com/widget_currencies.jsp": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110128103822/WidgetCurrencies.aspx",
+    "used-by": [
+      {
+        "capture": "20110128181950",
+        "site": "nowfreshfinances.com",
+        "url": "http://nowfreshfinances.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128103825id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110128103825/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110128103822",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128103832id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110128103832/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110128103822",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128103836id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110128103836/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110128103822",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128103839id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110128103839/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110128103822",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128162417id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110128162417/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20110128153629",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index.html"
+      },
+      {
+        "capture": "20110128181950",
+        "site": "nowfreshfinances.com",
+        "url": "http://nowfreshfinances.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128162420id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110128162420/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110128162417",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110128162417",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128162427id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110128162427/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110128162417",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110128162417",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128162433id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110128162433/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110128162417",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110128162417",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128162437id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110128162437/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110128162417",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110128162417",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202022350id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110202022350/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20110201161254",
+        "site": "infosharenews.com",
+        "url": "http://infosharenews.com/"
+      },
+      {
+        "capture": "20110201161254",
+        "site": "infosharenews.com",
+        "url": "http://infosharenews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202031737id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110202031737/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110202022350",
+        "site": "infosharenews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202031809id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110202031809/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110202022350",
+        "site": "infosharenews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202043615id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110202043615/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110202022350",
+        "site": "infosharenews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202043658id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110202043658/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110202022350",
+        "site": "infosharenews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202143827id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "377",
+        "date": "Wed, 02 Feb 2011 14:38:26 GMT",
+        "etag": "\"d62733aefb7cb1:313f\"",
+        "last-modified": "Wed, 19 Jan 2011 15:40:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "widgets.wallstreetsurvivor.com/20110202143827/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110202152719",
+        "site": "lesummumdelafinance.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202143836id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12554",
+        "date": "Wed, 02 Feb 2011 14:38:35 GMT",
+        "etag": "\"98ee7e3aefb7cb1:313f\"",
+        "last-modified": "Wed, 19 Jan 2011 15:40:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "widgets.wallstreetsurvivor.com/20110202143836/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110202152719",
+        "site": "lesummumdelafinance.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202143845id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "88861",
+        "date": "Wed, 02 Feb 2011 14:38:45 GMT",
+        "etag": "\"ca12c43aefb7cb1:313f\"",
+        "last-modified": "Wed, 19 Jan 2011 15:40:42 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "widgets.wallstreetsurvivor.com/20110202143845/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110202152719",
+        "site": "lesummumdelafinance.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202143855id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9214",
+        "date": "Wed, 02 Feb 2011 14:38:55 GMT",
+        "etag": "\"b646b439efb7cb1:313f\"",
+        "last-modified": "Wed, 19 Jan 2011 15:40:40 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "widgets.wallstreetsurvivor.com/20110202143855/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110202152719",
+        "site": "lesummumdelafinance.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152719id_/http://widgets.wallstreetsurvivor.com/WorldWatch.aspx": {
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=23",
+        "connection": "close",
+        "content-length": "3410",
+        "date": "Wed, 02 Feb 2011 15:27:26 GMT",
+        "expires": "Wed, 02 Feb 2011 15:27:49 GMT",
+        "last-modified": "Wed, 02 Feb 2011 15:27:19 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "vary": "*",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202152719id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110202152719/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20110202094801",
+        "site": "lesummumdelafinance.com",
+        "url": "http://lesummumdelafinance.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152819id_/http://widgets.wallstreetsurvivor.com/img/smallLoader.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "184",
+        "date": "Wed, 02 Feb 2011 15:28:19 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110202164819id_/http://sanebull.com/widget_currencies.jsp": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110202164819/WidgetCurrencies.aspx",
+    "used-by": [
+      {
+        "capture": "20110202135422",
+        "site": "raulsonsglobalnews.com",
+        "url": "http://raulsonsglobalnews.com/"
+      },
+      {
+        "capture": "20110202135422",
+        "site": "raulsonsglobalnews.com",
+        "url": "http://raulsonsglobalnews.com/index.html"
+      },
+      {
+        "capture": "20110202205124",
+        "site": "smart-financeology.com",
+        "url": "http://smart-financeology.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202165307id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110202165307/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110202164819",
+        "site": "raulsonsglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202164819",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202165507",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202165338id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110202165338/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110202164819",
+        "site": "raulsonsglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202164819",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202165507",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202165419id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110202165419/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110202164819",
+        "site": "raulsonsglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202164819",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202165507",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202165457id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110202165457/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110202164819",
+        "site": "raulsonsglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202164819",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110202165507",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202165507id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110202165507/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20110202205124",
+        "site": "smart-financeology.com",
+        "url": "http://smart-financeology.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204054438id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110204054438/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110208121754",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204110727id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110204110727/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20110208082124",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208082124",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204110745id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110204110745/js/main.js",
+    "used-by": [
+      {
+        "capture": "20110208082124",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208082124",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204110815id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20110204110815/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20110208082124",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208082124",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204111154id_/http://widgets.wallstreetsurvivor.com/img/widget-bg-wss.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "186",
+        "date": "Fri, 04 Feb 2011 11:11:53 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204111207id_/http://widgets.wallstreetsurvivor.com/img/common/bg-grey-gradient.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "196",
+        "date": "Fri, 04 Feb 2011 11:12:06 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204111223id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-blue.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "193",
+        "date": "Fri, 04 Feb 2011 11:12:23 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204111236id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-grey.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "193",
+        "date": "Fri, 04 Feb 2011 11:12:36 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204111246id_/http://widgets.wallstreetsurvivor.com/img/bg-h1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "178",
+        "date": "Fri, 04 Feb 2011 11:12:46 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204111300id_/http://widgets.wallstreetsurvivor.com/img/btn-getCodes.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "185",
+        "date": "Fri, 04 Feb 2011 11:12:59 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204111312id_/http://widgets.wallstreetsurvivor.com/img/btn-go.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "179",
+        "date": "Fri, 04 Feb 2011 11:13:12 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110205005114id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110205005114/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110208082124",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208082124id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110208082124/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20110208004818",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://brickmanfinancialnews.com/"
+      },
+      {
+        "capture": "20110208004818",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://brickmanfinancialnews.com/index.html"
+      },
+      {
+        "capture": "20110208121753",
+        "site": "drglobalnews.com",
+        "url": "http://drglobalnews.com/"
+      },
+      {
+        "capture": "20110208121753",
+        "site": "drglobalnews.com",
+        "url": "http://drglobalnews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208121754id_/http://sanebull.com/widget_currencies.jsp": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20110208121754/WidgetCurrencies.aspx",
+    "used-by": [
+      {
+        "capture": "20110208004818",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://brickmanfinancialnews.com/"
+      },
+      {
+        "capture": "20110208004818",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://brickmanfinancialnews.com/index.html"
+      },
+      {
+        "capture": "20110208121753",
+        "site": "drglobalnews.com",
+        "url": "http://drglobalnews.com/"
+      },
+      {
+        "capture": "20110208121753",
+        "site": "drglobalnews.com",
+        "url": "http://drglobalnews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208210023id_/http://sanebull.com/widget_stock.jsp?sec=10&ticker=aapl&type=full": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full",
+    "path": "widgets.wallstreetsurvivor.com/20110208210023/WidgetStock.aspx%3Fsec=10&ticker=aapl&type=full",
+    "used-by": [
+      {
+        "capture": "20110128181950",
+        "site": "nowfreshfinances.com",
+        "url": "http://nowfreshfinances.com/news.html"
+      },
+      {
+        "capture": "20110202205124",
+        "site": "smart-financeology.com",
+        "url": "http://smart-financeology.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211145507id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20110211145507/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20110208082124",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208121754",
+        "site": "drglobalnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetCurrencies.aspx"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      },
+      {
+        "capture": "20110208210023",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WidgetStock.aspx?sec=10&ticker=aapl&type=full"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110325143256id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-grey.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20110325143256/img/common/bg-input-grey.jpg",
+    "used-by": [
+      {
+        "capture": "20110128103839",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110408153245id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-blue.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20110408153245/img/common/bg-input-blue.jpg",
+    "used-by": [
+      {
+        "capture": "20110202165307",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110412145941id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-grey.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20110412145941/img/common/bg-input-grey.jpg",
+    "used-by": [
+      {
+        "capture": "20110128162420",
+        "site": "nowfreshfinances.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111001020918id_/http://widgets.wallstreetsurvivor.com/img/common/bg-grey-gradient.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20111001020918/img/common/bg-grey-gradient.jpg",
+    "used-by": [
+      {
+        "capture": "20110119022159",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20121201203657id_/http://widgets.wallstreetsurvivor.com/img/btn-go.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20121201203657/img/btn-go.jpg",
+    "used-by": [
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130206163215id_/http://widgets.wallstreetsurvivor.com/img/btn-getCodes.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130206163215/img/btn-getCodes.jpg",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130206163225id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-blue.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130206163225/img/common/bg-input-blue.jpg",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130206163232id_/http://widgets.wallstreetsurvivor.com/img/bg-h1.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130206163232/img/bg-h1.jpg",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130206163237id_/http://widgets.wallstreetsurvivor.com/img/btn-go.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130206163237/img/btn-go.jpg",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130206163243id_/http://widgets.wallstreetsurvivor.com/img/common/bg-grey-gradient.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130206163243/img/common/bg-grey-gradient.jpg",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130206163249id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-grey.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130206163249/img/common/bg-input-grey.jpg",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      },
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130215204553id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery.tmpl.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130215204553/js/jquery/jquery.tmpl.min.js",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      },
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130402091143id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20130402091143/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130402091209id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130402091209/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130402091218id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130402091218/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130421140846id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20130421140846/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20130518091644",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130421140909id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130421140909/js/main.js",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130506122124id_/http://widgets.wallstreetsurvivor.com/img/smallLoader.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20130506122124/img/smallLoader.gif",
+    "used-by": [
+      {
+        "capture": "20130421140846",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130508143840id_/http://widgets.wallstreetsurvivor.com/img/widget-bg-wss.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20130508143840/img/widget-bg-wss.gif",
+    "used-by": [
+      {
+        "capture": "20130402091143",
+        "site": "atomworldnews.com",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130531020601id_/http://widgets.wallstreetsurvivor.com/img/common/bg-grey-gradient.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130531020601/img/common/bg-grey-gradient.jpg",
+    "used-by": [
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      },
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130531020608id_/http://widgets.wallstreetsurvivor.com/img/btn-go.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130531020608/img/btn-go.jpg",
+    "used-by": [
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130531021649id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-blue.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130531021649/img/common/bg-input-blue.jpg",
+    "used-by": [
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      },
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130531024828id_/http://widgets.wallstreetsurvivor.com/img/widget-bg-wss.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20130531024828/img/widget-bg-wss.gif",
+    "used-by": [
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130531032105id_/http://widgets.wallstreetsurvivor.com/img/bg-h1.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130531032105/img/bg-h1.jpg",
+    "used-by": [
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      },
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130531033642id_/http://widgets.wallstreetsurvivor.com/img/btn-getCodes.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20130531033642/img/btn-getCodes.jpg",
+    "used-by": [
+      {
+        "capture": "20130608160337",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      },
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130608160330id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130608160330/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130608160337id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20130608160337/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130608160339id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130608160339/js/main.js",
+    "used-by": [
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130608160344id_/http://widgets.wallstreetsurvivor.com/img/smallLoader.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20130608160344/img/smallLoader.gif",
+    "used-by": [
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130620110320id_/http://widgets.wallstreetsurvivor.com/WorldWatch.aspx": {
+    "content_type": "text/html; charset=utf-8",
+    "path": "widgets.wallstreetsurvivor.com/20130620110320/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      },
+      {
+        "capture": "20130701005801",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130701005801",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130620110320id_/http://www.sanebull.com/widget_world_watch.jsp?market=all": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx",
+    "path": "widgets.wallstreetsurvivor.com/20130620110320/~6654752151210923d5102ac92e07fc21c19075ffcb0e29547f39c90c5f554712.aspx",
+    "used-by": [
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      },
+      {
+        "capture": "20130629232001",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130629232001",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      },
+      {
+        "capture": "20130701005801",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130701005801",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      },
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130621050917id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130621050917/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20130620110320",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130807083355id_/http://widgets.wallstreetsurvivor.com/WorldWatch.aspx": {
+    "content_type": "text/html; charset=utf-8",
+    "path": "widgets.wallstreetsurvivor.com/20130807083355/WorldWatch.aspx",
+    "used-by": [
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130812152101id_/http://widgets.wallstreetsurvivor.com/img/smallLoader.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20130812152101/img/smallLoader.gif",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130818081518id_/http://widgets.wallstreetsurvivor.com/js/widgets.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130818081518/js/widgets.js",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130902101701id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery.tmpl.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130902101701/js/jquery/jquery.tmpl.min.js",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130902132452id_/http://widgets.wallstreetsurvivor.com/css/styles.css": {
+    "path": "widgets.wallstreetsurvivor.com/20130902132452/css/styles.css",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130902180854id_/http://widgets.wallstreetsurvivor.com/js/main.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130902180854/js/main.js",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130908164852id_/http://widgets.wallstreetsurvivor.com/js/jquery/jquery-1.4.2.min.js": {
+    "path": "widgets.wallstreetsurvivor.com/20130908164852/js/jquery/jquery-1.4.2.min.js",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131101145931id_/http://widgets.wallstreetsurvivor.com/img/widget-wide-bg-wss.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20131101145931/img/widget-wide-bg-wss.gif",
+    "used-by": [
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131125145820id_/http://widgets.wallstreetsurvivor.com/img/common/bg-input-grey.jpg": {
+    "path": "widgets.wallstreetsurvivor.com/20131125145820/img/common/bg-input-grey.jpg",
+    "used-by": [
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131125145821id_/http://widgets.wallstreetsurvivor.com/img/widget-bg-wss.gif": {
+    "path": "widgets.wallstreetsurvivor.com/20131125145821/img/widget-bg-wss.gif",
+    "used-by": [
+      {
+        "capture": "20130902132452",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/css/styles.css"
+      }
+    ]
+  }
+}

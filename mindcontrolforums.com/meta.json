@@ -1,0 +1,108 @@
+{
+  "https://web.archive.org/web/20250309035106id_/http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032083%2Fdevice%2Frss%2Frss.xml&num=1&targ=y&utf=y&": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://mindcontrolforums.com/",
+    "path": "mindcontrolforums.com/20250309035106/index",
+    "used-by": [
+      {
+        "capture": "20101229090542",
+        "site": "globalcitizennews.net",
+        "url": "http://globalcitizennews.net/"
+      },
+      {
+        "capture": "20101229090542",
+        "site": "globalcitizennews.net",
+        "url": "http://globalcitizennews.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250312104439id_/http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.mehrnews.com%2Ffa%2Frss.aspx%3Fservice%3Deconomic&num=20&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://mindcontrolforums.com/",
+    "path": "mindcontrolforums.com/20250312104439/~b38467251ffcd87954d050f0addea5323554c42a532d5c227dd854bbcd295452",
+    "used-by": [
+      {
+        "capture": "20100923094156",
+        "site": "mideasttoday.net",
+        "url": "http://mideasttoday.net/economics.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250312104439id_/http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.mehrnews.com%2Ffa%2Frss.aspx%3Fservice%3Dhitech&num=20&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://mindcontrolforums.com/",
+    "path": "mindcontrolforums.com/20250312104439/~8b7c1b507ab03687884206a3f5d36f5ebc370fab000d19c7995d574f340d4c7e",
+    "used-by": [
+      {
+        "capture": "20111005233800",
+        "site": "mideasttoday.net",
+        "url": "http://mideasttoday.net/technology.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250312104439id_/http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.mehrnews.com%2Ffa%2Frss.aspx%3Fservice%3Dinternational&num=20&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://mindcontrolforums.com/",
+    "path": "mindcontrolforums.com/20250312104439/index",
+    "used-by": [
+      {
+        "capture": "20100923095133",
+        "site": "mideasttoday.net",
+        "url": "http://mideasttoday.net/world.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250312104439id_/http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.mehrnews.com%2Ffa%2Frss.aspx%3Fservice%3Dsport&num=20&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://mindcontrolforums.com/",
+    "path": "mindcontrolforums.com/20250312104439/~62164c411568a9b4b8c64e6c23701bc5fec86148f58fd9c641e37d1cfc74377d",
+    "used-by": [
+      {
+        "capture": "20100923094845",
+        "site": "mideasttoday.net",
+        "url": "http://mideasttoday.net/sports.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250312104439id_/https://mindcontrolforums.com/": {
+    "http": {
+      "headers": {
+        "age": "12906",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-provider": "CLOUDWAYS-CACHE-DC",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "91f2b290382e15a6-SJC",
+        "connection": "keep-alive",
+        "date": "Wed, 12 Mar 2025 10:44:39 GMT",
+        "last-modified": "Wed, 12 Mar 2025 07:09:32 GMT",
+        "link": "<https://mindcontrolforums.com/wp-json/>; rel=\"https://api.w.org/\", <https://mindcontrolforums.com/wp-json/wp/v2/pages/20>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://mindcontrolforums.com/>; rel=shortlink",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=X2yi%2BoTfayXU28qOHRA64e9oLA88sTkrZr24UFoGpzZwleaM%2BYcJXqxxHxTGa8gwldRI%2FiZ0d7mEgGFG3RrsbVpkVl%2FNDYGi4e8cCEMPqOhynoCIJ0pfxgmsDGj9jd653IAeF69OYVY%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "server-timing": "cfL4;desc=\"?proto=TCP&rtt=2324&min_rtt=2319&rtt_var=881&sent=5&recv=6&lost=0&retrans=0&sent_bytes=2855&recv_bytes=1172&delivery_rate=1756345&cwnd=252&unsent_bytes=0&cid=5925696b4795df81&ts=241&x=0\"",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    }
+  },
+  "https://web.archive.org/web/20250330161723id_/https://mindcontrolforums.com/feed2js.php?src=http%253A%252F%252Fsportlenta.ru%252Fpcgi%252Frss.pl&chan=y&desc=1&targ=y&utf=y": {
+    "http": {
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "max-age=3600",
+        "cf-ray": "9288eabc6c3ffa7a-SJC",
+        "connection": "keep-alive",
+        "content-length": "167",
+        "date": "Sun, 30 Mar 2025 16:17:23 GMT",
+        "expires": "Sun, 30 Mar 2025 17:17:23 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=8%2BxfrKark1alRNFWxGZQyQytm8Kf9AjsXMut9xmrIb%2FBG2LrEIffGr0ZX%2B4L3emtYygHYv9ENIrmz3gPcQzKUDBL%2FuCfuforyYC4BSfLhDivlcbgDVmHelaidd%2BzAPRD3fYuj8VnOyc%3D\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "server-timing": "cfL4;desc=\"?proto=TCP&rtt=2538&min_rtt=2529&rtt_var=955&sent=5&recv=6&lost=0&retrans=0&sent_bytes=2887&recv_bytes=1257&delivery_rate=1641755&cwnd=252&unsent_bytes=0&cid=f5c3cb53835149ec&ts=24&x=0\"",
+        "vary": "Accept-Encoding"
+      },
+      "status": 301
+    }
+  }
+}

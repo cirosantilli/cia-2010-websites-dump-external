@@ -1,0 +1,47 @@
+{
+  "https://web.archive.org/web/20110129004926id_/http://a.espncdn.com/community/widgets/swfs/standings.swf?sport=mlb&pid=espnstandings_1285606358422463931&share=embed": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110129020232id_/http://a.espncdn.com/community/widgets/swfs/standings.swf?sport=mlb&pid=espnstandings_128560635842289386&share=embed": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "a.espncdn.com/20110129020232/community/widgets/swfs/standings.swf%3Fsport=mlb&pid=espnstandings_128560635842289386&share=embed",
+    "used-by": [
+      {
+        "capture": "20110129004926",
+        "site": "globalbaseballnews.com",
+        "url": "http://globalbaseballnews.com/"
+      },
+      {
+        "capture": "20110129004926",
+        "site": "globalbaseballnews.com",
+        "url": "http://globalbaseballnews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130603110843id_/http://a.espncdn.com/community/widgets/swfs/standings.swf?sport=mlb&pid=espnstandings_1285606358422463931&share=embed": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20130920115814id_/http://a.espncdn.com/community/widgets/swfs/standings.swf?sport=mlb&pid=espnstandings_128560635842289386&share=embed": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=84564",
+        "connection": "close",
+        "content-length": "85390",
+        "date": "Fri, 20 Sep 2013 11:58:14 GMT",
+        "last-modified": "Wed, 31 Aug 2011 22:45:44 GMT",
+        "p3p": "CP=\"CAO DSP COR CURa ADMa DEVa TAIa PSAa PSDa IVAi IVDi CONi OUR SAMo OTRo BUS PHY ONL UNI PUR COM NAV INT DEM CNT STA PRE\""
+      }
+    },
+    "path": "a.espncdn.com/20130920115814/community/widgets/swfs/standings.swf%3Fsport=mlb&pid=espnstandings_128560635842289386&share=embed",
+    "used-by": [
+      {
+        "capture": "20130603110843",
+        "site": "globalbaseballnews.com",
+        "url": "http://globalbaseballnews.com/"
+      }
+    ]
+  }
+}

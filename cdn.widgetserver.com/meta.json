@@ -1,0 +1,1049 @@
+{
+  "https://web.archive.org/web/20100429011206id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10610",
+        "date": "Thu, 29 Apr 2010 01:12:06 GMT",
+        "last-modified": "Tue, 27 Apr 2010 23:59:00 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sjo/522C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100429011206/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100429094217",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100501151419id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10610",
+        "date": "Sat, 01 May 2010 15:14:19 GMT",
+        "last-modified": "Tue, 27 Apr 2010 23:59:00 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sjo/522C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100501151419/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100501065352",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/africa.html"
+      },
+      {
+        "capture": "20100501065432",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/europe.html"
+      },
+      {
+        "capture": "20100501065439",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/mideast.html"
+      },
+      {
+        "capture": "20100501070216",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100531054010id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10610",
+        "date": "Mon, 31 May 2010 05:40:10 GMT",
+        "last-modified": "Tue, 25 May 2010 22:56:37 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sjo/522C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100531054010/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100531055419",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100621003515id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20100621003515/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100621010346",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/destinations.html"
+      },
+      {
+        "capture": "20100621010346",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/destinations.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100701091356id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5713",
+        "date": "Thu, 01 Jul 2010 09:13:56 GMT",
+        "last-modified": "Wed, 30 Jun 2010 00:52:32 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100701091356/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100701090627",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100702140140id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5713",
+        "date": "Fri, 02 Jul 2010 14:01:40 GMT",
+        "last-modified": "Wed, 30 Jun 2010 00:52:32 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (cdg/D625)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100702140140/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100702140727",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100810192252id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6274",
+        "date": "Tue, 10 Aug 2010 19:22:53 GMT",
+        "last-modified": "Wed, 04 Aug 2010 20:57:49 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552D)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100810192252/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100810193152",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100911024901id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6607",
+        "date": "Sat, 11 Sep 2010 02:49:02 GMT",
+        "last-modified": "Tue, 07 Sep 2010 22:29:16 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100911024901/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100911012128",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100921083724id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20100921083724/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100921081131",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/air.html"
+      },
+      {
+        "capture": "20100921081140",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/arrangements.html"
+      },
+      {
+        "capture": "20100921081147",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/guides.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100926001049id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6716",
+        "date": "Sun, 26 Sep 2010 00:10:49 GMT",
+        "last-modified": "Tue, 21 Sep 2010 22:46:19 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20100926001049/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20100925225148",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/air.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101002235912id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20101002235912/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101003004418",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/guides.html"
+      },
+      {
+        "capture": "20101003004418",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/guides.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101030085526id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20101030085526/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101030084336",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/air.html"
+      },
+      {
+        "capture": "20101030084336",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/air.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101101223244id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6716",
+        "date": "Mon, 01 Nov 2010 22:32:44 GMT",
+        "last-modified": "Sat, 30 Oct 2010 00:03:47 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sjo/522C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101101223244/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101101174451",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101102022014id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6716",
+        "date": "Tue, 02 Nov 2010 02:20:14 GMT",
+        "last-modified": "Sat, 30 Oct 2010 00:03:47 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101102022014/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101102005853",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/index.html"
+      },
+      {
+        "capture": "20101102011325",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/europe.html"
+      },
+      {
+        "capture": "20101102011333",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/mideast.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101102133533id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6716",
+        "date": "Tue, 02 Nov 2010 13:35:33 GMT",
+        "last-modified": "Sat, 30 Oct 2010 00:03:47 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101102133533/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101102122746",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101102213705id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6716",
+        "date": "Tue, 02 Nov 2010 21:37:05 GMT",
+        "last-modified": "Sat, 30 Oct 2010 00:03:47 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101102213705/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101102220403",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101104083729id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6706",
+        "date": "Thu, 04 Nov 2010 08:37:29 GMT",
+        "last-modified": "Tue, 02 Nov 2010 22:43:40 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sea/552F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101104083729/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101104091201",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/guides.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101121095934id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6706",
+        "date": "Sun, 21 Nov 2010 09:59:34 GMT",
+        "last-modified": "Fri, 19 Nov 2010 00:57:27 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D02F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101121095934/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101121024827",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/arrangements.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101202180632id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6732",
+        "date": "Thu, 02 Dec 2010 18:06:32 GMT",
+        "last-modified": "Thu, 02 Dec 2010 04:58:29 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sjo/522C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101202180632/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101203091150",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/air.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101205013430id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6732",
+        "date": "Sun, 05 Dec 2010 01:34:30 GMT",
+        "last-modified": "Thu, 02 Dec 2010 04:58:29 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (sjo/522C)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "cdn.widgetserver.com/20101205013430/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20101205153834",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110106122008id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20110106122008/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110106082200",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/"
+      },
+      {
+        "capture": "20110106082200",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107155754id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6724",
+        "date": "Fri, 07 Jan 2011 15:57:54 GMT",
+        "last-modified": "Wed, 05 Jan 2011 23:25:23 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (dca/53C6)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110107155754/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110107093025",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107192158id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6724",
+        "date": "Fri, 07 Jan 2011 19:21:59 GMT",
+        "last-modified": "Wed, 05 Jan 2011 23:25:23 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D02F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110107192158/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110108143433",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202123712id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20110202123712/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110202124758",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://recuerdosdeviajeonline.com/noticias.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110207112716id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20110207112716/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110207112452",
+        "site": "todosperuahora.com",
+        "url": "http://todosperuahora.com/"
+      },
+      {
+        "capture": "20110207112452",
+        "site": "todosperuahora.com",
+        "url": "http://todosperuahora.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110218180910id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6732",
+        "date": "Fri, 18 Feb 2011 18:09:10 GMT",
+        "last-modified": "Thu, 17 Feb 2011 16:53:32 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D02F)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110218180910/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110219072347",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110503162224id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6664",
+        "date": "Tue, 03 May 2011 16:22:24 GMT",
+        "last-modified": "Wed, 27 Apr 2011 01:42:34 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110503162224/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110502073530",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/arrangements.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110505175051id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6664",
+        "date": "Thu, 05 May 2011 17:50:51 GMT",
+        "last-modified": "Tue, 03 May 2011 21:22:52 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110505175051/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110505170728",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/mideast.html"
+      },
+      {
+        "capture": "20110505170800",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/index.html"
+      },
+      {
+        "capture": "20110505171550",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/africa.html"
+      },
+      {
+        "capture": "20110505172848",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/europe.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110506181856id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6664",
+        "date": "Fri, 06 May 2011 18:18:56 GMT",
+        "last-modified": "Tue, 03 May 2011 21:22:52 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (dca/53C6)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110506181856/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110507004505",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/africa.html"
+      },
+      {
+        "capture": "20110507005337",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110517121721id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6672",
+        "date": "Tue, 17 May 2011 12:17:20 GMT",
+        "last-modified": "Tue, 10 May 2011 00:12:21 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110517121721/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110515191128",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      },
+      {
+        "capture": "20110517024023",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110629022350id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6890",
+        "date": "Wed, 29 Jun 2011 02:23:50 GMT",
+        "last-modified": "Tue, 28 Jun 2011 23:23:33 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (lax/2889)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110629022350/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110623154307",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110704094158id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6886",
+        "date": "Mon, 04 Jul 2011 09:41:58 GMT",
+        "last-modified": "Tue, 28 Jun 2011 23:23:00 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110704094158/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110704192241",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110705234308id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7093",
+        "date": "Tue, 05 Jul 2011 23:43:08 GMT",
+        "last-modified": "Tue, 05 Jul 2011 22:16:02 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (lax/2889)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110705234308/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110706091215",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110730234330id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7093",
+        "date": "Sat, 30 Jul 2011 23:43:30 GMT",
+        "last-modified": "Tue, 26 Jul 2011 23:21:16 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110730234330/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110729000838",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110801210805id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7093",
+        "date": "Mon, 01 Aug 2011 21:08:05 GMT",
+        "last-modified": "Tue, 26 Jul 2011 23:21:16 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110801210805/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110803031257",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/index.html"
+      },
+      {
+        "capture": "20110803031328",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/mideast.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110804105753id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7207",
+        "date": "Thu, 04 Aug 2011 10:57:53 GMT",
+        "last-modified": "Tue, 02 Aug 2011 21:36:11 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110804105753/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110803053804",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/europe.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110805201718id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7207",
+        "date": "Fri, 05 Aug 2011 20:17:18 GMT",
+        "last-modified": "Tue, 02 Aug 2011 21:36:11 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/D0FC)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110805201718/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110806214819",
+        "site": "xintravel.net",
+        "url": "http://www.xintravel.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110829064503id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6965",
+        "date": "Mon, 29 Aug 2011 06:45:03 GMT",
+        "last-modified": "Tue, 23 Aug 2011 23:00:11 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (jfk/5F6E)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-wbx": "web16"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110829064503/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110828223932",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110829084532id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6965",
+        "date": "Mon, 29 Aug 2011 08:45:32 GMT",
+        "last-modified": "Tue, 23 Aug 2011 23:00:11 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/49AB)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-wbx": "web16"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110829084532/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110830015924",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110906153920id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7060",
+        "date": "Tue, 06 Sep 2011 15:39:20 GMT",
+        "last-modified": "Tue, 30 Aug 2011 22:30:31 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/49AB)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-wbx": "web16"
+      }
+    },
+    "path": "cdn.widgetserver.com/20110906153920/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20110906032223",
+        "site": "xintravel.net",
+        "url": "http://xintravel.net/africa.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111005200730id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7173",
+        "date": "Wed, 05 Oct 2011 20:07:30 GMT",
+        "last-modified": "Wed, 05 Oct 2011 18:52:42 GMT",
+        "p3p": "CP=\"NON ADMa OUR IND PHY ONL UNI COM NAV STA\"",
+        "server": "ECS (ams/49AB)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT",
+        "x-wbx": "web02"
+      }
+    },
+    "path": "cdn.widgetserver.com/20111005200730/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20111007205124",
+        "site": "hienglish.net",
+        "url": "http://www.hienglish.net/links_home.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111018193316id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20111018193316/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20111018021856",
+        "site": "globalinvestmentnews.net",
+        "url": "http://globalinvestmentnews.net/links_home.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130606144735id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20130606144735/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20130606142743",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/"
+      },
+      {
+        "capture": "20130606142743",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130723022139id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20130723022139/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20130723025659",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/widget.php"
+      },
+      {
+        "capture": "20130723025659",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/widget.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130930025920id_/http://cdn.widgetserver.com/syndication/subscriber/InsertWidget.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "cdn.widgetserver.com/20130930025920/syndication/subscriber/InsertWidget.js",
+    "used-by": [
+      {
+        "capture": "20130930031013",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/index.php"
+      }
+    ]
+  }
+}

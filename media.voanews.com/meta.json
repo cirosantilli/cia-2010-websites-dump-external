@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20111211082543id_/http://media.voanews.com/designvideo/slideshowXML.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "cache-control": "max-age=2075",
+        "connection": "close",
+        "content-length": "99126",
+        "date": "Sun, 11 Dec 2011 08:25:43 GMT",
+        "last-modified": "Tue, 21 Sep 2010 16:24:19 GMT",
+        "server": "Apache",
+        "x-server-name": "dv-c1-r3-u14-b4"
+      }
+    },
+    "path": "media.voanews.com/20111211082543/designvideo/slideshowXML.swf",
+    "used-by": [
+      {
+        "capture": "20111020220422",
+        "site": "theworld-news.net",
+        "url": "http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fwww.voanews.com%2Furdu%2FcustomCF%2FRecentStoriesRSS.cfm%3Fkeyword%3DSouth%2520Asia&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

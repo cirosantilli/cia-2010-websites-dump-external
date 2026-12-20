@@ -1,0 +1,248 @@
+{
+  "https://web.archive.org/web/20210817130634id_/https://f.vimeocdn.com/p/3.39.1/js/player.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "81668",
+        "cache-control": "max-age=1209600",
+        "connection": "close",
+        "content-length": "190270",
+        "date": "Tue, 17 Aug 2021 13:06:34 GMT",
+        "etag": "\"0908d8a46857317d2ff32e68af275bee\"",
+        "last-modified": "Mon, 16 Aug 2021 14:12:39 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS, HIT",
+        "x-cache-hits": "0, 1",
+        "x-guploader-uploadid": "ADPycdu9elx2B_WPLBc1KEyHzv9kYMgFbjOXxGyOdHCDMsrxvcES5u8p8fs7wGiyFOIJkfHqK8C8Yy5qP6ncPOpFJXY",
+        "x-served-by": "cache-bwi5129-BWI, cache-sjc10047-SJC",
+        "x-timer": "S1629205595.728739,VS0,VE1"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130634/p/3.39.1/js/player.js",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130647id_/https://f.vimeocdn.com/p/3.39.1/css/chromeless.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "81065",
+        "cache-control": "max-age=1209600",
+        "connection": "close",
+        "content-length": "2357",
+        "date": "Tue, 17 Aug 2021 13:06:47 GMT",
+        "etag": "\"9f81ee71026843fcc1f35d7d3ad4c43c\"",
+        "last-modified": "Mon, 16 Aug 2021 14:12:39 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS, HIT",
+        "x-cache-hits": "0, 1",
+        "x-guploader-uploadid": "ADPycdua3Nt1eRY84wkKZlLsqgZJh-Ks6_ssyBtDBRAEvqyPUM4iKjRKDwLV-aPEx4SKzVMHZX-B3WjdTG-IIvFkV916HkPXKA",
+        "x-served-by": "cache-bwi5125-BWI, cache-sjc10041-SJC",
+        "x-timer": "S1629205607.255899,VS0,VE0"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130647/p/3.39.1/css/chromeless.css",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130651id_/https://f.vimeocdn.com/p/3.39.1/css/player.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "81684",
+        "cache-control": "max-age=1209600",
+        "connection": "close",
+        "content-length": "21600",
+        "date": "Tue, 17 Aug 2021 13:06:52 GMT",
+        "etag": "\"bb6cde99d191d97b2e15041bc67c2df4\"",
+        "last-modified": "Mon, 16 Aug 2021 14:12:39 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS, HIT",
+        "x-cache-hits": "0, 1",
+        "x-guploader-uploadid": "ADPycdvn2cGnO944JrLWXN1RUcb-iVWIYjuBI9So3T_jmMaLWl9XUPw1AG4BkLn1Enb3I-Hr74BN9xg6Gmh26d8dqb0",
+        "x-served-by": "cache-bwi5163-BWI, cache-sjc10083-SJC",
+        "x-timer": "S1629205612.001979,VS0,VE0"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130651/p/3.39.1/css/player.css",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130736id_/https://f.vimeocdn.com/p/external/three.rvimeo.min.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "81938",
+        "cache-control": "max-age=1209600",
+        "connection": "keep-alive",
+        "content-length": "89990",
+        "date": "Tue, 17 Aug 2021 13:07:36 GMT",
+        "etag": "\"3c607c51d30dec6e0244601407ba8181\"",
+        "last-modified": "Mon, 16 Aug 2021 14:13:03 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "HIT, HIT",
+        "x-cache-hits": "1, 1",
+        "x-guploader-uploadid": "ADPycdvVf-8cDtvQ7xTDAGpkGXEkd3yg0VUEzWgBtRopDCsJPHPX60XfdC-coZlHnJln8_IHEdpYNvwQKWKgCkcmhZUNhugVAw",
+        "x-served-by": "cache-bwi5136-BWI, cache-sjc10076-SJC",
+        "x-timer": "S1629205656.405676,VS0,VE1"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130736/p/external/three.rvimeo.min.js",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130741id_/https://f.vimeocdn.com/p/external/mux.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "81943",
+        "cache-control": "max-age=1209600",
+        "connection": "keep-alive",
+        "content-length": "22529",
+        "date": "Tue, 17 Aug 2021 13:07:41 GMT",
+        "etag": "\"4bdddccbc669eee5c0a9557aa5a72470\"",
+        "last-modified": "Mon, 16 Aug 2021 14:13:03 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "HIT, HIT",
+        "x-cache-hits": "1, 1",
+        "x-guploader-uploadid": "ADPycdsKMwfqzGRUL74-BwXLqJSyB7unnQv78xDDWEQcgU85zm_fA9VIV13zhpYK2k6u08HAZpVnvawUi-5HxGIKMTJ4InMqBg",
+        "x-served-by": "cache-bwi5154-BWI, cache-sjc10076-SJC",
+        "x-timer": "S1629205662.834869,VS0,VE1"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130741/p/external/mux.js",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130742id_/https://f.vimeocdn.com/js_opt/modules/utils/vuid.min.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "4066993",
+        "cache-control": "max-age=315360000",
+        "connection": "keep-alive",
+        "content-length": "2664",
+        "date": "Tue, 17 Aug 2021 13:07:42 GMT",
+        "etag": "\"a68-5c60d82082680\"",
+        "expires": "Sun, 29 Jun 2031 11:24:29 GMT",
+        "last-modified": "Thu, 01 Jul 2021 10:43:22 GMT",
+        "server": "Apache",
+        "timing-allow-origin": "*",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-bapp-server": "assets-v058-lszq8",
+        "x-cache": "HIT, HIT",
+        "x-cache-hits": "1, 1",
+        "x-served-by": "cache-bwi5169-BWI, cache-sjc10076-SJC",
+        "x-timer": "S1629205662.117749,VS0,VE1",
+        "x-vimeo-dc": "ge"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130742/js_opt/modules/utils/vuid.min.js",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130742id_/https://f.vimeocdn.com/p/3.39.1/js/chromeless.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "81120",
+        "cache-control": "max-age=1209600",
+        "connection": "keep-alive",
+        "content-length": "147814",
+        "date": "Tue, 17 Aug 2021 13:07:42 GMT",
+        "etag": "\"2e4ac7b3809faa53ec3d8626c12bb67d\"",
+        "last-modified": "Mon, 16 Aug 2021 14:12:38 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS, HIT",
+        "x-cache-hits": "0, 1",
+        "x-guploader-uploadid": "ADPycdugF8w2pkC13E899JwhSGskZhRZZpW_J7KPd_couYIg-nxpZ1pzSoINVZUzktO3r5uGqPyIMNCLt5gDkqW7eHQ",
+        "x-served-by": "cache-bwi5167-BWI, cache-sjc10076-SJC",
+        "x-timer": "S1629205663.556375,VS0,VE1"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817130742/p/3.39.1/js/chromeless.js",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817134212id_/https://f.vimeocdn.com/p/3.39.1/js/barebone.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "83193",
+        "cache-control": "max-age=1209600",
+        "connection": "close",
+        "content-length": "71078",
+        "date": "Tue, 17 Aug 2021 13:42:12 GMT",
+        "etag": "\"f8828a7b10d9c30f16467e63b212e5bf\"",
+        "last-modified": "Mon, 16 Aug 2021 14:12:40 GMT",
+        "server": "UploadServer",
+        "vary": "Accept-Encoding,x-http-method-override",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS, HIT",
+        "x-cache-hits": "0, 2",
+        "x-guploader-uploadid": "ADPycduDDR5-pbp6raipDuMGSpxnRnJmaLObUrCEawla7MB3HCpr5HztMgdg5xSjWeUfe3EizwMBfL1_HQ8CRoFCqjg63mERPg",
+        "x-served-by": "cache-bwi5178-BWI, cache-sjc10060-SJC",
+        "x-timer": "S1629207732.073580,VS0,VE0"
+      }
+    },
+    "path": "f.vimeocdn.com/20210817134212/p/3.39.1/js/barebone.js",
+    "used-by": [
+      {
+        "capture": "20210817130750",
+        "site": "rokan-news.com",
+        "url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0"
+      }
+    ]
+  }
+}

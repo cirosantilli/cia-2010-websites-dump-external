@@ -1,0 +1,276 @@
+{
+  "https://web.archive.org/web/20110202130150id_/http://pagead2.googlesyndication.com/apps/domainpark/show_afd_ads.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "age": "20585",
+        "cache-control": "public, max-age=86400",
+        "date": "Wed, 02 Feb 2011 07:18:45 GMT",
+        "expires": "Thu, 03 Feb 2011 07:18:45 GMT",
+        "last-modified": "Tue, 25 Jan 2011 23:40:24 GMT",
+        "server": "domainserver",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    "path": "pagead2.googlesyndication.com/20110202130150/apps/domainpark/show_afd_ads.js",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120922200555id_/http://pagead2.googlesyndication.com/pagead/show_ads.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "pagead2.googlesyndication.com/20120922200555/pagead/show_ads.js",
+    "used-by": [
+      {
+        "capture": "20120925000306",
+        "site": "sayaara-auto.com",
+        "url": "http://sayaara-auto.com/forums.php"
+      },
+      {
+        "capture": "20120925000306",
+        "site": "www.sayaara-auto.com",
+        "url": "http://www.sayaara-auto.com/forums.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20121019011410id_/http://pagead2.googlesyndication.com/apps/domainpark/show_afd_ads.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "pagead2.googlesyndication.com/20121019011410/apps/domainpark/show_afd_ads.js",
+    "used-by": [
+      {
+        "capture": "20121019010113",
+        "site": "www.sayaara-auto.com",
+        "url": "http://www.sayaara-auto.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20121025105045id_/http://pagead2.googlesyndication.com/apps/domainpark/show_afd_ads.js": {
+    "content_type": "application/javascript; charset=ISO-8859-1",
+    "path": "pagead2.googlesyndication.com/20121025105045/apps/domainpark/show_afd_ads.js",
+    "used-by": [
+      {
+        "capture": "20121025143532",
+        "site": "www.sayaara-auto.com",
+        "url": "http://www.sayaara-auto.com/forums.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130720220838id_/http://pagead2.googlesyndication.com/pagead/show_ads.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "age": "1841",
+        "cache-control": "public, max-age=3600",
+        "date": "Sat, 20 Jul 2013 21:37:57 GMT",
+        "etag": "17363112798210012467",
+        "expires": "Sat, 20 Jul 2013 22:37:57 GMT",
+        "p3p": "policyref=\"http://www.googleadservices.com/pagead/p3p.xml\", CP=\"NOI DEV PSA PSD IVA IVD OTP OUR OTR IND OTC\"",
+        "server": "cafe",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "pagead2.googlesyndication.com/20130720220838/pagead/show_ads.js",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130807083412id_/http://pagead2.googlesyndication.com/pagead/show_ads.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "pagead2.googlesyndication.com/20130807083412/pagead/show_ads.js",
+    "used-by": [
+      {
+        "capture": "20130807083355",
+        "site": "worldfinancetoday.net",
+        "url": "http://widgets.wallstreetsurvivor.com/WorldWatch.aspx"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131107125231id_/http://pagead2.googlesyndication.com/pagead/images/mobile_unified_button_icon_black.png": {
+    "path": "pagead2.googlesyndication.com/20131107125231/pagead/images/mobile_unified_button_icon_black.png",
+    "used-by": [
+      {
+        "capture": "20131107125231",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/734ae5dc81c024e018afb8bd68de5edb486b366b/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223173010id_/http://pagead2.googlesyndication.com/pagead/images/nessie_icon_chevron_white.png": {
+    "path": "pagead2.googlesyndication.com/20141223173010/pagead/images/nessie_icon_chevron_white.png",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223223915id_/http://pagead2.googlesyndication.com/pagead/images/mobile_unified_button_icon_black.png": {
+    "path": "pagead2.googlesyndication.com/20141223223915/pagead/images/mobile_unified_button_icon_black.png",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817125951id_/http://pagead2.googlesyndication.com/pagead/js/err_rep.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "none",
+        "cache-control": "public, max-age=3600",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 12:59:51 GMT",
+        "expires": "Tue, 17 Aug 2021 13:59:51 GMT",
+        "p3p": "policyref=\"http://www.googleadservices.com/pagead/p3p.xml\", CP=\"NOI DEV PSA PSD IVA IVD OTP OUR OTR IND OTC\"",
+        "server": "cafe",
+        "timing-allow-origin": "*",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20210817125951id_/https://pagead2.googlesyndication.com/pagead/js/err_rep.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://pagead2.googlesyndication.com/pagead/js/err_rep.js",
+    "path": "pagead2.googlesyndication.com/20210817125951/pagead/js/err_rep.js",
+    "used-by": [
+      {
+        "capture": "20210817130054",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/loader.js"
+      },
+      {
+        "capture": "20210817130619",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130817id_/https://pagead2.googlesyndication.com/pagead/osd.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "none",
+        "age": "955",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "public, max-age=3600",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 12:52:22 GMT",
+        "expires": "Tue, 17 Aug 2021 13:52:22 GMT",
+        "p3p": "policyref=\"https://www.googleadservices.com/pagead/p3p.xml\", CP=\"NOI DEV PSA PSD IVA IVD OTP OUR OTR IND OTC\"",
+        "server": "cafe",
+        "timing-allow-origin": "*",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "pagead2.googlesyndication.com/20210817130817/pagead/osd.js",
+    "used-by": [
+      {
+        "capture": "20210817130500",
+        "site": "rokan-news.com",
+        "url": "https://www.googletagservices.com/activeview/js/current/osd.js"
+      },
+      {
+        "capture": "20210817130619",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      },
+      {
+        "capture": "20210817130731",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      },
+      {
+        "capture": "20210817130817",
+        "site": "rokan-news.com",
+        "url": "https://pagead2.googlesyndication.com/pagead/osd.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130850id_/https://pagead2.googlesyndication.com/omsdk/releases/live/omweb-v1.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "2620",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "public, max-age=3600",
+        "content-length": "37312",
+        "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/omsdk-team-release-policy",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 12:25:10 GMT",
+        "expires": "Tue, 17 Aug 2021 13:25:10 GMT",
+        "last-modified": "Mon, 14 Dec 2020 16:45:56 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "pagead2.googlesyndication.com/20210817130850/omsdk/releases/live/omweb-v1.js",
+    "used-by": [
+      {
+        "capture": "20210817130619",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      },
+      {
+        "capture": "20210817130731",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817131405id_/http://pagead2.googlesyndication.com/pagead/js/err_rep.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "none",
+        "age": "0",
+        "cache-control": "public, max-age=3600",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 13:14:05 GMT",
+        "expires": "Tue, 17 Aug 2021 14:14:05 GMT",
+        "p3p": "policyref=\"http://www.googleadservices.com/pagead/p3p.xml\", CP=\"NOI DEV PSA PSD IVA IVD OTP OUR OTR IND OTC\"",
+        "server": "cafe",
+        "timing-allow-origin": "*",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20210817131405id_/https://pagead2.googlesyndication.com/pagead/js/err_rep.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://pagead2.googlesyndication.com/pagead/js/err_rep.js",
+    "path": "pagead2.googlesyndication.com/20210817131405/pagead/js/err_rep.js",
+    "used-by": [
+      {
+        "capture": "20210817130731",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      },
+      {
+        "capture": "20210817130850",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/loader.js"
+      }
+    ]
+  }
+}

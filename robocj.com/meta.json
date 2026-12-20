@@ -1,0 +1,32 @@
+{
+  "https://web.archive.org/web/20110129033606id_/http://robocj.com/softcom_ban/trafficholder.gif": {
+    "path": "robocj.com/20110129033606/softcom_ban/trafficholder.gif",
+    "used-by": [
+      {
+        "capture": "20100829004127",
+        "site": "middle-east-newstoday.com",
+        "url": "http://middle-east-newstoday.com/omktf/uirl.php?ok=461128"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129033610id_/http://robocj.com/softcom_ban/151x90.gif": {
+    "path": "robocj.com/20110129033610/softcom_ban/151x90.gif",
+    "used-by": [
+      {
+        "capture": "20100829004127",
+        "site": "middle-east-newstoday.com",
+        "url": "http://middle-east-newstoday.com/omktf/uirl.php?ok=461128"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120510224751id_/http://robocj.com/refban/lc_tranny_728x90.jpg": {
+    "path": "robocj.com/20120510224751/refban/lc_tranny_728x90.jpg",
+    "used-by": [
+      {
+        "capture": "20100829004127",
+        "site": "middle-east-newstoday.com",
+        "url": "http://middle-east-newstoday.com/omktf/uirl.php?ok=461128"
+      }
+    ]
+  }
+}

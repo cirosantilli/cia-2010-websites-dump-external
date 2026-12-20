@@ -1,0 +1,46 @@
+{
+  "https://web.archive.org/web/20091016030345id_/http://dictionary.reference.com/wordoftheday/wotd2.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "267",
+        "date": "Fri, 16 Oct 2009 03:03:45 GMT",
+        "etag": "\"5d556-10b-4ad6c872\"",
+        "last-modified": "Thu, 15 Oct 2009 07:00:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "dictionary.reference.com/20091016030345/wordoftheday/wotd2.js",
+    "used-by": [
+      {
+        "capture": "20091015110925",
+        "site": "hienglish.net",
+        "url": "http://www.hienglish.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230135524id_/http://dictionary.reference.com/wordoftheday/wotd2.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "279",
+        "date": "Thu, 30 Dec 2010 13:55:24 GMT",
+        "etag": "\"7101f-117-4d1c3c04\"",
+        "last-modified": "Thu, 30 Dec 2010 08:00:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "dictionary.reference.com/20101230135524/wordoftheday/wotd2.js",
+    "used-by": [
+      {
+        "capture": "20101230040154",
+        "site": "hienglish.net",
+        "url": "http://hienglish.net/"
+      }
+    ]
+  }
+}

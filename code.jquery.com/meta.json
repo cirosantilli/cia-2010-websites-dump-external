@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20110202215237id_/http://code.jquery.com/jquery-1.4.4.min.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "78601",
+        "date": "Wed, 02 Feb 2011 21:52:37 GMT",
+        "etag": "\"30500a4-13309-d86ce940\"",
+        "last-modified": "Fri, 12 Nov 2010 00:05:17 GMT",
+        "server": "ECS (lax/2852)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "code.jquery.com/20110202215237/jquery-1.4.4.min.js",
+    "used-by": [
+      {
+        "capture": "20110202223000",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/js/tools.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215533id_/http://code.jquery.com/jquery-1.4.4.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "183184",
+        "date": "Wed, 02 Feb 2011 21:55:33 GMT",
+        "etag": "\"3050086-2cb90-d85da700\"",
+        "last-modified": "Fri, 12 Nov 2010 00:05:16 GMT",
+        "server": "ECS (lax/2831)",
+        "vary": "Accept-Encoding",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "code.jquery.com/20110202215533/jquery-1.4.4.js",
+    "used-by": [
+      {
+        "capture": "20110202223000",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/js/tools.js"
+      }
+    ]
+  }
+}

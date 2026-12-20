@@ -1,0 +1,79 @@
+{
+  "https://web.archive.org/web/20110209191835id_/http://ajax.googleapis.com/ajax/libs/jqueryui/1.7.2/jquery-ui.min.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "ajax.googleapis.com/20110209191835/ajax/libs/jqueryui/1.7.2/jquery-ui.min.js",
+    "used-by": [
+      {
+        "capture": "20110209191424",
+        "site": "spectranewsonline.com",
+        "url": "http://spectranewsonline.com/"
+      },
+      {
+        "capture": "20110209191424",
+        "site": "spectranewsonline.com",
+        "url": "http://spectranewsonline.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110209224015id_/http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "ajax.googleapis.com/20110209224015/ajax/libs/jquery/1.4/jquery.min.js",
+    "used-by": [
+      {
+        "capture": "20110209191424",
+        "site": "spectranewsonline.com",
+        "url": "http://spectranewsonline.com/"
+      },
+      {
+        "capture": "20110209191424",
+        "site": "spectranewsonline.com",
+        "url": "http://spectranewsonline.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131107131251id_/http://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "ajax.googleapis.com/20131107131251/ajax/libs/webfont/1/webfont.js",
+    "used-by": [
+      {
+        "capture": "20131107125231",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/734ae5dc81c024e018afb8bd68de5edb486b366b/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223221337id_/http://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "ajax.googleapis.com/20141223221337/ajax/libs/webfont/1/webfont.js",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215125553id_/https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js",
+    "path": "ajax.googleapis.com/20160215125553/ajax/libs/jquery/2.0.3/jquery.min.js",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224150633id_/https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "path": "ajax.googleapis.com/20160224150633/ajax/libs/jquery/2.0.3/jquery.min.js",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  }
+}

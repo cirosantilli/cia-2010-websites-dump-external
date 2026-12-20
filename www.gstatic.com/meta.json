@@ -1,0 +1,158 @@
+{
+  "https://web.archive.org/web/20121019011418id_/http://www.gstatic.com/domainads/tracking/splitter.gif": {
+    "path": "www.gstatic.com/20121019011418/domainads/tracking/splitter.gif",
+    "used-by": [
+      {
+        "capture": "20121019011410",
+        "site": "www.sayaara-auto.com",
+        "url": "http://pagead2.googlesyndication.com/apps/domainpark/show_afd_ads.js"
+      },
+      {
+        "capture": "20121025105045",
+        "site": "www.sayaara-auto.com",
+        "url": "http://pagead2.googlesyndication.com/apps/domainpark/show_afd_ads.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140817053249id_/http://www.gstatic.com/domainads/tracking/caf.gif?ts=": {
+    "path": "www.gstatic.com/20140817053249/domainads/tracking/caf.gif%3Fts=",
+    "used-by": [
+      {
+        "capture": "20131107125231",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/734ae5dc81c024e018afb8bd68de5edb486b366b/n/domains.js"
+      },
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223223913id_/http://www.gstatic.com/domainads/images/chevron-black.png": {
+    "path": "www.gstatic.com/20141223223913/domainads/images/chevron-black.png",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223223919id_/https://www.gstatic.com/productsearch/static/product_page/page_left.png": {
+    "path": "www.gstatic.com/20141223223919/productsearch/static/product_page/page_left.png",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223223920id_/https://www.gstatic.com/productsearch/static/product_page/page_right.png": {
+    "path": "www.gstatic.com/20141223223920/productsearch/static/product_page/page_right.png",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141223223922id_/http://www.gstatic.com/domainads/images/chevron-white.png": {
+    "path": "www.gstatic.com/20141223223922/domainads/images/chevron-white.png",
+    "used-by": [
+      {
+        "capture": "20141223214533",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.google.com/ads/search/module/ads/1.0/e054c8f7320f85677ca0e62749e88ad6c45ae342/n/domains.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817131407id_/https://www.gstatic.com/cv/js/sender/v1/cast_sender.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "private, max-age=3000",
+        "content-length": "4272",
+        "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/cloudview",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 13:14:07 GMT",
+        "expires": "Tue, 17 Aug 2021 13:14:07 GMT",
+        "last-modified": "Tue, 16 Feb 2021 23:57:06 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "www.gstatic.com/20210817131407/cv/js/sender/v1/cast_sender.js",
+    "used-by": [
+      {
+        "capture": "20210817130634",
+        "site": "rokan-news.com",
+        "url": "https://f.vimeocdn.com/p/3.39.1/js/player.js"
+      },
+      {
+        "capture": "20210817130742",
+        "site": "rokan-news.com",
+        "url": "https://f.vimeocdn.com/p/3.39.1/js/chromeless.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817133218id_/https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "private, max-age=0",
+        "content-length": "36519",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 13:32:18 GMT",
+        "expires": "Tue, 17 Aug 2021 13:32:18 GMT",
+        "last-modified": "Mon, 06 Jul 2020 23:15:00 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "www.gstatic.com/20210817133218/cast/sdk/libs/sender/1.0/cast_framework.js",
+    "used-by": [
+      {
+        "capture": "20210817131407",
+        "site": "rokan-news.com",
+        "url": "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817133220id_/https://www.gstatic.com/eureka/clank/cast_sender.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "44724",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "public, max-age=86400",
+        "content-length": "49763",
+        "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/cloudview-release",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 01:06:56 GMT",
+        "expires": "Wed, 18 Aug 2021 01:06:56 GMT",
+        "last-modified": "Tue, 12 Jan 2016 23:16:02 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "www.gstatic.com/20210817133220/eureka/clank/cast_sender.js",
+    "used-by": [
+      {
+        "capture": "20210817131407",
+        "site": "rokan-news.com",
+        "url": "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js"
+      }
+    ]
+  }
+}

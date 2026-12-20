@@ -1,0 +1,23 @@
+{
+  "https://web.archive.org/web/20110129054213id_/http://widgets.clarin.com/galerias/galeria.html": {
+    "content_type": "text/html; charset=ISO-8859-1",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20",
+        "date": "Sat, 29 Jan 2011 05:42:14 GMT",
+        "server": "Apache/2",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "widgets.clarin.com/20110129054213/galerias/galeria.html",
+    "used-by": [
+      {
+        "capture": "20110128170145",
+        "site": "noticiasconoce.com",
+        "url": "http://noticiasconoce.com/"
+      }
+    ]
+  }
+}

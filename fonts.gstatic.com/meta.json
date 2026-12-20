@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20210118192242id_/https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh7USSwaPHx_p.woff": {
+    "content_type": "font/woff",
+    "path": "fonts.gstatic.com/20210118192242/s/lato/v17/S6u9w4BMUTPHh7USSwaPHx_p.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118204219id_/https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh50XSwaPHx_p.woff": {
+    "content_type": "font/woff",
+    "path": "fonts.gstatic.com/20210118204219/s/lato/v17/S6u9w4BMUTPHh50XSwaPHx_p.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118204219id_/https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh50XSwiPHw.woff": {
+    "content_type": "font/woff",
+    "path": "fonts.gstatic.com/20210118204219/s/lato/v17/S6u9w4BMUTPHh50XSwiPHw.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118204329id_/https://fonts.gstatic.com/s/lato/v17/S6uyw4BMUTPHjx4wWA.woff": {
+    "content_type": "font/woff",
+    "original_url": "http://fonts.gstatic.com/s/lato/v17/S6uyw4BMUTPHjx4wWA.woff",
+    "path": "fonts.gstatic.com/20210118204329/s/lato/v17/S6uyw4BMUTPHjx4wWA.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118204329id_/https://fonts.gstatic.com/s/lato/v17/S6uyw4BMUTPHjxAwWDeu.woff": {
+    "content_type": "font/woff",
+    "original_url": "http://fonts.gstatic.com/s/lato/v17/S6uyw4BMUTPHjxAwWDeu.woff",
+    "path": "fonts.gstatic.com/20210118204329/s/lato/v17/S6uyw4BMUTPHjxAwWDeu.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118211321id_/https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh6UVSwaPHx_p.woff": {
+    "content_type": "font/woff",
+    "path": "fonts.gstatic.com/20210118211321/s/lato/v17/S6u9w4BMUTPHh6UVSwaPHx_p.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118211321id_/https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh6UVSwiPHw.woff": {
+    "content_type": "font/woff",
+    "path": "fonts.gstatic.com/20210118211321/s/lato/v17/S6u9w4BMUTPHh6UVSwiPHw.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118211321id_/https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh7USSwiPHw.woff": {
+    "content_type": "font/woff",
+    "path": "fonts.gstatic.com/20210118211321/s/lato/v17/S6u9w4BMUTPHh7USSwiPHw.woff",
+    "used-by": [
+      {
+        "capture": "20210118205117",
+        "site": "smart-financeology.com",
+        "url": "https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap"
+      }
+    ]
+  }
+}

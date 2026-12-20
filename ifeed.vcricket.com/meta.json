@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20090715050337id_/http://ifeed.vcricket.com/get_scorecard.aspx?sc=SL&sz=120x240&token=123456": {
+    "content_type": "image/gif; charset=utf-8",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "content-length": "6157",
+        "date": "Wed, 15 Jul 2009 05:03:39 GMT",
+        "microsoftofficewebserver": "5.0_Pub",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "ifeed.vcricket.com/20090715050337/get_scorecard.aspx%3Fsc=SL&sz=120x240&token=123456",
+    "used-by": [
+      {
+        "capture": "20110203101410",
+        "site": "pakcricketgrd.com",
+        "url": "http://ifeed.vcricket.com/get_code.aspx?dk=7C0D2B5861B44FE383150E468C93B200&sc=&sz=120x240"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203101410id_/http://ifeed.vcricket.com/get_code.aspx?dk=7C0D2B5861B44FE383150E468C93B200&sc=&sz=120x240": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "ifeed.vcricket.com/20110203101410/get_code.aspx%3Fdk=7C0D2B5861B44FE383150E468C93B200&sc=&sz=120x240",
+    "used-by": [
+      {
+        "capture": "20110203101410",
+        "site": "pakcricketgrd.com",
+        "url": "http://pakcricketgrd.com/"
+      },
+      {
+        "capture": "20110203101410",
+        "site": "pakcricketgrd.com",
+        "url": "http://pakcricketgrd.com/index.html"
+      }
+    ]
+  }
+}

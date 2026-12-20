@@ -1,0 +1,17 @@
+{
+  "https://web.archive.org/web/20110207162355id_/http://images.rottentomatoes.com/images/rtads/srchbox_bg.gif": {
+    "path": "images.rottentomatoes.com/20110207162355/images/rtads/srchbox_bg.gif",
+    "used-by": [
+      {
+        "capture": "20110207155424",
+        "site": "topbillingsite.com",
+        "url": "http://topbillingsite.com/"
+      },
+      {
+        "capture": "20110207155424",
+        "site": "topbillingsite.com",
+        "url": "http://topbillingsite.com/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "https://web.archive.org/web/20121103233159id_/http://www.spiegel.de/images/image-420960-thumbsmall-nnnv.jpg": {
+    "path": "www.spiegel.de/20121103233159/images/image-420960-thumbsmall-nnnv.jpg",
+    "used-by": [
+      {
+        "capture": "20121103234817",
+        "site": "dedrickonline.com",
+        "url": "http://dedrickonline.com/rss_nachrichten.php"
+      },
+      {
+        "capture": "20121103234817",
+        "site": "www.dedrickonline.com",
+        "url": "http://www.dedrickonline.com/rss_nachrichten.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20121103233813id_/http://www.spiegel.de/images/image-420941-thumbsmall-qfxj.jpg": {
+    "path": "www.spiegel.de/20121103233813/images/image-420941-thumbsmall-qfxj.jpg",
+    "used-by": [
+      {
+        "capture": "20121103234817",
+        "site": "dedrickonline.com",
+        "url": "http://dedrickonline.com/rss_nachrichten.php"
+      },
+      {
+        "capture": "20121103234817",
+        "site": "www.dedrickonline.com",
+        "url": "http://www.dedrickonline.com/rss_nachrichten.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131221133405id_/http://www.spiegel.de/images/image-542125-thumbsmall-nrvm.jpg": {
+    "path": "www.spiegel.de/20131221133405/images/image-542125-thumbsmall-nrvm.jpg",
+    "used-by": [
+      {
+        "capture": "20130909142936",
+        "site": "dedrickonline.com",
+        "url": "http://dedrickonline.com/nachrichten.php"
+      },
+      {
+        "capture": "20130909142936",
+        "site": "www.dedrickonline.com",
+        "url": "http://www.dedrickonline.com/nachrichten.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131221133628id_/http://www.spiegel.de/images/image-541999-thumbsmall-vqhb.jpg": {
+    "path": "www.spiegel.de/20131221133628/images/image-541999-thumbsmall-vqhb.jpg",
+    "used-by": [
+      {
+        "capture": "20130909142936",
+        "site": "dedrickonline.com",
+        "url": "http://dedrickonline.com/nachrichten.php"
+      },
+      {
+        "capture": "20130909142936",
+        "site": "www.dedrickonline.com",
+        "url": "http://www.dedrickonline.com/nachrichten.php"
+      }
+    ]
+  }
+}

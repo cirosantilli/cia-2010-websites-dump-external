@@ -1,0 +1,23 @@
+{
+  "https://web.archive.org/web/20101028135047id_/http://media.imeem.com/m/2WpoSyHg8f/aus=false/": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20101028135047id_/http://media.imeem.com/m/n2mDYWfKb-/aus=false/": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20101028135047id_/http://media.imeem.com/m/v77aXvs8b8/aus=false/": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110207154820id_/http://media.imeem.com/m/2WpoSyHg8f/aus=false/": {
+    "status": "failed-cdx-unavailable"
+  },
+  "https://web.archive.org/web/20110207154820id_/http://media.imeem.com/m/n2mDYWfKb-/aus=false/": {
+    "status": "failed-cdx-unavailable"
+  },
+  "https://web.archive.org/web/20110207154820id_/http://media.imeem.com/m/v77aXvs8b8/aus=false/": {
+    "status": "failed-cdx-unavailable"
+  }
+}

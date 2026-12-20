@@ -1,0 +1,316 @@
+{
+  "https://web.archive.org/web/20120206091307id_/http://whoisdomain.kr/forward/img/img_check.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "206",
+        "date": "Mon, 06 Feb 2012 09:13:07 GMT",
+        "etag": "\"240004ff-ce-4a97aa6f4adc0\"",
+        "last-modified": "Tue, 02 Aug 2011 00:15:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20120206091307/forward/img/img_check.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130524055235id_/http://whoisdomain.kr/forward/img/flag_jp.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "352",
+        "date": "Fri, 24 May 2013 05:52:35 GMT",
+        "etag": "\"240004fd-160-4a97aa6f4adc0\"",
+        "last-modified": "Tue, 02 Aug 2011 00:15:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130524055235/forward/img/flag_jp.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/parking_btn.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1532",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abed-5fc-4e009b03da4c0\"",
+        "last-modified": "Wed, 26 Jun 2013 07:35:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/parking_btn.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/parking_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2200",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abe7-898-4e00946067b40\"",
+        "last-modified": "Wed, 26 Jun 2013 07:05:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/parking_logo.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/parking_logo2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4542",
+        "date": "Mon, 15 Jul 2013 18:24:11 GMT",
+        "etag": "\"1c00abe4-11be-4e00946067b40\"",
+        "last-modified": "Wed, 26 Jun 2013 07:05:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/parking_logo2.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/parking_logo3.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3114",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abe5-c2a-4e00946067b40\"",
+        "last-modified": "Wed, 26 Jun 2013 07:05:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/parking_logo3.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/parking_txt.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5767",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abee-1687-4e009b03da4c0\"",
+        "last-modified": "Wed, 26 Jun 2013 07:35:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/parking_txt.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/txt_d2.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2756",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abf3-ac4-4e01a5f0865c0\"",
+        "last-modified": "Thu, 27 Jun 2013 03:29:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/txt_d2.png",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/txt_dom2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1790",
+        "date": "Mon, 15 Jul 2013 18:24:11 GMT",
+        "etag": "\"1c00abea-6fe-4e009b03da4c0\"",
+        "last-modified": "Wed, 26 Jun 2013 07:35:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/txt_dom2.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/txt_m2.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1262",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abf1-4ee-4e01a5ef92380\"",
+        "last-modified": "Thu, 27 Jun 2013 03:29:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/txt_m2.png",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182412id_/http://whoisdomain.kr/forward/img2/txt_y2.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1189",
+        "date": "Mon, 15 Jul 2013 18:24:12 GMT",
+        "etag": "\"1c00abf2-4a5-4e01a5ef92380\"",
+        "last-modified": "Thu, 27 Jun 2013 03:29:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182412/forward/img2/txt_y2.png",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182414id_/http://whoisdomain.kr/forward/img2/parking_input_bg.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1428",
+        "date": "Mon, 15 Jul 2013 18:24:14 GMT",
+        "etag": "\"1c00abef-594-4e01807d3ca80\"",
+        "last-modified": "Thu, 27 Jun 2013 00:42:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130715182414/forward/img2/parking_input_bg.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130720220730id_/http://whoisdomain.kr/forward/": {
+    "content_type": "text/html; charset=utf-8",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6470",
+        "date": "Sat, 20 Jul 2013 22:07:30 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "whoisdomain.kr/20130720220730/forward/index.html",
+    "used-by": [
+      {
+        "capture": "20130717182728",
+        "site": "worldnewscenter.net",
+        "url": "http://worldnewscenter.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130829135844id_/http://whoisdomain.kr/img/banner/view_movie.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3635",
+        "date": "Thu, 29 Aug 2013 13:58:44 GMT",
+        "etag": "\"60e5-e33-4e0968d77d680\"",
+        "last-modified": "Wed, 03 Jul 2013 07:38:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130829135844/img/banner/view_movie.png",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130829165639id_/http://whoisdomain.kr/forward/img/flag_kor.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1036",
+        "date": "Thu, 29 Aug 2013 16:56:39 GMT",
+        "etag": "\"240004fe-40c-4a97aa6f4adc0\"",
+        "last-modified": "Tue, 02 Aug 2011 00:15:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "whoisdomain.kr/20130829165639/forward/img/flag_kor.gif",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  }
+}

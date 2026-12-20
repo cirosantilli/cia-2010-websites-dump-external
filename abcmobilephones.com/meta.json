@@ -1,0 +1,74 @@
+{
+  "https://web.archive.org/web/20101119231326id_/http://abcmobilephones.com/images/ordernoww.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=31536000",
+        "connection": "close",
+        "content-length": "2961",
+        "date": "Fri, 19 Nov 2010 23:13:27 GMT",
+        "expires": "Sat, 19 Nov 2011 23:13:27 GMT",
+        "last-modified": "Sun, 04 May 2008 22:01:54 GMT",
+        "server": "Apache",
+        "vary": "User-Agent",
+        "x-powered-by": "W3 Total Cache/0.9.1.3"
+      }
+    },
+    "path": "abcmobilephones.com/20101119231326/images/ordernoww.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101120184156id_/http://abcmobilephones.com/images/ordernow.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=31536000",
+        "connection": "close",
+        "content-length": "2547",
+        "date": "Sat, 20 Nov 2010 18:41:56 GMT",
+        "expires": "Sun, 20 Nov 2011 18:41:56 GMT",
+        "last-modified": "Mon, 24 Nov 2008 14:19:53 GMT",
+        "server": "Apache",
+        "vary": "User-Agent",
+        "x-powered-by": "W3 Total Cache/0.9.1.3"
+      }
+    },
+    "path": "abcmobilephones.com/20101120184156/images/ordernow.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101120185220id_/http://abcmobilephones.com/images/fedex.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=31536000",
+        "connection": "close",
+        "content-length": "2341",
+        "date": "Sat, 20 Nov 2010 18:52:20 GMT",
+        "expires": "Sun, 20 Nov 2011 18:52:20 GMT",
+        "last-modified": "Sat, 19 Apr 2008 03:46:23 GMT",
+        "server": "Apache",
+        "vary": "User-Agent",
+        "x-powered-by": "W3 Total Cache/0.9.1.3"
+      }
+    },
+    "path": "abcmobilephones.com/20101120185220/images/fedex.gif",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

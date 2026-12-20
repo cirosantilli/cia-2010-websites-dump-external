@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110202191712id_/http://www.perseo.lettere.unipd.it/php/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fsportonline_uk_edition%2Frugby_league%2Frss.xml&num=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110202191719id_/http://www.perseo.lettere.unipd.it/php/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fsportonline_uk_edition%2Frugby_union%2Frss.xml&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110202191739id_/http://www.perseo.lettere.unipd.it/php/feed2js/feed2js.php?src=http%3A%2F%2Fwww.dailyrecord.co.uk%2Fsport%2Frugby-news%2Frss.xml&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110202191829id_/http://www.perseo.lettere.unipd.it/php/feed2js/feed2js.php?src=http%3A%2F%2Fwww.inthewinningzone.com%2Fwz%2FNews%2FRSS-Feed%2FRugby-League%2Fsport70%2F%23&desc=1&targ=y&utf=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  }
+}

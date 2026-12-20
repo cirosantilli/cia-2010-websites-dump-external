@@ -1,0 +1,55 @@
+{
+  "https://web.archive.org/web/20091025205616id_/http://www.kickrss.com/rss2js/feed2js.php?src=http%3A%2F%2Fwww.swimmersworld.com%2Fnews%2Frssfeed&targ=y&utf=y&html=a": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101105030129id_/http://www.kickrss.com/rss2js/feed2js.php?src=http%3A%2F%2Frss.news.yahoo.com%2Frss%2Faptrne&targ=y&utf=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110129091919id_/http://www.kickrss.com/rss2js/feed2js.php?src=http%3A%2F%2Frss.news.yahoo.com%2Frss%2Fworld&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "www.kickrss.com/20110129091919/rss2js/feed2js.php%3Fsrc=http%3A%2F%2Frss.news.yahoo.com%2Frss%2Fworld&targ=y&utf=y&html=a",
+    "used-by": [
+      {
+        "capture": "20110129013730",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110210185502id_/http://www.kickrss.com/rss2js/feed2js.php?src=http%3A%2F%2Fwww.swimnews.com%2Fnews%2Frssfeed&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "www.kickrss.com/20110210185502/rss2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.swimnews.com%2Fnews%2Frssfeed&targ=y&utf=y&html=a",
+    "used-by": [
+      {
+        "capture": "20091025205611",
+        "site": "aquaswimming.com",
+        "url": "http://aquaswimming.com/home.html"
+      },
+      {
+        "capture": "20110221081614",
+        "site": "aquaswimming.com",
+        "url": "http://aquaswimming.com/home.html"
+      },
+      {
+        "capture": "20110221081614",
+        "site": "aquaswimming.com",
+        "url": "http://www.aquaswimming.com/home.html"
+      },
+      {
+        "capture": "20120513042218",
+        "site": "aquaswimming.com",
+        "url": "http://aquaswimming.com/home.html"
+      },
+      {
+        "capture": "20120513042218",
+        "site": "aquaswimming.com",
+        "url": "http://www.aquaswimming.com/home.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120513043500id_/http://www.kickrss.com/rss2js/feed2js.php?src=http%3A%2F%2Fwww.swimmersworld.com%2Fnews%2Frssfeed&targ=y&utf=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  }
+}

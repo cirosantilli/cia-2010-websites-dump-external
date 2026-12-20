@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20110129003253id_/http://www.jpsnet.net/feed2js/feed2js.php?src=http%3A%2F%2Fwww.atpworldtour.com%2FNews%2FNews-Landing.aspx%3Frss%3Dtrue&desc=1&targ=y": {
+    "content_type": "application/javascript",
+    "path": "www.jpsnet.net/20110129003253/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.atpworldtour.com%2FNews%2FNews-Landing.aspx%3Frss%3Dtrue&desc=1&targ=y",
+    "used-by": [
+      {
+        "capture": "20110128080750",
+        "site": "court-masters.com",
+        "url": "http://court-masters.com/atp.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129003306id_/http://www.jpsnet.net/feed2js/feed2js.php?src=http%3A%2F%2Ffeeds.tennis.com%2Ftenniscom-news&desc=1&targ=y": {
+    "content_type": "application/javascript",
+    "path": "www.jpsnet.net/20110129003306/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Ffeeds.tennis.com%2Ftenniscom-news&desc=1&targ=y",
+    "used-by": [
+      {
+        "capture": "20110128080813",
+        "site": "court-masters.com",
+        "url": "http://court-masters.com/wta.html"
+      }
+    ]
+  }
+}

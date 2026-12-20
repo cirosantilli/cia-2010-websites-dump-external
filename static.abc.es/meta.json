@@ -1,0 +1,105 @@
+{
+  "https://web.archive.org/web/20220601005747id_/https://static.abc.es/Media/201102/02/cess_kim_kardashian_01_v--478x350.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "314",
+        "date": "Wed, 01 Jun 2022 00:57:47 GMT",
+        "expires": "Wed, 01 Jun 2022 00:57:47 GMT",
+        "mime-version": "1.0",
+        "server": "AkamaiGHost"
+      },
+      "status": 403
+    }
+  },
+  "https://web.archive.org/web/20220601005807id_/https://static.abc.es/Media/201102/02/agui--644x362.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "278",
+        "date": "Wed, 01 Jun 2022 00:58:07 GMT",
+        "expires": "Wed, 01 Jun 2022 00:58:07 GMT",
+        "mime-version": "1.0",
+        "server": "AkamaiGHost"
+      },
+      "status": 403
+    }
+  },
+  "https://web.archive.org/web/20220601005812id_/https://static.abc.es/Media/201102/02/17133712--644x362.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "282",
+        "date": "Wed, 01 Jun 2022 00:58:12 GMT",
+        "expires": "Wed, 01 Jun 2022 00:58:12 GMT",
+        "mime-version": "1.0",
+        "server": "AkamaiGHost"
+      },
+      "status": 403
+    }
+  },
+  "https://web.archive.org/web/20220601005826id_/https://static.abc.es/Media/02/OBJ1613733_1--478x270.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "279",
+        "date": "Wed, 01 Jun 2022 00:58:26 GMT",
+        "expires": "Wed, 01 Jun 2022 00:58:26 GMT",
+        "mime-version": "1.0",
+        "server": "AkamaiGHost"
+      },
+      "status": 403
+    }
+  },
+  "https://web.archive.org/web/20220601005828id_/https://static.abc.es/Media/201102/02/brasil--478x270.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "280",
+        "date": "Wed, 01 Jun 2022 00:58:28 GMT",
+        "expires": "Wed, 01 Jun 2022 00:58:28 GMT",
+        "mime-version": "1.0",
+        "server": "AkamaiGHost"
+      },
+      "status": 403
+    }
+  },
+  "https://web.archive.org/web/20220601005831id_/https://static.abc.es/Media/201102/02/pedrosa--644x362.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "281",
+        "date": "Wed, 01 Jun 2022 00:58:31 GMT",
+        "expires": "Wed, 01 Jun 2022 00:58:31 GMT",
+        "mime-version": "1.0",
+        "server": "AkamaiGHost"
+      },
+      "status": 403
+    }
+  },
+  "https://web.archive.org/web/20240321111219id_/http://www.abc.es/Media/201102/02/brasil--478x270.jpg": {
+    "original_url": "https://static.abc.es/Media/201102/02/brasil--478x270.jpg",
+    "path": "static.abc.es/20240321111219/Media/201102/02/brasil--478x270.jpg",
+    "used-by": [
+      {
+        "capture": "20110202162036",
+        "site": "lanoticiasdehoyelinforme.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.abc.es%2Frss%2Ffeeds%2FabcPortada.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240321111219id_/https://static.abc.es/Media/201102/02/brasil--478x270.jpg": {
+    "http": {
+      "headers": {
+        "access-control-allow-origin": "*",
+        "cache-control": "private, max-age=300",
+        "connection": "keep-alive",
+        "content-length": "22300",
+        "date": "Thu, 21 Mar 2024 11:12:19 GMT",
+        "expires": "Thu, 21 Mar 2024 11:17:19 GMT",
+        "last-modified": "Wed, 20 Mar 2019 14:04:53 GMT",
+        "server": "Akamai Image Server"
+      }
+    }
+  }
+}

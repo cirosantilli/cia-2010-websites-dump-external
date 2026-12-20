@@ -1,0 +1,123 @@
+{
+  "https://web.archive.org/web/20110129010144id_/http://nt0.ggpht.com/news/tbn/mFp7Tasml53fLM/6.jpg": {
+    "http": {
+      "headers": {
+        "age": "1468",
+        "cache-control": "public, max-age=604800",
+        "content-length": "2231",
+        "date": "Sat, 29 Jan 2011 00:37:16 GMT",
+        "expires": "Sat, 05 Feb 2011 00:37:16 GMT",
+        "last-modified": "Fri, 28 Jan 2011 17:28:06 GMT",
+        "server": "News image server",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "nt0.ggpht.com/20110129010144/news/tbn/mFp7Tasml53fLM/6.jpg",
+    "used-by": [
+      {
+        "capture": "20110129020151",
+        "site": "gdgtsource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews.google.com%2Fnews%3Fpz%3D1%26cf%3Dall%26ned%3Dus%26hl%3Den%26topic%3Dt%26output%3Drss&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129022902id_/http://nt0.ggpht.com/news/tbn/iHDGmUCqSk1EjM/6.jpg": {
+    "http": {
+      "headers": {
+        "age": "6117",
+        "cache-control": "public, max-age=604800",
+        "content-length": "2668",
+        "date": "Sat, 29 Jan 2011 00:47:05 GMT",
+        "expires": "Sat, 05 Feb 2011 00:47:05 GMT",
+        "last-modified": "Fri, 28 Jan 2011 10:31:20 GMT",
+        "server": "News image server",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "nt0.ggpht.com/20110129022902/news/tbn/iHDGmUCqSk1EjM/6.jpg",
+    "used-by": [
+      {
+        "capture": "20110129020151",
+        "site": "gdgtsource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews.google.com%2Fnews%3Fpz%3D1%26cf%3Dall%26ned%3Dus%26hl%3Den%26topic%3Dt%26output%3Drss&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203023744id_/http://nt0.ggpht.com/news/tbn/BJUgdirKZHRq3M/0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203023744id_/http://nt0.ggpht.com/news/tbn/jNjAy0i7jHKIWM/0.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110208115013id_/http://nt0.ggpht.com/news/tbn/8Iby-SrXw3HrWM/6.jpg": {
+    "http": {
+      "headers": {
+        "age": "3617",
+        "cache-control": "public, max-age=604800",
+        "content-length": "1813",
+        "date": "Tue, 08 Feb 2011 10:49:55 GMT",
+        "expires": "Tue, 15 Feb 2011 10:49:55 GMT",
+        "last-modified": "Mon, 07 Feb 2011 10:56:37 GMT",
+        "server": "News image server",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "nt0.ggpht.com/20110208115013/news/tbn/8Iby-SrXw3HrWM/6.jpg",
+    "used-by": [
+      {
+        "capture": "20110208114544",
+        "site": "yellow-chair-report.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews.google.com%2F%3Fned%3Dus%26topic%3Dw%26output%3Drss&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130328030437id_/http://nt0.ggpht.com/news/tbn/eKPdxNLo1P6j8M/0.jpg": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=5",
+        "content-length": "43",
+        "date": "Thu, 28 Mar 2013 03:04:37 GMT",
+        "expires": "Thu, 28 Mar 2013 03:04:42 GMT",
+        "server": "News image server v2 (event-driven)",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "nt0.ggpht.com/20130328030437/news/tbn/eKPdxNLo1P6j8M/0.jpg",
+    "used-by": [
+      {
+        "capture": "20110129015813",
+        "site": "noticiastodoslosdias.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews.google.com%2Fnews%3Fned%3Des%26output%3Drss&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130328030438id_/http://nt0.ggpht.com/news/tbn/tMQ4fEQAn9RX7M/0.jpg": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=5",
+        "content-length": "43",
+        "date": "Thu, 28 Mar 2013 03:04:38 GMT",
+        "expires": "Thu, 28 Mar 2013 03:04:43 GMT",
+        "server": "News image server v2 (event-driven)",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "nt0.ggpht.com/20130328030438/news/tbn/tMQ4fEQAn9RX7M/0.jpg",
+    "used-by": [
+      {
+        "capture": "20110129015813",
+        "site": "noticiastodoslosdias.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews.google.com%2Fnews%3Fned%3Des%26output%3Drss&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

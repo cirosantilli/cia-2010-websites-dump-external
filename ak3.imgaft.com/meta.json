@@ -1,0 +1,152 @@
+{
+  "https://web.archive.org/web/20130618175001id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20130618175001/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20130621201852",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130622095527id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130622095527/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20130621201852",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130628205656id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130628205656/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20130701040725",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130702152042id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20130702152042/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20130701040725",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      },
+      {
+        "capture": "20130701083746",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130703173459id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130703173459/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20130701083746",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130802151551id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20130802151551/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20130812122656",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130813062019id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130813062019/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20130812122656",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130916020805id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130916020805/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20130917112315",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130916021003id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20130916021003/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20130917112315",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130929041455id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20130929041455/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20130929122001",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130929041500id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20130929041500/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20130929122001",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131028235807id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20131028235807/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20131106110650",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131110121923id_/http://ak3.imgaft.com/images/WSB7_v1.jpg": {
+    "path": "ak3.imgaft.com/20131110121923/images/WSB7_v1.jpg",
+    "used-by": [
+      {
+        "capture": "20131107050834",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131110121923id_/http://ak3.imgaft.com/images/soc_1.jpg": {
+    "path": "ak3.imgaft.com/20131110121923/images/soc_1.jpg",
+    "used-by": [
+      {
+        "capture": "20131106110650",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      },
+      {
+        "capture": "20131107050834",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  }
+}

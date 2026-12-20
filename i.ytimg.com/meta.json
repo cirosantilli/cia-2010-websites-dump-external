@@ -1,0 +1,203 @@
+{
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/1MMXp8t6huQ/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/9tSL6xXvVvs/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/AYo8PbzyjGo/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/BomqfJE8Ggk/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/EIgomsljjGM/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/KtSnkyAJTIk/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/MvQjsyXRW2A/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/Op5N7e5sY0c/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/T0HhCYYtoaM/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/THklmFCfdws/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/VdzIm4az2JM/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/WYhH_pTvaAI/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/ZZxfhJY2E1M/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/f-2vE8Poc-E/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/jxpXm4P2iyw/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/mJo9GB_uPCg/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/sS621MZ6VP4/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/soaGrtf0490/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/wanyOrmGeMk/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110205005554id_/http://i.ytimg.com/vi/xoP1l5dnTbs/default.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20220513200337id_/http://i.ytimg.com/vi/T5uwNiTvOrw/default.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=7200",
+        "content-length": "4834",
+        "cross-origin-opener-policy-report-only": "same-origin; report-to=\"youtube\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Fri, 13 May 2022 20:03:37 GMT",
+        "etag": "\"0\"",
+        "expires": "Fri, 13 May 2022 22:03:37 GMT",
+        "report-to": "{\"group\":\"youtube\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube\"}]}",
+        "server": "sffe",
+        "timing-allow-origin": "*",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "i.ytimg.com/20220513200337/vi/T5uwNiTvOrw/default.jpg",
+    "used-by": [
+      {
+        "capture": "20110205005554",
+        "site": "pakcricketgrd.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.youtube.com%2Frss%2Ftag%2Fpakistan%252520cricket.rss&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513200337id_/http://i.ytimg.com/vi/bZ4qYRXQ62s/default.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=7200",
+        "content-length": "4372",
+        "cross-origin-opener-policy-report-only": "same-origin; report-to=\"youtube\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Fri, 13 May 2022 20:03:37 GMT",
+        "etag": "\"0\"",
+        "expires": "Fri, 13 May 2022 22:03:37 GMT",
+        "report-to": "{\"group\":\"youtube\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube\"}]}",
+        "server": "sffe",
+        "timing-allow-origin": "*",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "i.ytimg.com/20220513200337/vi/bZ4qYRXQ62s/default.jpg",
+    "used-by": [
+      {
+        "capture": "20110205005554",
+        "site": "pakcricketgrd.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.youtube.com%2Frss%2Ftag%2Fpakistan%252520cricket.rss&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513200337id_/http://i.ytimg.com/vi/pYrq49zYNx4/default.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=7200",
+        "content-length": "4865",
+        "cross-origin-opener-policy-report-only": "same-origin; report-to=\"youtube\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Fri, 13 May 2022 20:03:37 GMT",
+        "etag": "\"0\"",
+        "expires": "Fri, 13 May 2022 22:03:37 GMT",
+        "report-to": "{\"group\":\"youtube\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube\"}]}",
+        "server": "sffe",
+        "timing-allow-origin": "*",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "i.ytimg.com/20220513200337/vi/pYrq49zYNx4/default.jpg",
+    "used-by": [
+      {
+        "capture": "20110205005554",
+        "site": "pakcricketgrd.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.youtube.com%2Frss%2Ftag%2Fpakistan%252520cricket.rss&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513200338id_/http://i.ytimg.com/vi/MN2avFfrf1k/default.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "2",
+        "cache-control": "public, max-age=7200",
+        "content-length": "3262",
+        "cross-origin-opener-policy-report-only": "same-origin; report-to=\"youtube\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Fri, 13 May 2022 20:03:36 GMT",
+        "etag": "\"0\"",
+        "expires": "Fri, 13 May 2022 22:03:36 GMT",
+        "report-to": "{\"group\":\"youtube\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube\"}]}",
+        "server": "sffe",
+        "timing-allow-origin": "*",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "i.ytimg.com/20220513200338/vi/MN2avFfrf1k/default.jpg",
+    "used-by": [
+      {
+        "capture": "20110205005554",
+        "site": "pakcricketgrd.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.youtube.com%2Frss%2Ftag%2Fpakistan%252520cricket.rss&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230629221133id_/http://i.ytimg.com/vi/bFVUOrq_UtU/default.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=7200",
+        "content-length": "4838",
+        "cross-origin-opener-policy-report-only": "same-origin; report-to=\"youtube\"",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Thu, 29 Jun 2023 22:11:33 GMT",
+        "etag": "\"1657650275\"",
+        "expires": "Fri, 30 Jun 2023 00:11:33 GMT",
+        "report-to": "{\"group\":\"youtube\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/youtube\"}]}",
+        "server": "sffe",
+        "timing-allow-origin": "*",
+        "vary": "Origin",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "i.ytimg.com/20230629221133/vi/bFVUOrq_UtU/default.jpg",
+    "used-by": [
+      {
+        "capture": "20110205005554",
+        "site": "pakcricketgrd.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.youtube.com%2Frss%2Ftag%2Fpakistan%252520cricket.rss&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "https://web.archive.org/web/20130424115156id_/http://cdn.investingchannel.com/ic_postscribe.min.js": {
+    "path": "cdn.investingchannel.com/20130424115156/ic_postscribe.min.js",
+    "used-by": [
+      {
+        "capture": "20130421140856",
+        "site": "atomworldnews.com",
+        "url": "http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130424115250id_/http://cdn.investingchannel.com/ic_htmlParser.min.js": {
+    "path": "cdn.investingchannel.com/20130424115250/ic_htmlParser.min.js",
+    "used-by": [
+      {
+        "capture": "20130421140856",
+        "site": "atomworldnews.com",
+        "url": "http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130606190301id_/http://cdn.investingchannel.com/ic_htmlParser.min.js": {
+    "path": "cdn.investingchannel.com/20130606190301/ic_htmlParser.min.js",
+    "used-by": [
+      {
+        "capture": "20130608160329",
+        "site": "worldfinancetoday.net",
+        "url": "http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130606190303id_/http://cdn.investingchannel.com/ic_postscribe.min.js": {
+    "path": "cdn.investingchannel.com/20130606190303/ic_postscribe.min.js",
+    "used-by": [
+      {
+        "capture": "20130608160329",
+        "site": "worldfinancetoday.net",
+        "url": "http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad"
+      }
+    ]
+  }
+}

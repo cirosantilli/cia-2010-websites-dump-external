@@ -1,0 +1,80 @@
+{
+  "https://web.archive.org/web/20110203001429id_/http://vortex.accuweather.com/adcbin/netweather_v2/backgrounds/spring1_120x60_bg.jpg": {
+    "path": "vortex.accuweather.com/20110203001429/adcbin/netweather_v2/backgrounds/spring1_120x60_bg.jpg",
+    "used-by": [
+      {
+        "capture": "20110203000411",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/"
+      },
+      {
+        "capture": "20110203000411",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205000820id_/http://vortex.accuweather.com/adcbin/netweather_v2/backgrounds/clouds_180x150_bg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=15",
+        "connection": "close",
+        "content-length": "3312",
+        "date": "Sat, 05 Feb 2011 00:08:20 GMT",
+        "etag": "\"115a795a7eac81:2a0\"",
+        "host": "origin4",
+        "last-modified": "Tue, 09 Oct 2007 14:11:58 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "vortex.accuweather.com/20110205000820/adcbin/netweather_v2/backgrounds/clouds_180x150_bg.jpg",
+    "used-by": [
+      {
+        "capture": "20110210112158",
+        "site": "sports-africa.com",
+        "url": "http://sports-africa.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110207124201id_/http://vortex.accuweather.com/adcbin/netweather_v2/backgrounds/spring1_120x60_bg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=298",
+        "connection": "close",
+        "content-length": "1289",
+        "date": "Mon, 07 Feb 2011 12:42:02 GMT",
+        "etag": "\"0119ab12a55c71:2a0\"",
+        "host": "origin4",
+        "last-modified": "Tue, 20 Feb 2007 20:07:06 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "vortex.accuweather.com/20110207124201/adcbin/netweather_v2/backgrounds/spring1_120x60_bg.jpg",
+    "used-by": [
+      {
+        "capture": "20110208203025",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130616020013id_/http://vortex.accuweather.com/adcbin/netweather_v2/backgrounds/spring1_120x60_bg.jpg": {
+    "path": "vortex.accuweather.com/20130616020013/adcbin/netweather_v2/backgrounds/spring1_120x60_bg.jpg",
+    "used-by": [
+      {
+        "capture": "20130615124747",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/"
+      },
+      {
+        "capture": "20130615124747",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "https://web.archive.org/web/20110203012743id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/fortune/2010/05/26/f_tm_zuckerberg_facebook_privacy.fortune%5C": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110203012743id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/04/29/tm_blackberry_iphone_android.fortune%5C": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110203012743id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/05/07/tm_adobe_apple.fortune%5C": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110203012743id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/05/19/f_tm_google_io_html5.fortune%5C": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110203012743id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/05/21/tm_microsoft_mobile.fortune%5C": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110203012743id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/06/04/f_tm_ipad_killer.cnnmoney%5C": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110203022335id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/05/21/tm_microsoft_mobile.fortune": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3600",
+        "connection": "close",
+        "content-length": "45237",
+        "date": "Thu, 03 Feb 2011 02:23:35 GMT",
+        "expires": "Thu, 03 Feb 2011 03:23:35 GMT",
+        "last-modified": "Tue, 01 Jun 2010 15:38:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "i.cdn.turner.com/20110203022335/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf%3Fcontext=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F05%2F21%2Ftm_microsoft_mobile.fortune",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204194126id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/fortune/2010/05/26/f_tm_zuckerberg_facebook_privacy.fortune": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3600",
+        "connection": "close",
+        "content-length": "45120",
+        "date": "Fri, 04 Feb 2011 19:41:26 GMT",
+        "expires": "Fri, 04 Feb 2011 20:41:26 GMT",
+        "last-modified": "Thu, 03 Feb 2011 16:03:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "i.cdn.turner.com/20110204194126/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf%3Fcontext=embed&videoId=%2Fvideo%2Ffortune%2F2010%2F05%2F26%2Ff_tm_zuckerberg_facebook_privacy.fortune",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240118193923id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/06/04/f_tm_ipad_killer.cnnmoney": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F06%2F04%2Ff_tm_ipad_killer.cnnmoney",
+    "path": "i.cdn.turner.com/20240118193923/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf%3Fcontext=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F06%2F04%2Ff_tm_ipad_killer.cnnmoney",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240118193924id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/05/19/f_tm_google_io_html5.fortune": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F05%2F19%2Ff_tm_google_io_html5.fortune",
+    "path": "i.cdn.turner.com/20240118193924/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf%3Fcontext=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F05%2F19%2Ff_tm_google_io_html5.fortune",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240118193926id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/04/29/tm_blackberry_iphone_android.fortune": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F04%2F29%2Ftm_blackberry_iphone_android.fortune",
+    "path": "i.cdn.turner.com/20240118193926/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf%3Fcontext=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F04%2F29%2Ftm_blackberry_iphone_android.fortune",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250528151448id_/http://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=/video/technology/2010/05/07/tm_adobe_apple.fortune": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://i.cdn.turner.com/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf?context=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F05%2F07%2Ftm_adobe_apple.fortune",
+    "path": "i.cdn.turner.com/20250528151448/money/.element/apps/cvp/4.0/swf/cnn_money_384x216_embed.swf%3Fcontext=embed&videoId=%2Fvideo%2Ftechnology%2F2010%2F05%2F07%2Ftm_adobe_apple.fortune",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

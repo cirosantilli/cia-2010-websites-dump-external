@@ -1,0 +1,43 @@
+{
+  "https://web.archive.org/web/20080110065426id_/https://a12.alphagodaddy.com/hosting_ads/gd01.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1327",
+        "date": "Thu, 10 Jan 2008 06:54:26 GMT",
+        "etag": "\"10393a-52f-4638ca1d\"",
+        "last-modified": "Wed, 02 May 2007 17:27:57 GMT",
+        "server": "Apache/1.3.34 (Unix) PHP/5.1.2 mod_ssl/2.8.25 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "a12.alphagodaddy.com/20080110065426/hosting_ads/gd01.js",
+    "used-by": [
+      {
+        "capture": "20080101113019",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080101152622",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080106074520",
+        "site": "arabicnewsonline.com",
+        "url": "http://www.arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080109182923",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080110133322",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      }
+    ]
+  }
+}

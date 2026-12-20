@@ -1,0 +1,233 @@
+{
+  "https://web.archive.org/web/20110202132141id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "close",
+        "content-length": "6475",
+        "date": "Wed, 02 Feb 2011 13:21:41 GMT",
+        "expires": "Wed, 02 Feb 2011 13:21:41 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMD1=AAEDTE1JWkQAAP5rAANAUAECAAABN09NSVplAAF0TAAC0ekBAgAAATl-TUlaTgABf5YAAthUAQEA;domain=casalemedia.com;path=/;expires=Fri, 04 Mar 2011 13:21:41 GMT"
+      }
+    },
+    "path": "as.casalemedia.com/20110202132141/sd%3Fs=95308&f=1",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202135512id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "close",
+        "content-length": "6473",
+        "date": "Wed, 02 Feb 2011 13:55:12 GMT",
+        "expires": "Wed, 02 Feb 2011 13:55:12 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMD1=AAEDTE1JYjwAAP5rAANAUAEBAAABN09NSWJAAAF0TAAC0ekBAQAAATl-TUliMgABf5YAAthUAQEA;domain=casalemedia.com;path=/;expires=Fri, 04 Mar 2011 13:55:12 GMT"
+      }
+    },
+    "path": "as.casalemedia.com/20110202135512/sd%3Fs=95308&f=1",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110621224145id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "close",
+        "content-length": "236",
+        "date": "Tue, 21 Jun 2011 22:41:45 GMT",
+        "expires": "Tue, 21 Jun 2011 22:41:45 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPP=031;domain=casalemedia.com;path=/;expires=Mon, 19 Sep 2011 22:41:45 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20121019020248id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "path": "as.casalemedia.com/20121019020248/sd%3Fs=95308&f=1&C=1",
+    "used-by": [
+      {
+        "capture": "20121019010113",
+        "site": "www.sayaara-auto.com",
+        "url": "http://www.sayaara-auto.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20121101021124id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "path": "as.casalemedia.com/20121101021124/sd%3Fs=95308&f=1",
+    "used-by": [
+      {
+        "capture": "20121025143532",
+        "site": "www.sayaara-auto.com",
+        "url": "http://www.sayaara-auto.com/forums.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130506090918id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Mon, 06 May 2013 09:09:18 GMT",
+        "expires": "Mon, 06 May 2013 09:09:18 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPP=010;domain=casalemedia.com;path=/;expires=Sun, 04 Aug 2013 09:09:18 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130621223622id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "path": "as.casalemedia.com/20130621223622/sd%3Fs=95308&f=1&C=1",
+    "used-by": [
+      {
+        "capture": "20130621201852",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130701050353id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "path": "as.casalemedia.com/20130701050353/sd%3Fs=95308&f=1&C=1",
+    "used-by": [
+      {
+        "capture": "20130701040725",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130701090447id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "path": "as.casalemedia.com/20130701090447/sd%3Fs=95308&f=1&C=1",
+    "used-by": [
+      {
+        "capture": "20130701083746",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130719173943id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Fri, 19 Jul 2013 17:39:43 GMT",
+        "expires": "Fri, 19 Jul 2013 17:39:43 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPS=174;domain=casalemedia.com;path=/;expires=Thu, 17 Oct 2013 17:39:43 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130722064516id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Mon, 22 Jul 2013 06:45:16 GMT",
+        "expires": "Mon, 22 Jul 2013 06:45:16 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPS=174;domain=casalemedia.com;path=/;expires=Sun, 20 Oct 2013 06:45:16 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130728153746id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Sun, 28 Jul 2013 15:37:46 GMT",
+        "expires": "Sun, 28 Jul 2013 15:37:46 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPS=175;domain=casalemedia.com;path=/;expires=Sat, 26 Oct 2013 15:37:46 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130728214355id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Sun, 28 Jul 2013 21:43:55 GMT",
+        "expires": "Sun, 28 Jul 2013 21:43:55 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPS=175;domain=casalemedia.com;path=/;expires=Sat, 26 Oct 2013 21:43:55 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130728224432id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "236",
+        "date": "Sun, 28 Jul 2013 22:44:32 GMT",
+        "expires": "Sun, 28 Jul 2013 22:44:32 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"NOI DSP COR DEVa TAIa OUR BUS UNI\"",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "CMPS=175;domain=casalemedia.com;path=/;expires=Sat, 26 Oct 2013 22:44:32 GMT"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130812122239id_/http://as.casalemedia.com/sd?s=95308&f=1": {
+    "content_type": "application/javascript",
+    "original_url": "http://as.casalemedia.com/sd?s=95308&f=1&C=1",
+    "path": "as.casalemedia.com/20130812122239/sd%3Fs=95308&f=1&C=1",
+    "used-by": [
+      {
+        "capture": "20130812122656",
+        "site": "www.mygadgettech.com",
+        "url": "http://www.mygadgettech.com/"
+      }
+    ]
+  }
+}

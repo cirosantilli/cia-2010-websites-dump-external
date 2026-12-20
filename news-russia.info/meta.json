@@ -1,0 +1,170 @@
+{
+  "https://web.archive.org/web/20120625083533id_/http://news-russia.info/uploads/posts/2011-02/1297154962_1347871_20110208104904.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "9042",
+        "date": "Mon, 25 Jun 2012 08:35:33 GMT",
+        "etag": "\"282f966-2352-4d51035c\"",
+        "last-modified": "Tue, 08 Feb 2011 08:48:28 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120625083533/uploads/posts/2011-02/1297154962_1347871_20110208104904.jpg",
+    "used-by": [
+      {
+        "capture": "20110208190649",
+        "site": "newsintheworld-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&num=1&desc=0&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040024id_/http://news-russia.info/uploads/posts/2011-02/1296982499_73595.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5354",
+        "date": "Wed, 27 Jun 2012 04:00:24 GMT",
+        "etag": "\"282f962-14ea-4d4e61b7\"",
+        "last-modified": "Sun, 06 Feb 2011 08:54:15 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040024/uploads/posts/2011-02/1296982499_73595.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040024id_/http://news-russia.info/uploads/posts/2011-02/1297066993_gary.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "8019",
+        "date": "Wed, 27 Jun 2012 04:00:24 GMT",
+        "etag": "\"282f964-1f53-4d4fab92\"",
+        "last-modified": "Mon, 07 Feb 2011 08:21:38 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040024/uploads/posts/2011-02/1297066993_gary.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040025id_/http://news-russia.info/uploads/posts/2011-02/1296808066_1234220856_saint_valentines_day__the_bright_red_hea.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "12373",
+        "date": "Wed, 27 Jun 2012 04:00:25 GMT",
+        "etag": "\"282f95e-3055-4d4bb880\"",
+        "last-modified": "Fri, 04 Feb 2011 08:27:44 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040025/uploads/posts/2011-02/1296808066_1234220856_saint_valentines_day__the_bright_red_hea.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040025id_/http://news-russia.info/uploads/posts/2011-02/1296896801_hodorkovskii.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "9339",
+        "date": "Wed, 27 Jun 2012 04:00:25 GMT",
+        "etag": "\"282f960-247b-4d4d12e1\"",
+        "last-modified": "Sat, 05 Feb 2011 09:05:37 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040025/uploads/posts/2011-02/1296896801_hodorkovskii.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040027id_/http://news-russia.info/uploads/posts/2011-02/1296634926_p4061406.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "9727",
+        "date": "Wed, 27 Jun 2012 04:00:27 GMT",
+        "etag": "\"282f95a-25ff-4d4913e5\"",
+        "last-modified": "Wed, 02 Feb 2011 08:20:53 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040027/uploads/posts/2011-02/1296634926_p4061406.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040027id_/http://news-russia.info/uploads/posts/2011-02/1296723018_p_f.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "9771",
+        "date": "Wed, 27 Jun 2012 04:00:26 GMT",
+        "etag": "\"282f95c-262b-4d4a6c0b\"",
+        "last-modified": "Thu, 03 Feb 2011 08:49:15 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040027/uploads/posts/2011-02/1296723018_p_f.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120627040028id_/http://news-russia.info/uploads/posts/2011-02/1296548899_annachapmandollcrimsdier22.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "9603",
+        "date": "Wed, 27 Jun 2012 04:00:28 GMT",
+        "etag": "\"282f958-2583-4d47c3e7\"",
+        "last-modified": "Tue, 01 Feb 2011 08:27:19 GMT",
+        "server": "nginx/1.0.8"
+      }
+    },
+    "path": "news-russia.info/20120627040028/uploads/posts/2011-02/1296548899_annachapmandollcrimsdier22.jpg",
+    "used-by": [
+      {
+        "capture": "20110207094737",
+        "site": "todaysnewsandweather-ru.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fnews-russia.info%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

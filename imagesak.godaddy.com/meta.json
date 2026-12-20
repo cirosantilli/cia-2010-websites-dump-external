@@ -1,0 +1,203 @@
+{
+  "https://web.archive.org/web/20110202123808id_/http://imagesak.godaddy.com/aaa/help/hlp_botrt.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "151",
+        "date": "Wed, 02 Feb 2011 12:38:08 GMT",
+        "etag": "\"60e7ad8d01cc81:1158\"",
+        "last-modified": "Thu, 01 Nov 2007 21:47:48 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202123808/aaa/help/hlp_botrt.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202144929id_/http://imagesak.godaddy.com/assets/spc_trans.gif": {
+    "original_url": "https://imagesak.godaddy.com/assets/spc_trans.gif",
+    "path": "imagesak.godaddy.com/20110202144929/assets/spc_trans.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202144929id_/https://imagesak.godaddy.com/assets/spc_trans.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 14:49:36 GMT",
+        "etag": "\"0eb119724d5c51:d56\"",
+        "last-modified": "Thu, 20 Oct 2005 03:15:58 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202152627id_/http://imagesak.godaddy.com/aaa/help/hlp_botlft.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "97",
+        "date": "Wed, 02 Feb 2011 15:26:27 GMT",
+        "etag": "\"5c2836cfd01cc81:d56\"",
+        "last-modified": "Thu, 01 Nov 2007 21:47:33 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202152627/aaa/help/hlp_botlft.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152635id_/http://imagesak.godaddy.com/aaa/help/hlp_toplft.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "95",
+        "date": "Wed, 02 Feb 2011 15:26:35 GMT",
+        "etag": "\"a0e1cab5d01cc81:cbe\"",
+        "last-modified": "Thu, 01 Nov 2007 21:46:50 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202152635/aaa/help/hlp_toplft.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152647id_/http://imagesak.godaddy.com/aaa/help/hlp_top.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "44",
+        "date": "Wed, 02 Feb 2011 15:26:47 GMT",
+        "etag": "\"1a59d667d11cc81:d56\"",
+        "last-modified": "Thu, 01 Nov 2007 21:51:49 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202152647/aaa/help/hlp_top.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152651id_/http://imagesak.godaddy.com/aaa/help/hlp_bot.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "63",
+        "date": "Wed, 02 Feb 2011 15:26:51 GMT",
+        "etag": "\"7829a6fd11cc81:1158\"",
+        "last-modified": "Thu, 01 Nov 2007 21:49:21 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202152651/aaa/help/hlp_bot.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152712id_/http://imagesak.godaddy.com/aaa/help/hlp_toprt.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "100",
+        "date": "Wed, 02 Feb 2011 15:27:12 GMT",
+        "etag": "\"c8faf9c2d01cc81:1072\"",
+        "last-modified": "Thu, 01 Nov 2007 21:47:12 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202152712/aaa/help/hlp_toprt.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202152723id_/http://imagesak.godaddy.com/aaa/help/hlp_sidelft.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 15:27:23 GMT",
+        "etag": "\"f02e974fdc1cc81:cbe\"",
+        "last-modified": "Thu, 01 Nov 2007 23:09:53 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202152723/aaa/help/hlp_sidelft.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202174522id_/http://imagesak.godaddy.com/aaa/help/hlp_sidert.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3888000",
+        "connection": "close",
+        "content-length": "63",
+        "date": "Wed, 02 Feb 2011 17:45:22 GMT",
+        "etag": "\"603da5adc1cc81:1158\"",
+        "last-modified": "Thu, 01 Nov 2007 23:10:10 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "imagesak.godaddy.com/20110202174522/aaa/help/hlp_sidert.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  }
+}

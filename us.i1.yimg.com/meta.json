@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20100513093629id_/http://us.i1.yimg.com/us.yimg.com/i/us/search/ysan/ysanlogo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2403",
+        "date": "Thu, 13 May 2010 09:36:29 GMT",
+        "expires": "Thu, 13 May 2010 09:36:29 GMT",
+        "last-modified": "Fri, 15 Apr 1994 00:00:00 GMT",
+        "server": "YTS/1.17.8"
+      }
+    },
+    "path": "us.i1.yimg.com/20100513093629/us.yimg.com/i/us/search/ysan/ysanlogo.gif",
+    "used-by": [
+      {
+        "capture": "20100513215752",
+        "site": "leactualites.com",
+        "url": "http://leactualites.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202110831id_/http://us.i1.yimg.com/us.yimg.com/i/us/search/ysan/ysanlogo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2403",
+        "date": "Wed, 02 Feb 2011 11:08:31 GMT",
+        "expires": "Wed, 02 Feb 2011 11:08:31 GMT",
+        "last-modified": "Fri, 15 Apr 1994 00:00:00 GMT",
+        "server": "YTS/1.17.23.1"
+      }
+    },
+    "path": "us.i1.yimg.com/20110202110831/us.yimg.com/i/us/search/ysan/ysanlogo.gif",
+    "used-by": [
+      {
+        "capture": "20110202020915",
+        "site": "leactualites.com",
+        "url": "http://leactualites.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202182606id_/http://us.i1.yimg.com/us.yimg.com/i/us/search/ysan/ysanlogo.gif": {
+    "path": "us.i1.yimg.com/20110202182606/us.yimg.com/i/us/search/ysan/ysanlogo.gif",
+    "used-by": [
+      {
+        "capture": "20110202183115",
+        "site": "theinternationalworld.com",
+        "url": "http://theinternationalworld.com/"
+      },
+      {
+        "capture": "20110202183115",
+        "site": "theinternationalworld.com",
+        "url": "http://theinternationalworld.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205133503id_/http://us.i1.yimg.com/us.yimg.com/i/us/search/ysan/ysanlogo.gif": {
+    "path": "us.i1.yimg.com/20110205133503/us.yimg.com/i/us/search/ysan/ysanlogo.gif",
+    "used-by": [
+      {
+        "capture": "20110208063554",
+        "site": "newscentertoday.com",
+        "url": "http://newscentertoday.com/"
+      },
+      {
+        "capture": "20110208063554",
+        "site": "newscentertoday.com",
+        "url": "http://newscentertoday.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110318085143id_/http://us.i1.yimg.com/us.yimg.com/i/us/search/ysan/ysanlogo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2403",
+        "date": "Fri, 18 Mar 2011 08:51:43 GMT",
+        "expires": "Fri, 18 Mar 2011 08:51:43 GMT",
+        "last-modified": "Fri, 15 Apr 1994 00:00:00 GMT",
+        "server": "YTS/1.19.5"
+      }
+    },
+    "path": "us.i1.yimg.com/20110318085143/us.yimg.com/i/us/search/ysan/ysanlogo.gif",
+    "used-by": [
+      {
+        "capture": "20110319102753",
+        "site": "leactualites.com",
+        "url": "http://leactualites.com/"
+      }
+    ]
+  }
+}

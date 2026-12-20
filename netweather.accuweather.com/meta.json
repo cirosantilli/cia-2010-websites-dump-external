@@ -1,0 +1,78 @@
+{
+  "https://web.archive.org/web/20110204232154id_/http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self": {
+    "content_type": "application/javascript",
+    "path": "netweather.accuweather.com/20110204232154/adcbin/netweather_v2/netweatherV2.asp%3Fpartner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self",
+    "used-by": [
+      {
+        "capture": "20110203000411",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/"
+      },
+      {
+        "capture": "20110203000411",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211032349id_/http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=1&zipcode=AFR%7CNG%7CNI000%7CABUJA%7C&lang=eng&size=8&theme=&metric=0&target=_self": {
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=3000",
+        "connection": "close",
+        "date": "Fri, 11 Feb 2011 03:23:49 GMT",
+        "expires": "Fri, 11 Feb 2011 04:13:50 GMT",
+        "server": "PWS/1.7.1.2",
+        "x-px": "ms dal-lv3-n23 ( dal-lv3-n25), ms dal-lv3-n25 ( origin>CONN)"
+      }
+    },
+    "path": "netweather.accuweather.com/20110211032349/adcbin/netweather_v2/netweatherV2.asp%3Fpartner=netweather&tStyle=normal&logo=1&zipcode=AFR%7CNG%7CNI000%7CABUJA%7C&lang=eng&size=8&theme=&metric=0&target=_self",
+    "used-by": [
+      {
+        "capture": "20110210112158",
+        "site": "sports-africa.com",
+        "url": "http://sports-africa.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211094909id_/http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self": {
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=3240",
+        "connection": "close",
+        "date": "Fri, 11 Feb 2011 09:49:09 GMT",
+        "expires": "Fri, 11 Feb 2011 10:43:09 GMT",
+        "server": "PWS/1.7.1.2",
+        "x-px": "ms dal-lv3-n16 ( dal-lv3-n22), rf-ms dal-lv3-n22 ( origin>CONN)"
+      }
+    },
+    "path": "netweather.accuweather.com/20110211094909/adcbin/netweather_v2/netweatherV2.asp%3Fpartner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self",
+    "used-by": [
+      {
+        "capture": "20110208203025",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131028014559id_/http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self": {
+    "content_type": "application/javascript",
+    "path": "netweather.accuweather.com/20131028014559/adcbin/netweather_v2/netweatherV2.asp%3Fpartner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self",
+    "used-by": [
+      {
+        "capture": "20130615124747",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/"
+      },
+      {
+        "capture": "20130615124747",
+        "site": "mynepalnews.com",
+        "url": "http://mynepalnews.com/index.html"
+      }
+    ]
+  }
+}

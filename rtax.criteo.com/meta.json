@@ -1,0 +1,22 @@
+{
+  "https://web.archive.org/web/20130421173652id_/http://rtax.criteo.com/delivery/rta/rta.js?netId=": {
+    "path": "rtax.criteo.com/20130421173652/delivery/rta/rta.js%3FnetId=",
+    "used-by": [
+      {
+        "capture": "20130421140856",
+        "site": "atomworldnews.com",
+        "url": "http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130608125236id_/http://rtax.criteo.com/delivery/rta/rta.js?netId=": {
+    "path": "rtax.criteo.com/20130608125236/delivery/rta/rta.js%3FnetId=",
+    "used-by": [
+      {
+        "capture": "20130608160329",
+        "site": "worldfinancetoday.net",
+        "url": "http://ads.investingchannel.com/adtags/sanebull/quotepages/120x60.js?kval=content_ad"
+      }
+    ]
+  }
+}

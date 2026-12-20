@@ -1,0 +1,25 @@
+{
+  "https://web.archive.org/web/20110129041544id_/http://www.widgets.cricinfo.com/o/482d7c9bdbd9105b/4ad6863bd1eb81b3/482d7c9bdbd9105b/abd22fcc": {
+    "content_type": "text/html; charset=UTF-8",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, no-check, max-age=600",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sat, 29 Jan 2011 04:15:44 GMT",
+        "last-modified": "Wed, 01 Dec 2010 14:34:47 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.widgets.cricinfo.com/20110129041544/o/482d7c9bdbd9105b/4ad6863bd1eb81b3/482d7c9bdbd9105b/abd22fcc",
+    "used-by": [
+      {
+        "capture": "20110129041543",
+        "site": "cricket-cafe.com",
+        "url": "http://www.cricket-cafe.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2394 @@
+{
+  "https://web.archive.org/web/20130718080122id_/http://pi.feedsportal.com/r/165667267771/u/49/f/654214/c/35217/s/2ece4ad4/a2t.img": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130718080126id_/http://pi.feedsportal.com/r/165666727997/u/49/f/654214/c/35217/s/2ed0ee48/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:25 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocft8kob; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:26 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080126/r/165666727997/u/49/f/654214/c/35217/s/2ed0ee48/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080128id_/http://pi.feedsportal.com/r/165666304283/u/49/f/654214/c/35217/s/2ed0342a/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:28 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocrjjcz9; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:28 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080128/r/165666304283/u/49/f/654214/c/35217/s/2ed0342a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080132id_/http://pi.feedsportal.com/r/165666152855/u/49/f/654214/c/35217/s/2ecebf33/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:31 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocex1giy; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:32 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080132/r/165666152855/u/49/f/654214/c/35217/s/2ecebf33/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080139id_/http://pi.feedsportal.com/r/165666155741/u/49/f/654214/c/35217/s/2ecfd6ab/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:39 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc6n8kma; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:39 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080139/r/165666155741/u/49/f/654214/c/35217/s/2ecfd6ab/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080144id_/http://pi.feedsportal.com/r/165666300137/u/49/f/654214/c/35217/s/2ecf8846/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:43 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc4l8bbe; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:44 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080144/r/165666300137/u/49/f/654214/c/35217/s/2ecf8846/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080149id_/http://pi.feedsportal.com/r/165667269084/u/49/f/654214/c/35217/s/2ecd60d2/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:49 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocgfvvys; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:49 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080149/r/165667269084/u/49/f/654214/c/35217/s/2ecd60d2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080152id_/http://pi.feedsportal.com/r/165667266452/u/49/f/654214/c/35217/s/2ece3f26/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:52 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc8029z6; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:52 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080152/r/165667266452/u/49/f/654214/c/35217/s/2ece3f26/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080156id_/http://pi.feedsportal.com/r/165666719103/u/49/f/654214/c/35217/s/2ece921c/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:56 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocpfo4tp; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:56 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080156/r/165666719103/u/49/f/654214/c/35217/s/2ece921c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080202id_/http://pi.feedsportal.com/r/165666206997/u/49/f/654214/c/35217/s/2ecab731/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:01 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocqflnf4; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:02 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080202/r/165666206997/u/49/f/654214/c/35217/s/2ecab731/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080204id_/http://pi.feedsportal.com/r/165666296276/u/49/f/654214/c/35217/s/2ecd5fed/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:04 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocesx76c; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:04 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080204/r/165666296276/u/49/f/654214/c/35217/s/2ecd5fed/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080206id_/http://pi.feedsportal.com/r/165666137440/u/49/f/654214/c/35217/s/2ec9efa9/kg/342-363/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:06 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocgm1j26; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:06 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080206/r/165666137440/u/49/f/654214/c/35217/s/2ec9efa9/kg/342-363/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080209id_/http://pi.feedsportal.com/r/165667263407/u/49/f/654214/c/35217/s/2ecaa1b4/a2t.img": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:09 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocv2yb28; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:09 GMT; path=/"
+      }
+    },
+    "path": "pi.feedsportal.com/20130718080209/r/165667263407/u/49/f/654214/c/35217/s/2ecaa1b4/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130823211838id_/http://pi.feedsportal.com/r/174726086248/u/49/f/654202/c/35217/s/3046bce1/a2t.img": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20131121002330id_/http://pi.feedsportal.com/r/173952873473/u/49/f/654214/c/35217/s/303bf07f/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131121002330/r/173952873473/u/49/f/654214/c/35217/s/303bf07f/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071519id_/http://pi.feedsportal.com/r/174726115895/u/53/f/663867/c/34708/s/304df2a7/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071519/r/174726115895/u/53/f/663867/c/34708/s/304df2a7/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071525id_/http://pi.feedsportal.com/r/173952927188/u/49/f/654214/c/35217/s/3049f25e/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071525/r/173952927188/u/49/f/654214/c/35217/s/3049f25e/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071545id_/http://pi.feedsportal.com/r/173608147151/u/53/f/663301/c/35002/s/304fe4b9/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071545/r/173608147151/u/53/f/663301/c/35002/s/304fe4b9/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071609id_/http://pi.feedsportal.com/r/173952952589/u/53/f/654825/c/35229/s/3050e169/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071609/r/173952952589/u/53/f/654825/c/35229/s/3050e169/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071613id_/http://pi.feedsportal.com/r/172487806738/u/49/f/654220/c/35217/s/2fa40de9/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071613/r/172487806738/u/49/f/654220/c/35217/s/2fa40de9/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071633id_/http://pi.feedsportal.com/r/174726128830/u/53/f/663286/c/35002/s/3051cc29/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071633/r/174726128830/u/53/f/663286/c/35002/s/3051cc29/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071637id_/http://pi.feedsportal.com/r/173608153671/u/53/f/654825/c/35229/s/30515209/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071637/r/173608153671/u/53/f/654825/c/35229/s/30515209/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071638id_/http://pi.feedsportal.com/r/173608136367/u/53/f/663879/c/34708/s/304c7c64/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071638/r/173608136367/u/53/f/663879/c/34708/s/304c7c64/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071639id_/http://pi.feedsportal.com/r/173608148730/u/53/f/663286/c/35002/s/3050cb45/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071639/r/173608148730/u/53/f/663286/c/35002/s/3050cb45/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071640id_/http://pi.feedsportal.com/r/173608229396/u/53/f/663301/c/35002/s/3048b4dd/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071640/r/173608229396/u/53/f/663301/c/35002/s/3048b4dd/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071643id_/http://pi.feedsportal.com/r/174726109419/u/53/f/663870/c/34708/s/304c21c3/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071643/r/174726109419/u/53/f/663870/c/34708/s/304c21c3/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071648id_/http://pi.feedsportal.com/r/174726131821/u/53/f/663879/c/34708/s/30526d3f/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071648/r/174726131821/u/53/f/663879/c/34708/s/30526d3f/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071650id_/http://pi.feedsportal.com/r/173608223256/u/53/f/663286/c/35002/s/3047372c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071650/r/173608223256/u/53/f/663286/c/35002/s/3047372c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071653id_/http://pi.feedsportal.com/r/173608153506/u/53/f/654825/c/35229/s/3052050a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071653/r/173608153506/u/53/f/654825/c/35229/s/3052050a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071658id_/http://pi.feedsportal.com/r/173608146395/u/53/f/654825/c/35229/s/30501a6f/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071658/r/173608146395/u/53/f/654825/c/35229/s/30501a6f/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071712id_/http://pi.feedsportal.com/r/173608159399/u/53/f/663286/c/35002/s/30535887/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071712/r/173608159399/u/53/f/663286/c/35002/s/30535887/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071715id_/http://pi.feedsportal.com/r/173608121408/u/49/f/654202/c/35217/s/30494d0d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071715/r/173608121408/u/49/f/654202/c/35217/s/30494d0d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071725id_/http://pi.feedsportal.com/r/174726125808/u/53/f/654825/c/35229/s/30508e37/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071725/r/174726125808/u/53/f/654825/c/35229/s/30508e37/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071727id_/http://pi.feedsportal.com/r/173608159497/u/53/f/663870/c/34708/s/3053591c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071727/r/173608159497/u/53/f/663870/c/34708/s/3053591c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071736id_/http://pi.feedsportal.com/r/173607988891/u/49/f/654220/c/35217/s/3009b9ac/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071736/r/173607988891/u/49/f/654220/c/35217/s/3009b9ac/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071751id_/http://pi.feedsportal.com/r/174726131562/u/53/f/663879/c/34708/s/30526b1e/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071751/r/174726131562/u/53/f/663879/c/34708/s/30526b1e/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071814id_/http://pi.feedsportal.com/r/173608118249/u/53/f/663286/c/35002/s/3047de68/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071814/r/173608118249/u/53/f/663286/c/35002/s/3047de68/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071831id_/http://pi.feedsportal.com/r/173608221110/u/53/f/663301/c/35002/s/3046affe/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071831/r/173608221110/u/53/f/663301/c/35002/s/3046affe/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071840id_/http://pi.feedsportal.com/r/174726098072/u/49/f/654214/c/35217/s/30492adc/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071840/r/174726098072/u/49/f/654214/c/35217/s/30492adc/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071846id_/http://pi.feedsportal.com/r/173608228658/u/49/f/654202/c/35217/s/3048af15/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071846/r/173608228658/u/49/f/654202/c/35217/s/3048af15/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071851id_/http://pi.feedsportal.com/r/173608154433/u/53/f/663879/c/34708/s/305295c2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071851/r/173608154433/u/53/f/663879/c/34708/s/305295c2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071856id_/http://pi.feedsportal.com/r/173608074761/u/53/f/663301/c/35002/s/303cf192/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071856/r/173608074761/u/53/f/663301/c/35002/s/303cf192/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071911id_/http://pi.feedsportal.com/r/173608255400/u/53/f/663286/c/35002/s/304f9aff/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071911/r/173608255400/u/53/f/663286/c/35002/s/304f9aff/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071914id_/http://pi.feedsportal.com/r/172487771968/u/49/f/654220/c/35217/s/2f9c3aad/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071914/r/172487771968/u/49/f/654220/c/35217/s/2f9c3aad/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071927id_/http://pi.feedsportal.com/r/174726124193/u/53/f/654825/c/35229/s/3050803c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071927/r/174726124193/u/53/f/654825/c/35229/s/3050803c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071932id_/http://pi.feedsportal.com/r/173608223950/u/53/f/663286/c/35002/s/30473cf6/kg/391/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071932/r/173608223950/u/53/f/663286/c/35002/s/30473cf6/kg/391/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071933id_/http://pi.feedsportal.com/r/174726126422/u/53/f/654825/c/35229/s/30512f77/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071933/r/174726126422/u/53/f/654825/c/35229/s/30512f77/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071956id_/http://pi.feedsportal.com/r/173608157352/u/53/f/663879/c/34708/s/3052a9e2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071956/r/173608157352/u/53/f/663879/c/34708/s/3052a9e2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071959id_/http://pi.feedsportal.com/r/173608089613/u/53/f/663867/c/34708/s/303fae37/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219071959/r/173608089613/u/53/f/663867/c/34708/s/303fae37/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072015id_/http://pi.feedsportal.com/r/173952958008/u/53/f/663870/c/34708/s/30524634/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072015/r/173952958008/u/53/f/663870/c/34708/s/30524634/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072020id_/http://pi.feedsportal.com/r/173608111020/u/53/f/663867/c/34708/s/3045deb0/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072020/r/173608111020/u/53/f/663867/c/34708/s/3045deb0/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072030id_/http://pi.feedsportal.com/r/173607908381/u/49/f/654220/c/35217/s/2ff4294a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072030/r/173607908381/u/49/f/654220/c/35217/s/2ff4294a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072031id_/http://pi.feedsportal.com/r/173608070159/u/53/f/663301/c/35002/s/303ac956/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072031/r/173608070159/u/53/f/663301/c/35002/s/303ac956/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072052id_/http://pi.feedsportal.com/r/173608229884/u/49/f/654214/c/35217/s/3046351d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072052/r/173608229884/u/49/f/654214/c/35217/s/3046351d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072127id_/http://pi.feedsportal.com/r/173952953918/u/53/f/654825/c/35229/s/3050eca5/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072127/r/173952953918/u/53/f/654825/c/35229/s/3050eca5/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072149id_/http://pi.feedsportal.com/r/173608155778/u/53/f/654825/c/35229/s/30532b6b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072149/r/173608155778/u/53/f/654825/c/35229/s/30532b6b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072201id_/http://pi.feedsportal.com/r/173952913316/u/53/f/663301/c/35002/s/30465dd6/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072201/r/173952913316/u/53/f/663301/c/35002/s/30465dd6/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072215id_/http://pi.feedsportal.com/r/173952958895/u/53/f/663870/c/34708/s/30524d6b/kg/390/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072215/r/173952958895/u/53/f/663870/c/34708/s/30524d6b/kg/390/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072229id_/http://pi.feedsportal.com/r/173608214353/u/49/f/654202/c/35217/s/3044dc06/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072229/r/173608214353/u/49/f/654202/c/35217/s/3044dc06/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072232id_/http://pi.feedsportal.com/r/173608156367/u/53/f/663867/c/34708/s/305330c3/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072232/r/173608156367/u/53/f/663867/c/34708/s/305330c3/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072235id_/http://pi.feedsportal.com/r/174726133860/u/49/f/654202/c/35217/s/30530760/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072235/r/174726133860/u/49/f/654202/c/35217/s/30530760/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072247id_/http://pi.feedsportal.com/r/173608267924/u/53/f/663870/c/34708/s/3052d694/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072247/r/173608267924/u/53/f/663870/c/34708/s/3052d694/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072257id_/http://pi.feedsportal.com/r/173608257506/u/53/f/663286/c/35002/s/305033b2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072257/r/173608257506/u/53/f/663286/c/35002/s/305033b2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072321id_/http://pi.feedsportal.com/r/173608229343/u/53/f/663286/c/35002/s/3048b468/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072321/r/173608229343/u/53/f/663286/c/35002/s/3048b468/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072327id_/http://pi.feedsportal.com/r/174726131564/u/53/f/663879/c/34708/s/30526b1b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072327/r/174726131564/u/53/f/663879/c/34708/s/30526b1b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072333id_/http://pi.feedsportal.com/r/173608213869/u/53/f/663301/c/35002/s/3044d845/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072333/r/173608213869/u/53/f/663301/c/35002/s/3044d845/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072340id_/http://pi.feedsportal.com/r/174726119255/u/53/f/663867/c/34708/s/304edf33/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072340/r/174726119255/u/53/f/663867/c/34708/s/304edf33/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072353id_/http://pi.feedsportal.com/r/174726119825/u/53/f/663286/c/35002/s/304f70d0/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072353/r/174726119825/u/53/f/663286/c/35002/s/304f70d0/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072407id_/http://pi.feedsportal.com/r/173952913617/u/49/f/654214/c/35217/s/304660a1/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072407/r/173952913617/u/49/f/654214/c/35217/s/304660a1/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072417id_/http://pi.feedsportal.com/r/173608113866/u/49/f/654202/c/35217/s/304454e7/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072417/r/173608113866/u/49/f/654202/c/35217/s/304454e7/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072419id_/http://pi.feedsportal.com/r/173608262261/u/53/f/654825/c/35229/s/305180ed/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072419/r/173608262261/u/53/f/654825/c/35229/s/305180ed/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072420id_/http://pi.feedsportal.com/r/173608267326/u/53/f/663879/c/34708/s/3052d13a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072420/r/173608267326/u/53/f/663879/c/34708/s/3052d13a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072440id_/http://pi.feedsportal.com/r/174726099645/u/53/f/663867/c/34708/s/3049d3f3/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072440/r/174726099645/u/53/f/663867/c/34708/s/3049d3f3/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072445id_/http://pi.feedsportal.com/r/174726134502/u/53/f/663301/c/35002/s/30530c8d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072445/r/174726134502/u/53/f/663301/c/35002/s/30530c8d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072450id_/http://pi.feedsportal.com/r/173952899805/u/53/f/663867/c/34708/s/3042c8cd/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072450/r/173952899805/u/53/f/663867/c/34708/s/3042c8cd/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072502id_/http://pi.feedsportal.com/r/173608223412/u/49/f/654202/c/35217/s/304738a4/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072502/r/173608223412/u/49/f/654202/c/35217/s/304738a4/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072511id_/http://pi.feedsportal.com/r/174726115531/u/49/f/654202/c/35217/s/304defcb/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072511/r/174726115531/u/49/f/654202/c/35217/s/304defcb/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072512id_/http://pi.feedsportal.com/r/173608151957/u/53/f/654825/c/35229/s/3051a0e4/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072512/r/173608151957/u/53/f/654825/c/35229/s/3051a0e4/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072514id_/http://pi.feedsportal.com/r/173608070158/u/53/f/663301/c/35002/s/303ac955/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072514/r/173608070158/u/53/f/663301/c/35002/s/303ac955/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072515id_/http://pi.feedsportal.com/r/173608266065/u/53/f/663286/c/35002/s/30523d7a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072515/r/173608266065/u/53/f/663286/c/35002/s/30523d7a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072517id_/http://pi.feedsportal.com/r/173608077127/u/49/f/654214/c/35217/s/303d8d5f/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072517/r/173608077127/u/49/f/654214/c/35217/s/303d8d5f/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072531id_/http://pi.feedsportal.com/r/173608209759/u/53/f/663301/c/35002/s/30439075/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072531/r/173608209759/u/53/f/663301/c/35002/s/30439075/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072538id_/http://pi.feedsportal.com/r/174726129972/u/53/f/663301/c/35002/s/3051d521/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072538/r/174726129972/u/53/f/663301/c/35002/s/3051d521/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072610id_/http://pi.feedsportal.com/r/173608214584/u/53/f/663301/c/35002/s/3044de0a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072610/r/173608214584/u/53/f/663301/c/35002/s/3044de0a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072618id_/http://pi.feedsportal.com/r/174726131565/u/53/f/663879/c/34708/s/30526b19/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072618/r/174726131565/u/53/f/663879/c/34708/s/30526b19/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072625id_/http://pi.feedsportal.com/r/173608129798/u/53/f/663867/c/34708/s/304ba2f2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072625/r/173608129798/u/53/f/663867/c/34708/s/304ba2f2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072630id_/http://pi.feedsportal.com/r/173608144645/u/53/f/663286/c/35002/s/30500d8d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072630/r/173608144645/u/53/f/663286/c/35002/s/30500d8d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072651id_/http://pi.feedsportal.com/r/174726047898/u/49/f/654214/c/35217/s/303becdf/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072651/r/174726047898/u/49/f/654214/c/35217/s/303becdf/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072732id_/http://pi.feedsportal.com/r/173952955942/u/53/f/654825/c/35229/s/305199ae/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072732/r/173952955942/u/53/f/654825/c/35229/s/305199ae/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072736id_/http://pi.feedsportal.com/r/174726124192/u/53/f/654825/c/35229/s/30508040/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072736/r/174726124192/u/53/f/654825/c/35229/s/30508040/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072815id_/http://pi.feedsportal.com/r/173608265641/u/53/f/663867/c/34708/s/30523965/kg/390/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072815/r/173608265641/u/53/f/663867/c/34708/s/30523965/kg/390/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072824id_/http://pi.feedsportal.com/r/174726131819/u/53/f/663879/c/34708/s/30526d40/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072824/r/174726131819/u/53/f/663879/c/34708/s/30526d40/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072841id_/http://pi.feedsportal.com/r/174726087725/u/49/f/654214/c/35217/s/3046c853/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072841/r/174726087725/u/49/f/654214/c/35217/s/3046c853/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072845id_/http://pi.feedsportal.com/r/173608114000/u/53/f/663286/c/35002/s/304658fe/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072845/r/173608114000/u/53/f/663286/c/35002/s/304658fe/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072850id_/http://pi.feedsportal.com/r/173608266064/u/53/f/663286/c/35002/s/30523d79/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072850/r/173608266064/u/53/f/663286/c/35002/s/30523d79/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072855id_/http://pi.feedsportal.com/r/174726135485/u/53/f/663867/c/34708/s/30531522/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072855/r/174726135485/u/53/f/663867/c/34708/s/30531522/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072912id_/http://pi.feedsportal.com/r/173608156355/u/53/f/654825/c/35229/s/3051f158/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072912/r/173608156355/u/53/f/654825/c/35229/s/3051f158/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072915id_/http://pi.feedsportal.com/r/173952827521/u/53/f/663301/c/35002/s/302f9b33/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072915/r/173952827521/u/53/f/663301/c/35002/s/302f9b33/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072941id_/http://pi.feedsportal.com/r/173608216424/u/49/f/654202/c/35217/s/30456396/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219072941/r/173608216424/u/49/f/654202/c/35217/s/30456396/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073007id_/http://pi.feedsportal.com/r/173608255702/u/53/f/654825/c/35229/s/304f9d9e/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073007/r/173608255702/u/53/f/654825/c/35229/s/304f9d9e/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073010id_/http://pi.feedsportal.com/r/173608146508/u/49/f/654214/c/35217/s/304f566b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073010/r/173608146508/u/49/f/654214/c/35217/s/304f566b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073012id_/http://pi.feedsportal.com/r/173608264663/u/53/f/663879/c/34708/s/305231be/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073012/r/173608264663/u/53/f/663879/c/34708/s/305231be/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073038id_/http://pi.feedsportal.com/r/174726118897/u/53/f/663867/c/34708/s/304ed767/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073038/r/174726118897/u/53/f/663867/c/34708/s/304ed767/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073042id_/http://pi.feedsportal.com/r/173608063618/u/53/f/663301/c/35002/s/303987a0/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073042/r/173608063618/u/53/f/663301/c/35002/s/303987a0/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073116id_/http://pi.feedsportal.com/r/174726126015/u/53/f/663867/c/34708/s/30508fd2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073116/r/174726126015/u/53/f/663867/c/34708/s/30508fd2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073124id_/http://pi.feedsportal.com/r/173608223951/u/53/f/663286/c/35002/s/30473cfa/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073124/r/173608223951/u/53/f/663286/c/35002/s/30473cfa/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073140id_/http://pi.feedsportal.com/r/173608092060/u/53/f/663286/c/35002/s/30404b12/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073140/r/173608092060/u/53/f/663286/c/35002/s/30404b12/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073144id_/http://pi.feedsportal.com/r/173608118578/u/53/f/663867/c/34708/s/3048d627/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073144/r/173608118578/u/53/f/663867/c/34708/s/3048d627/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073150id_/http://pi.feedsportal.com/r/173607658082/u/49/f/654220/c/35217/s/2fc4a3da/kg/391/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073150/r/173607658082/u/49/f/654220/c/35217/s/2fc4a3da/kg/391/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073155id_/http://pi.feedsportal.com/r/173608179841/u/53/f/663301/c/35002/s/303c0b71/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073155/r/173608179841/u/53/f/663301/c/35002/s/303c0b71/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073208id_/http://pi.feedsportal.com/r/173608216406/u/53/f/663867/c/34708/s/3045634d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073208/r/173608216406/u/53/f/663867/c/34708/s/3045634d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073211id_/http://pi.feedsportal.com/r/173952958893/u/53/f/663870/c/34708/s/30524d72/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073211/r/173952958893/u/53/f/663870/c/34708/s/30524d72/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073215id_/http://pi.feedsportal.com/r/173608152060/u/53/f/663286/c/35002/s/3051f7e8/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073215/r/173608152060/u/53/f/663286/c/35002/s/3051f7e8/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073219id_/http://pi.feedsportal.com/r/173952959152/u/53/f/654825/c/35229/s/30524fbe/kg/389/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073219/r/173952959152/u/53/f/654825/c/35229/s/30524fbe/kg/389/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073219id_/http://pi.feedsportal.com/r/174726094345/u/53/f/663301/c/35002/s/3048c01d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073219/r/174726094345/u/53/f/663301/c/35002/s/3048c01d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073222id_/http://pi.feedsportal.com/r/173952894742/u/53/f/663867/c/34708/s/30416666/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073222/r/173952894742/u/53/f/663867/c/34708/s/30416666/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073233id_/http://pi.feedsportal.com/r/173608171263/u/53/f/663301/c/35002/s/303a57a2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073233/r/173608171263/u/53/f/663301/c/35002/s/303a57a2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073235id_/http://pi.feedsportal.com/r/173608149450/u/53/f/654825/c/35229/s/30515a1f/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073235/r/173608149450/u/53/f/654825/c/35229/s/30515a1f/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073241id_/http://pi.feedsportal.com/r/174726131820/u/53/f/663879/c/34708/s/30526d3a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073241/r/174726131820/u/53/f/663879/c/34708/s/30526d3a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073255id_/http://pi.feedsportal.com/r/173608159496/u/53/f/663870/c/34708/s/30535919/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073255/r/173608159496/u/53/f/663870/c/34708/s/30535919/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073318id_/http://pi.feedsportal.com/r/173608259216/u/53/f/663286/c/35002/s/305041fb/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073318/r/173608259216/u/53/f/663286/c/35002/s/305041fb/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073322id_/http://pi.feedsportal.com/r/173608264807/u/53/f/663879/c/34708/s/305232eb/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073322/r/173608264807/u/53/f/663879/c/34708/s/305232eb/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073324id_/http://pi.feedsportal.com/r/173608176314/u/49/f/654214/c/35217/s/303b293c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073324/r/173608176314/u/49/f/654214/c/35217/s/303b293c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073336id_/http://pi.feedsportal.com/r/173952535602/u/49/f/654220/c/35217/s/2fe132ca/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073336/r/173952535602/u/49/f/654220/c/35217/s/2fe132ca/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073337id_/http://pi.feedsportal.com/r/173608268398/u/53/f/663286/c/35002/s/3052dac7/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073337/r/173608268398/u/53/f/663286/c/35002/s/3052dac7/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073339id_/http://pi.feedsportal.com/r/173952841648/u/49/f/654214/c/35217/s/30334260/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073339/r/173952841648/u/49/f/654214/c/35217/s/30334260/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073348id_/http://pi.feedsportal.com/r/174726131822/u/53/f/663879/c/34708/s/30526d35/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073348/r/174726131822/u/53/f/663879/c/34708/s/30526d35/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073352id_/http://pi.feedsportal.com/r/173608220899/u/53/f/663867/c/34708/s/3046ae7b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073352/r/173608220899/u/53/f/663867/c/34708/s/3046ae7b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073358id_/http://pi.feedsportal.com/r/173952933203/u/53/f/663867/c/34708/s/304b2314/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073358/r/173952933203/u/53/f/663867/c/34708/s/304b2314/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073402id_/http://pi.feedsportal.com/r/173608268003/u/53/f/663286/c/35002/s/3052d73b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073402/r/173608268003/u/53/f/663286/c/35002/s/3052d73b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073405id_/http://pi.feedsportal.com/r/173608153670/u/53/f/654825/c/35229/s/3051520c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073405/r/173608153670/u/53/f/654825/c/35229/s/3051520c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073408id_/http://pi.feedsportal.com/r/173608153561/u/49/f/654202/c/35217/s/3049d7f9/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073408/r/173608153561/u/49/f/654202/c/35217/s/3049d7f9/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073411id_/http://pi.feedsportal.com/r/173607699865/u/49/f/654220/c/35217/s/2fbc1982/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073411/r/173607699865/u/49/f/654220/c/35217/s/2fbc1982/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073415id_/http://pi.feedsportal.com/r/174726091856/u/53/f/663301/c/35002/s/30481095/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073415/r/174726091856/u/53/f/663301/c/35002/s/30481095/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073418id_/http://pi.feedsportal.com/r/173608156700/u/53/f/663870/c/34708/s/3052a413/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073418/r/173608156700/u/53/f/663870/c/34708/s/3052a413/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073420id_/http://pi.feedsportal.com/r/173608250077/u/49/f/654214/c/35217/s/304de01a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073420/r/173608250077/u/49/f/654214/c/35217/s/304de01a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073421id_/http://pi.feedsportal.com/r/173608156143/u/53/f/663879/c/34708/s/3051ef56/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073421/r/173608156143/u/53/f/663879/c/34708/s/3051ef56/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073422id_/http://pi.feedsportal.com/r/174726133947/u/53/f/654825/c/35229/s/3053085a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073422/r/174726133947/u/53/f/654825/c/35229/s/3053085a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073423id_/http://pi.feedsportal.com/r/173608105637/u/49/f/654214/c/35217/s/304478e2/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073423/r/173608105637/u/49/f/654214/c/35217/s/304478e2/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073426id_/http://pi.feedsportal.com/r/173608159499/u/53/f/663870/c/34708/s/3053591b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073426/r/173608159499/u/53/f/663870/c/34708/s/3053591b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073431id_/http://pi.feedsportal.com/r/173608154435/u/53/f/663879/c/34708/s/305295be/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073431/r/173608154435/u/53/f/663879/c/34708/s/305295be/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073438id_/http://pi.feedsportal.com/r/172487805418/u/49/f/654220/c/35217/s/2fadcd41/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073438/r/172487805418/u/49/f/654220/c/35217/s/2fadcd41/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073440id_/http://pi.feedsportal.com/r/174726126014/u/53/f/663867/c/34708/s/30508fcd/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073440/r/174726126014/u/53/f/663867/c/34708/s/30508fcd/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073445id_/http://pi.feedsportal.com/r/173608111369/u/53/f/663301/c/35002/s/3046d7ba/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073445/r/173608111369/u/53/f/663301/c/35002/s/3046d7ba/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073459id_/http://pi.feedsportal.com/r/173608216407/u/53/f/663867/c/34708/s/30456342/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073459/r/173608216407/u/53/f/663867/c/34708/s/30456342/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073510id_/http://pi.feedsportal.com/r/173608156144/u/53/f/663879/c/34708/s/3051ef51/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073510/r/173608156144/u/53/f/663879/c/34708/s/3051ef51/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073535id_/http://pi.feedsportal.com/r/173607858797/u/49/f/654220/c/35217/s/30009211/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073535/r/173607858797/u/49/f/654220/c/35217/s/30009211/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073538id_/http://pi.feedsportal.com/r/173608137941/u/49/f/654220/c/35217/s/30319c64/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073538/r/173608137941/u/49/f/654220/c/35217/s/30319c64/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073539id_/http://pi.feedsportal.com/r/172487753609/u/49/f/654220/c/35217/s/2f93d031/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073539/r/172487753609/u/49/f/654220/c/35217/s/2f93d031/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073554id_/http://pi.feedsportal.com/r/173952950199/u/53/f/654825/c/35229/s/3050461b/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073554/r/173952950199/u/53/f/654825/c/35229/s/3050461b/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073600id_/http://pi.feedsportal.com/r/173608156701/u/53/f/663870/c/34708/s/3052a410/kg/390/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073600/r/173608156701/u/53/f/663870/c/34708/s/3052a410/kg/390/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073607id_/http://pi.feedsportal.com/r/173952925214/u/53/f/663301/c/35002/s/30496c4a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073607/r/173952925214/u/53/f/663301/c/35002/s/30496c4a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073611id_/http://pi.feedsportal.com/r/173608122732/u/49/f/654202/c/35217/s/3048fe67/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073611/r/173608122732/u/49/f/654202/c/35217/s/3048fe67/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073616id_/http://pi.feedsportal.com/r/173952901878/u/53/f/663867/c/34708/s/30435031/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073616/r/173952901878/u/53/f/663867/c/34708/s/30435031/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073623id_/http://pi.feedsportal.com/r/173608154434/u/53/f/663879/c/34708/s/305295c1/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073623/r/173608154434/u/53/f/663879/c/34708/s/305295c1/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073632id_/http://pi.feedsportal.com/r/173608158504/u/53/f/663870/c/34708/s/3052b4d7/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073632/r/173608158504/u/53/f/663870/c/34708/s/3052b4d7/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073639id_/http://pi.feedsportal.com/r/173952958007/u/53/f/663870/c/34708/s/30524636/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073639/r/173952958007/u/53/f/663870/c/34708/s/30524636/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073642id_/http://pi.feedsportal.com/r/173952958894/u/53/f/663870/c/34708/s/30524d70/kg/390/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073642/r/173952958894/u/53/f/663870/c/34708/s/30524d70/kg/390/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073645id_/http://pi.feedsportal.com/r/173608155452/u/53/f/663870/c/34708/s/3050cee3/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073645/r/173608155452/u/53/f/663870/c/34708/s/3050cee3/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073651id_/http://pi.feedsportal.com/r/173608158826/u/53/f/663870/c/34708/s/305353af/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073651/r/173608158826/u/53/f/663870/c/34708/s/305353af/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073723id_/http://pi.feedsportal.com/r/173608100630/u/53/f/663867/c/34708/s/3043e306/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073723/r/173608100630/u/53/f/663867/c/34708/s/3043e306/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073723id_/http://pi.feedsportal.com/r/174726116965/u/53/f/663867/c/34708/s/304e9a90/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073723/r/174726116965/u/53/f/663867/c/34708/s/304e9a90/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073737id_/http://pi.feedsportal.com/r/173608247966/u/53/f/663870/c/34708/s/304cf13c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073737/r/173608247966/u/53/f/663870/c/34708/s/304cf13c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073806id_/http://pi.feedsportal.com/r/173952785786/u/53/f/663301/c/35002/s/3024f7d9/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073806/r/173952785786/u/53/f/663301/c/35002/s/3024f7d9/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073809id_/http://pi.feedsportal.com/r/173608264808/u/53/f/663879/c/34708/s/305232ea/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073809/r/173608264808/u/53/f/663879/c/34708/s/305232ea/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073829id_/http://pi.feedsportal.com/r/173608264037/u/53/f/654825/c/35229/s/305190a0/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073829/r/173608264037/u/53/f/654825/c/35229/s/305190a0/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073839id_/http://pi.feedsportal.com/r/173608115904/u/49/f/654214/c/35217/s/304824b3/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073839/r/173608115904/u/49/f/654214/c/35217/s/304824b3/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073840id_/http://pi.feedsportal.com/r/174726126945/u/53/f/663286/c/35002/s/30513372/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073840/r/174726126945/u/53/f/663286/c/35002/s/30513372/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073841id_/http://pi.feedsportal.com/r/173608100629/u/53/f/663867/c/34708/s/3043e320/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073841/r/173608100629/u/53/f/663867/c/34708/s/3043e320/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073858id_/http://pi.feedsportal.com/r/174726131563/u/53/f/663879/c/34708/s/30526b1d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073858/r/174726131563/u/53/f/663879/c/34708/s/30526b1d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073901id_/http://pi.feedsportal.com/r/173608266738/u/53/f/663879/c/34708/s/3052cbfb/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073901/r/173608266738/u/53/f/663879/c/34708/s/3052cbfb/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073911id_/http://pi.feedsportal.com/r/173608163141/u/53/f/663301/c/35002/s/303798c1/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073911/r/173608163141/u/53/f/663301/c/35002/s/303798c1/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073920id_/http://pi.feedsportal.com/r/173608257505/u/53/f/663286/c/35002/s/305033b1/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073920/r/173608257505/u/53/f/663286/c/35002/s/305033b1/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073923id_/http://pi.feedsportal.com/r/173608102454/u/49/f/654202/c/35217/s/304454ed/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073923/r/173608102454/u/49/f/654202/c/35217/s/304454ed/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073941id_/http://pi.feedsportal.com/r/174726135419/u/53/f/663870/c/34708/s/30531490/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219073941/r/174726135419/u/53/f/663870/c/34708/s/30531490/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074003id_/http://pi.feedsportal.com/r/174726117904/u/49/f/654202/c/35217/s/304ea777/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074003/r/174726117904/u/49/f/654202/c/35217/s/304ea777/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074009id_/http://pi.feedsportal.com/r/173608147150/u/53/f/663301/c/35002/s/304fe4b5/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074009/r/173608147150/u/53/f/663301/c/35002/s/304fe4b5/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074012id_/http://pi.feedsportal.com/r/173608117218/u/53/f/663286/c/35002/s/3047d447/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074012/r/173608117218/u/53/f/663286/c/35002/s/3047d447/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074015id_/http://pi.feedsportal.com/r/173608268708/u/53/f/663879/c/34708/s/3053665c/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074015/r/173608268708/u/53/f/663879/c/34708/s/3053665c/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074037id_/http://pi.feedsportal.com/r/173608159498/u/53/f/663870/c/34708/s/3053591a/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074037/r/173608159498/u/53/f/663870/c/34708/s/3053591a/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823213520",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardiansports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074048id_/http://pi.feedsportal.com/r/173952959979/u/53/f/663301/c/35002/s/3052f30e/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074048/r/173952959979/u/53/f/663301/c/35002/s/3052f30e/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074049id_/http://pi.feedsportal.com/r/173952958430/u/53/f/663879/c/34708/s/305249b9/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074049/r/173952958430/u/53/f/663879/c/34708/s/305249b9/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823205735",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074052id_/http://pi.feedsportal.com/r/173608260572/u/53/f/654825/c/35229/s/3050d633/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074052/r/173608260572/u/53/f/654825/c/35229/s/3050d633/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074117id_/http://pi.feedsportal.com/r/173608097079/u/53/f/663867/c/34708/s/304301b6/kg/390/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074117/r/173608097079/u/53/f/663867/c/34708/s/304301b6/kg/390/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074121id_/http://pi.feedsportal.com/r/173608130498/u/49/f/654202/c/35217/s/304ac5de/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074121/r/173608130498/u/49/f/654202/c/35217/s/304ac5de/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074126id_/http://pi.feedsportal.com/r/173608220521/u/53/f/663286/c/35002/s/3046ab80/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074126/r/173608220521/u/53/f/663286/c/35002/s/3046ab80/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074132id_/http://pi.feedsportal.com/r/173608133745/u/53/f/663301/c/35002/s/30302f36/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074132/r/173608133745/u/53/f/663301/c/35002/s/30302f36/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823212832",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msntech_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074134id_/http://pi.feedsportal.com/r/173608112205/u/49/f/654220/c/35217/s/3046deae/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074134/r/173608112205/u/49/f/654220/c/35217/s/3046deae/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074203id_/http://pi.feedsportal.com/r/173608265219/u/53/f/663286/c/35002/s/305235ea/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074203/r/173608265219/u/53/f/663286/c/35002/s/305235ea/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214503",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/msnbc_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074239id_/http://pi.feedsportal.com/r/174726115894/u/53/f/663867/c/34708/s/304df2d0/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074239/r/174726115894/u/53/f/663867/c/34708/s/304df2d0/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823214546",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/guardianscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074244id_/http://pi.feedsportal.com/r/172487819096/u/49/f/654220/c/35217/s/2fa6e3ec/kg/391/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074244/r/172487819096/u/49/f/654220/c/35217/s/2fa6e3ec/kg/391/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074250id_/http://pi.feedsportal.com/r/173608155777/u/53/f/654825/c/35229/s/30532b6f/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131219074250/r/173608155777/u/53/f/654825/c/35229/s/30532b6f/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224075308id_/http://pi.feedsportal.com/r/176966959668/u/53/f/640350/c/34625/s/31bf4524/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224075308/r/176966959668/u/53/f/640350/c/34625/s/31bf4524/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224075912id_/http://pi.feedsportal.com/r/176966951053/u/53/f/640350/c/34625/s/31be0bae/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224075912/r/176966951053/u/53/f/640350/c/34625/s/31be0bae/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224075957id_/http://pi.feedsportal.com/r/176966951378/u/53/f/640350/c/34625/s/31be0cfd/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224075957/r/176966951378/u/53/f/640350/c/34625/s/31be0cfd/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224080149id_/http://pi.feedsportal.com/r/176966948511/u/53/f/640350/c/34625/s/31bd62fd/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224080149/r/176966948511/u/53/f/640350/c/34625/s/31bd62fd/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224080335id_/http://pi.feedsportal.com/r/176966953126/u/53/f/640350/c/34625/s/31be14e9/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224080335/r/176966953126/u/53/f/640350/c/34625/s/31be14e9/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224081241id_/http://pi.feedsportal.com/r/176967501322/u/53/f/640350/c/34625/s/31c01d74/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224081241/r/176967501322/u/53/f/640350/c/34625/s/31c01d74/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224081432id_/http://pi.feedsportal.com/r/176964824124/u/53/f/640350/c/34625/s/31c32971/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224081432/r/176964824124/u/53/f/640350/c/34625/s/31c32971/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224081959id_/http://pi.feedsportal.com/r/176964802143/u/53/f/640350/c/34625/s/31c014df/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224081959/r/176964802143/u/53/f/640350/c/34625/s/31c014df/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224082137id_/http://pi.feedsportal.com/r/176964824123/u/53/f/640350/c/34625/s/31c30314/kg/391/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224082137/r/176964824123/u/53/f/640350/c/34625/s/31c30314/kg/391/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224082140id_/http://pi.feedsportal.com/r/176964791782/u/53/f/640350/c/34625/s/31be6e90/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224082140/r/176964791782/u/53/f/640350/c/34625/s/31be6e90/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224082356id_/http://pi.feedsportal.com/r/176967508598/u/53/f/640350/c/34625/s/31c15313/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224082356/r/176967508598/u/53/f/640350/c/34625/s/31c15313/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224082642id_/http://pi.feedsportal.com/r/176966948512/u/53/f/640350/c/34625/s/31bd6317/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224082642/r/176966948512/u/53/f/640350/c/34625/s/31bd6317/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224082835id_/http://pi.feedsportal.com/r/176966938985/u/53/f/640350/c/34625/s/31bc4aae/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224082835/r/176966938985/u/53/f/640350/c/34625/s/31bc4aae/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224083048id_/http://pi.feedsportal.com/r/176967492412/u/53/f/640350/c/34625/s/31bee09d/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224083048/r/176967492412/u/53/f/640350/c/34625/s/31bee09d/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224083226id_/http://pi.feedsportal.com/r/176964804560/u/53/f/640350/c/34625/s/31bd9ce1/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131224083226/r/176964804560/u/53/f/640350/c/34625/s/31bd9ce1/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227101839id_/http://pi.feedsportal.com/r/176964827915/u/53/f/640350/c/34625/s/31bf27ae/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131227101839/r/176964827915/u/53/f/640350/c/34625/s/31bf27ae/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227101854id_/http://pi.feedsportal.com/r/176964805279/u/53/f/640350/c/34625/s/31bf7450/a2t.img": {
+    "content_type": "image/gif",
+    "path": "pi.feedsportal.com/20131227101854/r/176964805279/u/53/f/640350/c/34625/s/31bf7450/a2t.img",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  }
+}

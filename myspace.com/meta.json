@@ -1,0 +1,99 @@
+{
+  "https://web.archive.org/web/20160215080256id_/https://myspace.com/editorial_rss.xml": {
+    "content_type": "application/xml; charset=\"utf-8\"",
+    "path": "myspace.com/20160215080256/editorial_rss.xml",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215124731id_/http://media.imeem.com/m/acmEGbblPo/aus=false/": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "https://myspace.com/",
+    "path": "myspace.com/20160215124731/index.html",
+    "used-by": [
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      },
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/index.html"
+      },
+      {
+        "capture": "20110207154820",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215124731id_/https://myspace.com/": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "217403",
+        "date": "Mon, 15 Feb 2016 12:47:32 GMT",
+        "set-cookie": "visit_id=3cf5a4a9-214b-417e-809d-c6f69260b2c0; domain=.myspace.com; path=/; expires=Mon, 15 Feb 2016 13:17:32 GMT; httpOnly, ads=adInitVisit%3D; domain=.myspace.com; path=/; expires=Wed, 16 Mar 2016 12:47:32 GMT, player=sequenceId%3D-1%26paused%3Dtrue%26currentTime%3D0%26volume%3D0.5%26mute%3Dfalse%26shuffled%3Dfalse%26repeat%3Doff%26mode%3Dqueue%26radioEntity%3D%26radioMediaType%3D%26radioMediaId%3D%26radioCurrentTime%3D0%26pinned%3Dfalse%26streamStartDateTime%3D%26radioStreamStartDateTime%3D%26at%3D360%26incognito%3Dfalse%26allowSkips%3Dtrue%26ccOn%3Dfalse; domain=.myspace.com; path=/; expires=Wed, 16 Mar 2016 12:47:32 GMT",
+        "strict-transport-security": "max-age=31536000",
+        "vary": "Accept-Encoding",
+        "x-handling-host": "ash2-app006",
+        "x-response-time": "113ms",
+        "x-trackingid": "367c0782-c703-4efa-af50-19a606f1d7e7"
+      }
+    }
+  },
+  "https://web.archive.org/web/20160224160437id_/http://media.imeem.com/m/B9yuGZhiDm/aus=false/": {
+    "content_type": "text/html; charset=utf-8",
+    "original_url": "https://myspace.com/",
+    "path": "myspace.com/20160224160437/index.html",
+    "used-by": [
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      },
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/index.html"
+      },
+      {
+        "capture": "20110207154820",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224160437id_/https://myspace.com/": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "218345",
+        "date": "Wed, 24 Feb 2016 16:04:37 GMT",
+        "set-cookie": "visit_id=459699e8-c74a-455a-81db-d67c13c75dce; domain=.myspace.com; path=/; expires=Wed, 24 Feb 2016 16:34:37 GMT; httpOnly, beacons_enabled=true; domain=.myspace.com; path=/; expires=Wed, 24 Feb 2016 16:34:37 GMT, ads=adInitVisit%3D; domain=.myspace.com; path=/; expires=Fri, 25 Mar 2016 16:04:37 GMT, player=sequenceId%3D-1%26paused%3Dtrue%26currentTime%3D0%26volume%3D0.5%26mute%3Dfalse%26shuffled%3Dfalse%26repeat%3Doff%26mode%3Dqueue%26radioEntity%3D%26radioMediaType%3D%26radioMediaId%3D%26radioCurrentTime%3D0%26pinned%3Dfalse%26streamStartDateTime%3D%26radioStreamStartDateTime%3D%26at%3D360%26incognito%3Dfalse%26allowSkips%3Dtrue%26ccOn%3Dfalse; domain=.myspace.com; path=/; expires=Fri, 25 Mar 2016 16:04:37 GMT",
+        "strict-transport-security": "max-age=31536000",
+        "vary": "Accept-Encoding",
+        "x-response-time": "172ms",
+        "x-trackingid": "47e95236-917d-4631-9ac5-5ebceed1171e"
+      }
+    }
+  },
+  "https://web.archive.org/web/20160224191607id_/https://myspace.com/editorial_rss.xml": {
+    "content_type": "application/xml; charset=\"utf-8\"",
+    "path": "myspace.com/20160224191607/editorial_rss.xml",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  }
+}

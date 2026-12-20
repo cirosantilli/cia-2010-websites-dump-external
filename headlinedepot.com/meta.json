@@ -1,0 +1,23 @@
+{
+  "https://web.archive.org/web/20110202020916id_/http://headlinedepot.com/feed.php?&url0=http://www.lemonde.fr/rss/sequence/0,2-3208,1-0,0.xml&Sfield=1&Smode=1&itle=&itemsnum=1&width=283&noitle=1&noheadlines=1&nodesc=1&nodates=0&submit=Continue&linecolor=%23f2f2f2&backgroundcolor=%23f2f2f2&headercolor=%2300acdd&datecolor=%23f2f2f2&titlecolor=%2300acdd&textcolor=%23545454&borderstyle=solid&borderwidth=0&separatorstyle=solid&separatorwidth=0&numurls=1": {
+    "content_type": "application/javascript",
+    "path": "headlinedepot.com/20110202020916/feed.php%3F24defa9dc32341efa79ac068ef100535413f7e48fc8bcc8ff19528bcd6599d6c",
+    "used-by": [
+      {
+        "capture": "20100513215752",
+        "site": "leactualites.com",
+        "url": "http://leactualites.com/"
+      },
+      {
+        "capture": "20110202020915",
+        "site": "leactualites.com",
+        "url": "http://leactualites.com/"
+      },
+      {
+        "capture": "20110319102753",
+        "site": "leactualites.com",
+        "url": "http://leactualites.com/"
+      }
+    ]
+  }
+}

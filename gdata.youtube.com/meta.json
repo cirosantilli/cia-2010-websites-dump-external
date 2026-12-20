@@ -1,0 +1,25 @@
+{
+  "https://web.archive.org/web/20110205075459id_/http://gdata.youtube.com/static/images/icn_star_empty_11x11.gif": {
+    "http": {
+      "headers": {
+        "cache-control": "private, max-age=0",
+        "content-length": "101",
+        "date": "Sat, 05 Feb 2011 07:54:59 GMT",
+        "expires": "Sat, 05 Feb 2011 07:54:59 GMT",
+        "last-modified": "Sun, 26 Oct 2008 18:42:44 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "gdata.youtube.com/20110205075459/static/images/icn_star_empty_11x11.gif",
+    "used-by": [
+      {
+        "capture": "20110205005554",
+        "site": "pakcricketgrd.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.youtube.com%2Frss%2Ftag%2Fpakistan%252520cricket.rss&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

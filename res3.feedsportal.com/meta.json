@@ -1,0 +1,152 @@
+{
+  "https://web.archive.org/web/20110203054358id_/http://res3.feedsportal.com/images/emailthis2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "627",
+        "date": "Thu, 03 Feb 2011 05:43:59 GMT",
+        "etag": "\"93f1b290369c236a0f08877c92f91988\"",
+        "last-modified": "Thu, 26 Jun 2008 09:43:56 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "OfFF/7ZTNbJJFPGHGCdj1n/5QEudv9bnJtlT2tC0BR0IZe23hOXii8wkHhNwmJ1n",
+        "x-amz-meta-jets3t-original-file-date-iso8601": "2008-02-14T10:03:20.000Z",
+        "x-amz-meta-md5-hash": "93f1b290369c236a0f08877c92f91988",
+        "x-amz-request-id": "68DD3F79BA303C0F"
+      }
+    },
+    "path": "res3.feedsportal.com/20110203054358/images/emailthis2.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203054402id_/http://res3.feedsportal.com/images/bookmark.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "1281",
+        "date": "Thu, 03 Feb 2011 05:44:03 GMT",
+        "etag": "\"75b9131ce15803402621ad7d693d4dd1\"",
+        "last-modified": "Thu, 26 Jun 2008 09:43:56 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "SW7wHfIcEgHKyFzgFQ7/GqcAoiK/P0KxWtFqu24qwpx/ky7Du+p0k74lUMnYQvzo",
+        "x-amz-meta-jets3t-original-file-date-iso8601": "2008-02-14T10:03:20.000Z",
+        "x-amz-meta-md5-hash": "75b9131ce15803402621ad7d693d4dd1",
+        "x-amz-request-id": "B51C2AB23530EEBD"
+      }
+    },
+    "path": "res3.feedsportal.com/20110203054402/images/bookmark.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130823070152id_/http://res3.feedsportal.com/social/linkedin.png": {
+    "path": "res3.feedsportal.com/20130823070152/social/linkedin.png",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130823070154id_/http://res3.feedsportal.com/social/email.png": {
+    "path": "res3.feedsportal.com/20130823070154/social/email.png",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130823070155id_/http://res3.feedsportal.com/social/facebook.png": {
+    "path": "res3.feedsportal.com/20130823070155/social/facebook.png",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130823070156id_/http://res3.feedsportal.com/social/googleplus.png": {
+    "path": "res3.feedsportal.com/20130823070156/social/googleplus.png",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130823143945id_/http://res3.feedsportal.com/social/twitter.png": {
+    "path": "res3.feedsportal.com/20130823143945/social/twitter.png",
+    "used-by": [
+      {
+        "capture": "20130823210223",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/abcworld_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130928001111id_/http://res3.feedsportal.com/social/twitter.png": {
+    "path": "res3.feedsportal.com/20130928001111/social/twitter.png",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130928013238id_/http://res3.feedsportal.com/social/facebook.png": {
+    "path": "res3.feedsportal.com/20130928013238/social/facebook.png",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130928013249id_/http://res3.feedsportal.com/social/linkedin.png": {
+    "path": "res3.feedsportal.com/20130928013249/social/linkedin.png",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130928013253id_/http://res3.feedsportal.com/social/googleplus.png": {
+    "path": "res3.feedsportal.com/20130928013253/social/googleplus.png",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130928013303id_/http://res3.feedsportal.com/social/email.png": {
+    "path": "res3.feedsportal.com/20130928013303/social/email.png",
+    "used-by": [
+      {
+        "capture": "20130927082847",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/nytimes.php"
+      }
+    ]
+  }
+}

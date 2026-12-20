@@ -1,0 +1,17 @@
+{
+  "https://web.archive.org/web/20101021013234id_/http://img.cricinfo.com/LINK/ci_button_150x60.gif": {
+    "path": "img.cricinfo.com/20101021013234/LINK/ci_button_150x60.gif",
+    "used-by": [
+      {
+        "capture": "20100805042903",
+        "site": "zubeenews.com",
+        "url": "http://www.zubeenews.com/sports.htm"
+      },
+      {
+        "capture": "20100805042903",
+        "site": "zubeenews.com",
+        "url": "http://zubeenews.com/sports.htm"
+      }
+    ]
+  }
+}

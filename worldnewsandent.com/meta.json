@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20110210043927id_/http://worldnewsandent.com/images/arab_27.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14127",
+        "date": "Thu, 10 Feb 2011 04:39:35 GMT",
+        "etag": "\"1c844-372f-476cfb80\"",
+        "last-modified": "Mon, 14 Dec 2009 13:30:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "worldnewsandent.com/20110210043927/images/arab_27.jpg",
+    "used-by": [
+      {
+        "capture": "20131206165402",
+        "site": "worldnewsandent.com",
+        "url": "http://worldnewsandent.com/main.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/arab_25.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/arab_25_login.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/arab_26.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/arab_28.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/arab_29.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/arab_30.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/images/menu8.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20131206165402id_/http://worldnewsandent.com/main.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3579",
+        "date": "Fri, 06 Dec 2013 16:54:02 GMT",
+        "last-modified": "Thu, 04 Apr 2013 12:44:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206165402id_/http://www.worldnewsandent.com/main.css": {
+    "original_url": "http://worldnewsandent.com/main.css",
+    "path": "worldnewsandent.com/20131206165402/main.css",
+    "used-by": [
+      {
+        "capture": "20131206164204",
+        "site": "worldnewsandent.com",
+        "url": "https://secure.worldnewsandent.com/cgi-bin/news.cgi"
+      }
+    ]
+  }
+}

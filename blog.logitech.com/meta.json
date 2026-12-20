@@ -1,0 +1,25 @@
+{
+  "https://web.archive.org/web/20110105213641id_/http://blog.logitech.com/wp-content/uploads/2010/05/Logitech-GTVEcosystem.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=1209600",
+        "connection": "close",
+        "content-length": "126699",
+        "date": "Wed, 05 Jan 2011 21:36:41 GMT",
+        "etag": "\"2b74232-1eeeb-49633fc67c440\"",
+        "expires": "Wed, 19 Jan 2011 21:36:41 GMT",
+        "last-modified": "Mon, 29 Nov 2010 16:58:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "blog.logitech.com/20110105213641/wp-content/uploads/2010/05/Logitech-GTVEcosystem.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012743",
+        "site": "it-proonline.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbigtech%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

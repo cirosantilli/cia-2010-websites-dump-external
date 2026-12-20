@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20110202020738id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_10.rss&chan=y&desc=1&targ=y": {
+    "status": "missing-html-for-script",
+    "statusNotes": "https://web.archive.org/web/20110202204254id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_10.rss&chan=y&desc=1&targ=y"
+  },
+  "https://web.archive.org/web/20110202020738id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_11.rss&chan=y&desc=1&targ=y": {
+    "status": "missing-html-for-script",
+    "statusNotes": "https://web.archive.org/web/20110202204226id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_11.rss&chan=y&desc=1&targ=y"
+  },
+  "https://web.archive.org/web/20110202020738id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_12.rss&chan=y&desc=1&targ=y": {
+    "status": "missing-html-for-script",
+    "statusNotes": "https://web.archive.org/web/20110202204216id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_12.rss&chan=y&desc=1&targ=y"
+  },
+  "https://web.archive.org/web/20110202020738id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_13.rss&chan=y&desc=1&targ=y": {
+    "status": "missing-html-for-script",
+    "statusNotes": "https://web.archive.org/web/20110202204234id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_13.rss&chan=y&desc=1&targ=y"
+  },
+  "https://web.archive.org/web/20110202020738id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_9.rss&chan=y&desc=1&targ=y": {
+    "status": "missing-html-for-script",
+    "statusNotes": "https://web.archive.org/web/20110202204244id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fwww.coolrunning.com%2Fengine%2Faffiliate%2F3_9.rss&chan=y&desc=1&targ=y"
+  },
+  "https://web.archive.org/web/20110202055226id_/http://rss2js.com/generate.php?src=http%3A%2F%2Fhosted.ap.org%2Flineups%2FTOPHEADS-rss_2.0.xml%3FSITE%3DILROR%26SECTION%3DHOME&chan=title&desc=1&targ=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  }
+}

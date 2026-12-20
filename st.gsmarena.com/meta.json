@@ -1,0 +1,202 @@
+{
+  "https://web.archive.org/web/20110202203705id_/http://st.gsmarena.com/vv/reviewsimg/samsung-i9003-galaxy-sl/thumb2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7524",
+        "date": "Wed, 02 Feb 2011 20:37:05 GMT",
+        "last-modified": "Wed, 02 Feb 2011 18:49:49 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202203705/vv/reviewsimg/samsung-i9003-galaxy-sl/thumb2.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202203720id_/http://st.gsmarena.com/vv/newsimg/10/08/nokia-n9-specs/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4968",
+        "date": "Wed, 02 Feb 2011 20:37:20 GMT",
+        "last-modified": "Tue, 24 Aug 2010 11:04:00 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202203720/vv/newsimg/10/08/nokia-n9-specs/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215037id_/http://st.gsmarena.com/vv//newsimg/11/02/lg-optimus-3d-teaser-video/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5758",
+        "date": "Wed, 02 Feb 2011 21:50:37 GMT",
+        "last-modified": "Wed, 02 Feb 2011 10:06:59 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202215037/vv/%00/newsimg/11/02/lg-optimus-3d-teaser-video/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215049id_/http://st.gsmarena.com/vv//newsimg/10/10/samsung-wave-ii/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3577",
+        "date": "Wed, 02 Feb 2011 21:50:49 GMT",
+        "last-modified": "Mon, 04 Oct 2010 09:55:13 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202215049/vv/%00/newsimg/10/10/samsung-wave-ii/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215058id_/http://st.gsmarena.com/vv//newsimg/11/02/samsung-i9003/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5159",
+        "date": "Wed, 02 Feb 2011 21:50:58 GMT",
+        "last-modified": "Wed, 02 Feb 2011 09:23:27 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202215058/vv/%00/newsimg/11/02/samsung-i9003/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215109id_/http://st.gsmarena.com/vv//newsimg/11/02/lg-optimus-2x/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6679",
+        "date": "Wed, 02 Feb 2011 21:51:09 GMT",
+        "last-modified": "Tue, 01 Feb 2011 15:32:26 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202215109/vv/%00/newsimg/11/02/lg-optimus-2x/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215123id_/http://st.gsmarena.com/vv//newsimg/11/02/x10-x8-families-get-updated/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8184",
+        "date": "Wed, 02 Feb 2011 21:51:23 GMT",
+        "last-modified": "Tue, 01 Feb 2011 12:49:32 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202215123/vv/%00/newsimg/11/02/x10-x8-families-get-updated/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202215145id_/http://st.gsmarena.com/vv/reviewsimg/lg-optimus-2x/preview/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7021",
+        "date": "Wed, 02 Feb 2011 21:51:45 GMT",
+        "last-modified": "Tue, 01 Feb 2011 19:24:38 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110202215145/vv/reviewsimg/lg-optimus-2x/preview/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203010426id_/http://st.gsmarena.com/vv//newsimg/11/02/samsung-i9003-offic/thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5404",
+        "date": "Thu, 03 Feb 2011 01:04:26 GMT",
+        "last-modified": "Wed, 02 Feb 2011 14:47:38 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110203010426/vv/%00/newsimg/11/02/samsung-i9003-offic/thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205170347id_/http://st.gsmarena.com/vv/newsimg/11/02/new-android-web-market/thumb2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6525",
+        "date": "Sat, 05 Feb 2011 17:03:48 GMT",
+        "last-modified": "Wed, 02 Feb 2011 21:51:01 GMT",
+        "server": "nginx/0.7.67"
+      }
+    },
+    "path": "st.gsmarena.com/20110205170347/vv/newsimg/11/02/new-android-web-market/thumb2.jpg",
+    "used-by": [
+      {
+        "capture": "20110203012811",
+        "site": "itwebtoday.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gsmarena.com%2Frss-news-reviews.php3&num=10&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  }
+}

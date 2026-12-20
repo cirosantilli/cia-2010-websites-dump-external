@@ -1,0 +1,91 @@
+{
+  "https://web.archive.org/web/20110630004148id_/http://media.abcmobilephones.com/reviews/ordernoww.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=315360000",
+        "connection": "close",
+        "content-length": "2547",
+        "date": "Thu, 30 Jun 2011 00:41:47 GMT",
+        "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+        "last-modified": "Thu, 03 Feb 2011 22:38:19 GMT",
+        "server": "nginx/0.8.53"
+      }
+    },
+    "path": "media.abcmobilephones.com/20110630004148/reviews/ordernoww.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110630004152id_/http://media.abcmobilephones.com/reviews/fedex.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=315360000",
+        "connection": "close",
+        "content-length": "2341",
+        "date": "Thu, 30 Jun 2011 00:41:51 GMT",
+        "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+        "last-modified": "Thu, 03 Feb 2011 22:38:18 GMT",
+        "server": "nginx/0.8.53"
+      }
+    },
+    "path": "media.abcmobilephones.com/20110630004152/reviews/fedex.gif",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110630004201id_/http://media.abcmobilephones.com/reviews/ordernow.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=315360000",
+        "connection": "close",
+        "content-length": "3775",
+        "date": "Thu, 30 Jun 2011 00:42:00 GMT",
+        "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+        "last-modified": "Thu, 03 Feb 2011 22:38:19 GMT",
+        "server": "nginx/0.8.53"
+      }
+    },
+    "path": "media.abcmobilephones.com/20110630004201/reviews/ordernow.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131211020942id_/http://media.abcmobilephones.com/phones/sanyo/sanyo_scp2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, must-revalidate, proxy-revalidate",
+        "connection": "close",
+        "content-length": "6137",
+        "date": "Wed, 11 Dec 2013 02:09:42 GMT",
+        "expires": "Fri, 10 Jan 2014 02:09:42 GMT",
+        "last-modified": "Sat, 03 Nov 2012 05:25:05 GMT",
+        "pragma": "public",
+        "server": "nginx"
+      }
+    },
+    "path": "media.abcmobilephones.com/20131211020942/phones/sanyo/sanyo_scp2.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

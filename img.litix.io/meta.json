@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20210817132421id_/https://img.litix.io/a.gif": {
+    "http": {
+      "headers": {
+        "access-control-allow-methods": "POST, GET",
+        "access-control-allow-origin": "*",
+        "cache-control": "no-cache,no-store,must-revalidate",
+        "connection": "keep-alive",
+        "content-length": "43",
+        "date": "Tue, 17 Aug 2021 13:24:21 GMT",
+        "expires": "Mon, 01 Jan 1990 00:00:00 GMT",
+        "pragma": "no-cache"
+      }
+    },
+    "path": "img.litix.io/20210817132421/a.gif",
+    "used-by": [
+      {
+        "capture": "20210817130741",
+        "site": "rokan-news.com",
+        "url": "https://f.vimeocdn.com/p/external/mux.js"
+      }
+    ]
+  }
+}

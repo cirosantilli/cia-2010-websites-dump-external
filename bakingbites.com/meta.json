@@ -1,0 +1,107 @@
+{
+  "https://web.archive.org/web/20110308133739id_/http://bakingbites.com/wp-content/uploads/2011/03/cupcakeshop.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "35109",
+        "date": "Tue, 08 Mar 2011 13:37:39 GMT",
+        "etag": "\"34cb235-8925-49da919c1fa7c\"",
+        "last-modified": "Fri, 04 Mar 2011 14:38:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "bakingbites.com/20110308133739/wp-content/uploads/2011/03/cupcakeshop.jpg",
+    "used-by": [
+      {
+        "capture": "20110304224351",
+        "site": "recipe-dujour.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbakingbites%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110308133742id_/http://bakingbites.com/wp-content/uploads/2011/03/DSC_7766.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "47430",
+        "date": "Tue, 08 Mar 2011 13:37:42 GMT",
+        "etag": "\"34cb22f-b946-49d95347efcb0\"",
+        "last-modified": "Thu, 03 Mar 2011 14:54:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "bakingbites.com/20110308133742/wp-content/uploads/2011/03/DSC_7766.jpg",
+    "used-by": [
+      {
+        "capture": "20110304224351",
+        "site": "recipe-dujour.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbakingbites%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110702023759id_/http://bakingbites.com/wp-content/uploads/2011/03/DSC_8733.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "66480",
+        "date": "Sat, 02 Jul 2011 02:38:03 GMT",
+        "etag": "\"7530cf-103b0-4a3fa354cecf4\"",
+        "last-modified": "Mon, 23 May 2011 23:55:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "bakingbites.com/20110702023759/wp-content/uploads/2011/03/DSC_8733.jpg",
+    "used-by": [
+      {
+        "capture": "20110304224351",
+        "site": "recipe-dujour.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbakingbites%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110702023904id_/http://bakingbites.com/wp-content/uploads/2011/03/DSC_8742.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "66960",
+        "date": "Sat, 02 Jul 2011 02:39:04 GMT",
+        "etag": "\"7530cd-10590-4a3fa354c8b21\"",
+        "last-modified": "Mon, 23 May 2011 23:55:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "bakingbites.com/20110702023904/wp-content/uploads/2011/03/DSC_8742.jpg",
+    "used-by": [
+      {
+        "capture": "20110304224351",
+        "site": "recipe-dujour.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbakingbites%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111228183731id_/http://bakingbites.com/wp-content/uploads/2011/03/twistpan.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "50894",
+        "date": "Wed, 28 Dec 2011 18:37:31 GMT",
+        "etag": "\"7530d3-c6ce-4a3fa354da0cf\"",
+        "last-modified": "Mon, 23 May 2011 23:55:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "bakingbites.com/20111228183731/wp-content/uploads/2011/03/twistpan.jpg",
+    "used-by": [
+      {
+        "capture": "20110304224351",
+        "site": "recipe-dujour.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fbakingbites%3Fformat%3Dxml&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

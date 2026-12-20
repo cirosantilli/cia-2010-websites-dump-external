@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20021202084413id_/http://image.linkexchange.com/lelogo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "349",
+        "date": "Mon, 02 Dec 2002 08:44:14 GMT",
+        "etag": "\"46d73-15d-369aafed\"",
+        "last-modified": "Tue, 12 Jan 1999 02:14:05 GMT",
+        "server": "Apache/1.3.6 (Unix)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20021202084413id_/http://leader.linkexchange.com/1/X1530051/showlogo": {
+    "original_url": "http://image.linkexchange.com/lelogo.gif",
+    "path": "image.linkexchange.com/20021202084413/lelogo.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  }
+}

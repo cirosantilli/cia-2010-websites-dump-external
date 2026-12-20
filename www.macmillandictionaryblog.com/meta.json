@@ -1,0 +1,68 @@
+{
+  "https://web.archive.org/web/20110126082836id_/http://www.macmillandictionaryblog.com/wp-content/uploads/2010/09/MacmillanPhotolibrary_52154_teacher_Macmillan-Mexico-160x300.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9761",
+        "date": "Wed, 26 Jan 2011 08:28:36 GMT",
+        "etag": "\"7c300e2-2621-48fabeb6fe0c0\"",
+        "last-modified": "Tue, 07 Sep 2010 14:07:39 GMT",
+        "server": "Apache/2.2.9 (Fedora)",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "www.macmillandictionaryblog.com/20110126082836/wp-content/uploads/2010/09/MacmillanPhotolibrary_52154_teacher_Macmillan-Mexico-160x300.jpg",
+    "used-by": [
+      {
+        "capture": "20110202132615",
+        "site": "onlineenglishexercises.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.macmillandictionaryblog.com%2Ffeed&chan=y&num=3&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110126082843id_/http://www.macmillandictionaryblog.com/wp-content/uploads/2010/09/StudentBlog-290x300.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19157",
+        "date": "Wed, 26 Jan 2011 08:28:43 GMT",
+        "etag": "\"c210cc-4ad5-48fd019ffb2c0\"",
+        "last-modified": "Thu, 09 Sep 2010 09:17:39 GMT",
+        "server": "Apache/2.2.9 (Fedora)",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "www.macmillandictionaryblog.com/20110126082843/wp-content/uploads/2010/09/StudentBlog-290x300.jpg",
+    "used-by": [
+      {
+        "capture": "20110202132615",
+        "site": "onlineenglishexercises.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.macmillandictionaryblog.com%2Ffeed&chan=y&num=3&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110206150917id_/http://www.macmillandictionaryblog.com/wp-content/uploads/2011/01/MacmillanPhotolibrary_21169_cookies-300x221.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16773",
+        "date": "Sun, 06 Feb 2011 15:09:18 GMT",
+        "etag": "\"c210e0-4185-49b22e9e2f080\"",
+        "last-modified": "Mon, 31 Jan 2011 11:42:42 GMT",
+        "server": "Apache/2.2.9 (Fedora)",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "www.macmillandictionaryblog.com/20110206150917/wp-content/uploads/2011/01/MacmillanPhotolibrary_21169_cookies-300x221.jpg",
+    "used-by": [
+      {
+        "capture": "20110202132615",
+        "site": "onlineenglishexercises.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.macmillandictionaryblog.com%2Ffeed&chan=y&num=3&targ=y&utf=y&pc=y&html=a"
+      }
+    ]
+  }
+}

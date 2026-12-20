@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110129101841id_/http://www.bloomberg.com/gifs/headline.gif?2874": {
+    "original_url": "http://images.bloomberg.com/legacy/headline.gif?2874",
+    "path": "images.bloomberg.com/20110129101841/legacy/headline.gif%3F2874",
+    "used-by": [
+      {
+        "capture": "20101025101405",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/news.htm"
+      },
+      {
+        "capture": "20120619092004",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/news.htm"
+      }
+    ]
+  }
+}

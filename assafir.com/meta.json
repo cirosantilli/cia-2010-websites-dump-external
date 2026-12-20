@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20131213074154id_/http://www.assafir.com/Photos/Photos06-12-2013/758121705.jpg": {
+    "original_url": "http://assafir.com/Photos/Photos06-12-2013/758121705.jpg",
+    "path": "assafir.com/20131213074154/Photos/Photos06-12-2013/758121705.jpg",
+    "used-by": [
+      {
+        "capture": "20131206163936",
+        "site": "worldnewsandent.com",
+        "url": "http://worldnewsandent.com/index4.php"
+      },
+      {
+        "capture": "20131206163936",
+        "site": "www.worldnewsandent.com",
+        "url": "http://www.worldnewsandent.com/index4.php"
+      }
+    ]
+  }
+}

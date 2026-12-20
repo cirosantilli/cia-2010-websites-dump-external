@@ -1,0 +1,16 @@
+{
+  "https://web.archive.org/web/20091016142859id_/http://itde.vccs.edu/rss2js/feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fworldservice%2Flearningenglish%2Findex.xml&chan=title&num=0&desc=0&date=n&targ=n": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20101231175151id_/http://itde.vccs.edu/rss2js/feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fworldservice%2Flearningenglish%2Findex.xml&chan=title&num=0&desc=0&date=n&targ=y": {
+    "content_type": "application/javascript",
+    "path": "itde.vccs.edu/20101231175151/rss2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.bbc.co.uk%2Fworldservice%2Flearningenglish%2Findex.xml&chan=title&num=0&desc=0&date=n&targ=y",
+    "used-by": [
+      {
+        "capture": "20101230040348",
+        "site": "hienglish.net",
+        "url": "http://hienglish.net/hi_upd.html"
+      }
+    ]
+  }
+}

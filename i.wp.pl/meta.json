@@ -1,0 +1,170 @@
+{
+  "https://web.archive.org/web/20220531202719id_/http://i.wp.pl/a/f/jpeg/25868/adamek_maddalone_470_cios.jpeg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "117125",
+        "date": "Tue, 31 May 2022 20:27:19 GMT",
+        "etag": "\"4d01d08d-1c985\"",
+        "expires": "Wed, 01 Jun 2022 14:27:19 GMT",
+        "last-modified": "Fri, 10 Dec 2010 07:02:37 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20220531202719/a/f/jpeg/25868/adamek_maddalone_470_cios.jpeg",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220531202720id_/http://i.wp.pl/a/f/gif/25988/kliczko_golf_bild470.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "58886",
+        "date": "Tue, 31 May 2022 20:27:20 GMT",
+        "etag": "\"4d1d9813-e606\"",
+        "expires": "Wed, 01 Jun 2022 14:27:20 GMT",
+        "last-modified": "Fri, 31 Dec 2010 08:45:07 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20220531202720/a/f/gif/25988/kliczko_golf_bild470.gif",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220531202720id_/http://i.wp.pl/a/f/jpeg/25229/mariusz_wach_mike_gladysz470.jpeg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "38926",
+        "date": "Tue, 31 May 2022 20:27:20 GMT",
+        "etag": "\"4c7b54e5-980e\"",
+        "expires": "Wed, 01 Jun 2022 14:27:20 GMT",
+        "last-modified": "Mon, 30 Aug 2010 06:51:17 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20220531202720/a/f/jpeg/25229/mariusz_wach_mike_gladysz470.jpeg",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220531202720id_/http://i.wp.pl/a/f/png/25965/cote_470.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "328061",
+        "date": "Tue, 31 May 2022 20:27:20 GMT",
+        "etag": "\"4d18d6ba-5017d\"",
+        "expires": "Wed, 01 Jun 2022 14:27:20 GMT",
+        "last-modified": "Mon, 27 Dec 2010 18:11:06 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20220531202720/a/f/png/25965/cote_470.png",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230719072511id_/http://i.wp.pl/a/f/jpeg/24416/tomasz_adamek_konferencja_2010_470.jpeg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "149585",
+        "date": "Wed, 19 Jul 2023 07:25:11 GMT",
+        "etag": "\"4bd57548-24851\"",
+        "expires": "Thu, 20 Jul 2023 01:25:11 GMT",
+        "last-modified": "Mon, 26 Apr 2010 11:13:12 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20230719072511/a/f/jpeg/24416/tomasz_adamek_konferencja_2010_470.jpeg",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230719072511id_/http://i.wp.pl/a/f/jpeg/25988/samuel_peter_kliczko470.jpeg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "85085",
+        "date": "Wed, 19 Jul 2023 07:25:12 GMT",
+        "etag": "\"4d1d9ef2-14c5d\"",
+        "expires": "Thu, 20 Jul 2023 01:25:12 GMT",
+        "last-modified": "Fri, 31 Dec 2010 09:14:26 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20230719072511/a/f/jpeg/25988/samuel_peter_kliczko470.jpeg",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230719072512id_/http://i.wp.pl/a/f/jpeg/23304/kliczko_witalij_wladimir470.jpeg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=64800",
+        "connection": "keep-alive",
+        "content-length": "75940",
+        "date": "Wed, 19 Jul 2023 07:25:12 GMT",
+        "etag": "\"4aef3d31-128a4\"",
+        "expires": "Thu, 20 Jul 2023 01:25:12 GMT",
+        "last-modified": "Mon, 02 Nov 2009 20:12:33 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "i.wp.pl/20230719072512/a/f/jpeg/23304/kliczko_witalij_wladimir470.jpeg",
+    "used-by": [
+      {
+        "capture": "20101231172215",
+        "site": "boxingstop.net",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fsport.wp.pl%2Fkat%2C1878%2Crss.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

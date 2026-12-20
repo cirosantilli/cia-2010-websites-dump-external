@@ -1,0 +1,138 @@
+{
+  "https://web.archive.org/web/20020914045111id_/http://www.goto.com/images-affiliates/befree/hor3.gif": {
+    "original_url": "http://www.overture.com/images-affiliates/befree/hor3.gif",
+    "path": "www.overture.com/20020914045111/images-affiliates/befree/hor3.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20020914045111id_/http://www.overture.com/images-affiliates/befree/hor3.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "51",
+        "date": "Sat, 14 Sep 2002 04:51:13 GMT",
+        "etag": "\"c214b-33-39074b8b\"",
+        "last-modified": "Wed, 26 Apr 2000 20:03:23 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20020914045229id_/http://www.goto.com/images-affiliates/befree/flatarrow1.gif": {
+    "original_url": "http://www.overture.com/images-affiliates/befree/flatarrow1.gif",
+    "path": "www.overture.com/20020914045229/images-affiliates/befree/flatarrow1.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20020914045229id_/http://www.overture.com/images-affiliates/befree/flatarrow1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "995",
+        "date": "Sat, 14 Sep 2002 04:52:31 GMT",
+        "etag": "\"c213b-3e3-39064300\"",
+        "last-modified": "Wed, 26 Apr 2000 01:14:40 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20021014120734id_/http://www.goto.com/images-affiliates/befree/flatarrow1.gif": {
+    "original_url": "http://www.overture.com/images-affiliates/befree/flatarrow1.gif",
+    "path": "www.overture.com/20021014120734/images-affiliates/befree/flatarrow1.gif",
+    "used-by": [
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20021014120734id_/http://www.overture.com/images-affiliates/befree/flatarrow1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "995",
+        "date": "Mon, 14 Oct 2002 12:07:36 GMT",
+        "etag": "\"11882e-3e3-39064300\"",
+        "last-modified": "Wed, 26 Apr 2000 01:14:40 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20021128082434id_/http://www.goto.com/images-affiliates/befree/gotologo.gif": {
+    "original_url": "http://www.overture.com/images-affiliates/befree/gotologo.gif",
+    "path": "www.overture.com/20021128082434/images-affiliates/befree/gotologo.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20021128082434id_/http://www.overture.com/images-affiliates/befree/gotologo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "484",
+        "date": "Thu, 28 Nov 2002 08:24:36 GMT",
+        "etag": "\"14130-1e4-3be9ab0b\"",
+        "last-modified": "Wed, 07 Nov 2001 21:43:39 GMT",
+        "server": "Apache/1.3.27 (Unix)"
+      }
+    }
+  }
+}

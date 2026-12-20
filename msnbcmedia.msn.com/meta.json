@@ -1,0 +1,1397 @@
+{
+  "https://web.archive.org/web/20101227083428id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/101226_egyptcrash=443a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Mon, 27 Dec 2010 08:34:28 GMT",
+        "etag": "W/\"30de2ee7faa4cb1:243\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Sun, 26 Dec 2010 12:46:23 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20101227083428/j/MSNBC/Components/Photo/_new/101226_egyptcrash=443a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101227092017",
+        "site": "info-ology.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=6&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101227083447id_/http://msnbcmedia.msn.com/j/ap/mideast%20israel%20palestinians-639370173_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20101227083447/j/ap/mideast%20israel%20palestinians-639370173_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101227092017",
+        "site": "info-ology.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=6&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101227092017id_/http://msnbcmedia.msn.com/j/ap/russia%20khodorkovsky--705519775_v2.thumb.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101230125327id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/101229-%20Juarez-hmed-209p.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20101230125327/j/MSNBC/Components/Photo/_new/101229-%20Juarez-hmed-209p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101230130837",
+        "site": "globalcitizennews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230125337id_/http://msnbcmedia.msn.com/j/ap/iraq%20--1528696455_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20101230125337/j/ap/iraq%20--1528696455_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101230130837",
+        "site": "globalcitizennews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230125341id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/101230-water-ireland-hmed-2a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2862",
+        "date": "Thu, 30 Dec 2010 12:53:41 GMT",
+        "etag": "\"7fe8cbe5da8cb1:484\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Thu, 30 Dec 2010 10:39:55 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20101230125341/j/MSNBC/Components/Photo/_new/101230-water-ireland-hmed-2a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101230130837",
+        "site": "globalcitizennews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230125352id_/http://msnbcmedia.msn.com/j/ap/denmark%20terror%20arrests-170649763_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20101230125352/j/ap/denmark%20terror%20arrests-170649763_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101230130837",
+        "site": "globalcitizennews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230125356id_/http://msnbcmedia.msn.com/j/ap/mideast%20israel%20katsav-1752196588_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20101230125356/j/ap/mideast%20israel%20katsav-1752196588_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101230130837",
+        "site": "globalcitizennews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230125403id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/101229-chavez-hmed-4a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1952",
+        "date": "Thu, 30 Dec 2010 12:54:03 GMT",
+        "etag": "W/\"a041b76d4fa7cb1:46c\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Wed, 29 Dec 2010 11:56:29 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20101230125403/j/MSNBC/Components/Photo/_new/101229-chavez-hmed-4a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20101230130837",
+        "site": "globalcitizennews.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230130837id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/101230-greece-blast-vmed-1a.thumb.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110112020423id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110111-biden-hmed-110a.thumb.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110112020423id_/http://msnbcmedia.msn.com/j/ap/mideast%20israel%20palestinians--1454215117_v2.thumb.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110112025159id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Video/__NEW/x_lon_nn_assange_110111.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2393",
+        "date": "Wed, 12 Jan 2011 02:51:59 GMT",
+        "etag": "\"4e6370e2bdb1cb1:247\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Tue, 11 Jan 2011 18:32:21 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110112025159/j/MSNBC/Components/Video/__NEW/x_lon_nn_assange_110111.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110112020423",
+        "site": "info-ology.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=6&targ=y&html=a"
+      },
+      {
+        "capture": "20110112020423",
+        "site": "infosharenews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=6&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110113153623id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/msnh-110110-flood-938p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1639",
+        "date": "Thu, 13 Jan 2011 15:36:23 GMT",
+        "etag": "W/\"48f1fc51b1cb1:46c\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Tue, 11 Jan 2011 05:39:58 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110113153623/j/MSNBC/Components/Photo/_new/msnh-110110-flood-938p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110112020423",
+        "site": "info-ology.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=6&targ=y&html=a"
+      },
+      {
+        "capture": "20110112020423",
+        "site": "infosharenews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=6&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129010636id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/StewartTwitterRevolution.thumb.png": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110129010636id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/tattoo.thumb.png": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110129020110id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-tunisia-hmed-935a.thumb.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110129035316id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/egypt_outages.thumb.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4169",
+        "date": "Sat, 29 Jan 2011 03:53:16 GMT",
+        "etag": "\"4be9b3717bfcb1:484\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Fri, 28 Jan 2011 18:13:14 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110129035316/j/MSNBC/Components/Photo/_new/egypt_outages.thumb.png",
+    "used-by": [
+      {
+        "capture": "20110129010636",
+        "site": "atomworldnews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032117%2Fdevice%2Frss%2Frss.xml&targ=y&num=9&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129035515id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-obama-mubarak-2010-1p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2442",
+        "date": "Sat, 29 Jan 2011 03:55:15 GMT",
+        "etag": "\"027d23e3ebfcb1:484\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Fri, 28 Jan 2011 22:53:57 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110129035515/j/MSNBC/Components/Photo/_new/110128-obama-mubarak-2010-1p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110129020110",
+        "site": "atomworldnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129064134id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-coslog-solar-double-1230p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "public",
+        "connection": "close",
+        "content-length": "2667",
+        "date": "Sat, 29 Jan 2011 06:41:34 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110129064134/j/MSNBC/Components/Photo/_new/110128-coslog-solar-double-1230p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110129010636",
+        "site": "atomworldnews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032117%2Fdevice%2Frss%2Frss.xml&targ=y&num=9&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129083110id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-coslog-tut-3p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2875",
+        "date": "Sat, 29 Jan 2011 08:31:10 GMT",
+        "etag": "\"9fe29aa24bbfcb1:46c\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Sat, 29 Jan 2011 00:29:48 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110129083110/j/MSNBC/Components/Photo/_new/110128-coslog-tut-3p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110129020110",
+        "site": "atomworldnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110131192614id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110118-hurricane-hmed.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2619",
+        "date": "Mon, 31 Jan 2011 19:26:14 GMT",
+        "etag": "W/\"42aed11ea5c0cb1:243\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Sun, 30 Jan 2011 17:42:52 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110131192614/j/MSNBC/Components/Photo/_new/110118-hurricane-hmed.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110131203219",
+        "site": "unitedterritorynews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032122%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110131203237id_/http://msnbcmedia.msn.com/j/ap/russia%20protest%20-62819164_v2.thumb.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110131225608id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110131-airport-cairo-hmed-6a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2548",
+        "date": "Mon, 31 Jan 2011 22:56:08 GMT",
+        "etag": "W/\"e6983ee951c1cb1:243\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Mon, 31 Jan 2011 14:19:45 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110131225608/j/MSNBC/Components/Photo/_new/110131-airport-cairo-hmed-6a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110131203219",
+        "site": "unitedterritorynews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032122%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&num=4&html=a"
+      },
+      {
+        "capture": "20110131203237",
+        "site": "unitedterritorynews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=7&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201000518id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110131_mertz1.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2546",
+        "date": "Tue, 01 Feb 2011 00:05:18 GMT",
+        "etag": "W/\"a66098486ac1cb1:247\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Mon, 31 Jan 2011 17:14:13 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110201000518/j/MSNBC/Components/Photo/_new/110131_mertz1.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110131203237",
+        "site": "unitedterritorynews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=7&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202124101id_/http://msnbcmedia.msn.com/j/ap/mideast%20egypt%20protest-1671656496_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20110202124101/j/ap/mideast%20egypt%20protest-1671656496_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110131203219",
+        "site": "unitedterritorynews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032122%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202124111id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-mattress-hmed-5p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2196",
+        "date": "Wed, 02 Feb 2011 12:41:11 GMT",
+        "etag": "\"c861d1cf55c1cb1:243\"",
+        "expires": "Thu, 03 Mar 2011 23:26:18 GMT",
+        "last-modified": "Mon, 31 Jan 2011 14:47:41 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110202124111/j/MSNBC/Components/Photo/_new/110128-mattress-hmed-5p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110131203219",
+        "site": "unitedterritorynews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032122%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202135512id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-stephen-zunes-1220p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2190",
+        "date": "Wed, 02 Feb 2011 13:55:12 GMT",
+        "etag": "\"12c27eea2fbfcb1:484\"",
+        "expires": "Thu, 03 Mar 2011 23:25:37 GMT",
+        "last-modified": "Fri, 28 Jan 2011 21:11:22 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110202135512/j/MSNBC/Components/Photo/_new/110128-stephen-zunes-1220p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110129020110",
+        "site": "atomworldnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=11&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110207094856id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110206-gangs-hmed-7a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2916",
+        "date": "Mon, 07 Feb 2011 09:48:56 GMT",
+        "etag": "W/\"72ca1a8fa3c6cb1:243\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Mon, 07 Feb 2011 08:46:49 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110207094856/j/MSNBC/Components/Photo/_new/110206-gangs-hmed-7a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110207112036",
+        "site": "rowleyworldpost.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&targ=y&num=10&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110207111020id_/http://msnbcmedia.msn.com/j/ap/mideast%20egypt--469515210_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20110207111020/j/ap/mideast%20egypt--469515210_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110207112036",
+        "site": "rowleyworldpost.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&targ=y&num=10&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208133035id_/http://msnbcmedia.msn.com/j/ap/germany%20security%20conference--1599680887_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20110208133035/j/ap/germany%20security%20conference--1599680887_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208133150id_/http://msnbcmedia.msn.com/j/ap/mideast%20echoes%20of%2089-238832998_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20110208133150/j/ap/mideast%20echoes%20of%2089-238832998_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110207112036",
+        "site": "rowleyworldpost.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&targ=y&num=10&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208133305id_/http://msnbcmedia.msn.com/j/ap/mideast%20egypt--469515210_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20110208133305/j/ap/mideast%20egypt--469515210_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208133329id_/http://msnbcmedia.msn.com/j/ap/germany": {
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 13:33:29 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20110208133333id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/g-pol-110207-obama-7a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2815",
+        "date": "Tue, 08 Feb 2011 13:33:33 GMT",
+        "etag": "W/\"91ae2533dac6cb1:46c\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Mon, 07 Feb 2011 15:17:57 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110208133333/j/MSNBC/Components/Photo/_new/g-pol-110207-obama-7a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208133342id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110203-healthcare-hearing-hmed-8a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2440",
+        "date": "Tue, 08 Feb 2011 13:33:42 GMT",
+        "etag": "\"94ac3be186c4cb1:46c\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Fri, 04 Feb 2011 16:16:29 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110208133342/j/MSNBC/Components/Photo/_new/110203-healthcare-hearing-hmed-8a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208133349id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/g-pol-110207-obama-oreilly-combo-730.thumb.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "public",
+        "connection": "close",
+        "content-length": "2687",
+        "date": "Tue, 08 Feb 2011 13:33:49 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110208133349/j/MSNBC/Components/Photo/_new/g-pol-110207-obama-oreilly-combo-730.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208165207id_/http://msnbcmedia.msn.com/j/ap/gop%20spending%20analysis-33741649_v2.thumb.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208165207id_/http://msnbcmedia.msn.com/j/ap/issa%20obama-1557703207_v2.thumb.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208165207id_/http://msnbcmedia.msn.com/j/ap/reagan%20cheney--82773877_v2.thumb.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208190457id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Slideshows/_production/twip_110203_/twip_110203_-tease.thumb.jpg": {
+    "status": "failed-http-400"
+  },
+  "https://web.archive.org/web/20110208192414id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/g-pol-110207-obama-commerce-315p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2162",
+        "date": "Tue, 08 Feb 2011 19:24:14 GMT",
+        "etag": "W/\"ee80a55395c7cb1:247\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Tue, 08 Feb 2011 13:37:27 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110208192414/j/MSNBC/Components/Photo/_new/g-pol-110207-obama-commerce-315p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208205556id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/g-pol-110208-dean-6a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3030",
+        "date": "Tue, 08 Feb 2011 20:55:56 GMT",
+        "etag": "\"ce4cee89fc7cb1:243\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Tue, 08 Feb 2011 14:46:57 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110208205556/j/MSNBC/Components/Photo/_new/g-pol-110208-dean-6a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208205726id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110208-florida-jobs-6a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3162",
+        "date": "Tue, 08 Feb 2011 20:57:26 GMT",
+        "etag": "W/\"bde9de8398c7cb1:46c\"",
+        "expires": "Tue, 01 Jan 2030 00:00:00 GMT",
+        "last-modified": "Tue, 08 Feb 2011 14:00:17 GMT",
+        "p3p": "CP=\"BUS CUR CONo FIN IVDo ONL OUR PHY SAMo TELo\"",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110208205726/j/MSNBC/Components/Photo/_new/110208-florida-jobs-6a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110209064017id_/http://msnbcmedia.msn.com/j/ap/reagan%20centennial%20palin--1059636935_v2.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20110209064017/j/ap/reagan%20centennial%20palin--1059636935_v2.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110208165207",
+        "site": "brickmanfinancialnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032552%2Fdevice%2Frss%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/dubai": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20250912021156id_/https://www.msn.com/j/ap/dubai"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/germany": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20110208133329id_/http://msnbcmedia.msn.com/j/ap/germany"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/jazz": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20250917063209id_/https://www.msn.com/j/ap/jazz"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/luger": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20230626190928id_/http://www.msn.com/j/ap/luger"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/nascar": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20230626190930id_/http://www.msn.com/j/ap/nascar"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/newton": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20230626084805id_/http://www.msn.com/j/ap/newton"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/pebble": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/pistons": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20230626190930id_/http://www.msn.com/j/ap/pistons"
+  },
+  "https://web.archive.org/web/20110211103227id_/http://msnbcmedia.msn.com/j/ap/rangers": {
+    "status": "missing-http-404",
+    "statusNotes": "https://web.archive.org/web/20250911213043id_/https://www.msn.com/j/ap/rangers"
+  },
+  "https://web.archive.org/web/20110211103959id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110210-goodell.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2120",
+        "date": "Fri, 11 Feb 2011 10:39:59 GMT",
+        "etag": "\"1bba5d4267c9cb1:0\"",
+        "last-modified": "Thu, 10 Feb 2011 21:12:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211103959/j/MSNBC/Components/Photo/_new/110210-goodell.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211104047id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110209_spt-goodell-smith.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2160",
+        "date": "Fri, 11 Feb 2011 10:40:47 GMT",
+        "etag": "\"38b6f05614c9cb1:0\"",
+        "last-modified": "Thu, 10 Feb 2011 11:19:10 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211104047/j/MSNBC/Components/Photo/_new/110209_spt-goodell-smith.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211104149id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/g-spt-110210-kobe-ray-allen-810p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2667",
+        "date": "Fri, 11 Feb 2011 10:41:50 GMT",
+        "etag": "\"e9b2eb3a2c9cb1:0\"",
+        "last-modified": "Fri, 11 Feb 2011 04:13:19 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211104149/j/MSNBC/Components/Photo/_new/g-spt-110210-kobe-ray-allen-810p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211104230id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110106_sidney_crosby.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Fri, 11 Feb 2011 10:42:31 GMT",
+        "etag": "\"b02c987bf6c8cb1:0\"",
+        "last-modified": "Thu, 10 Feb 2011 07:45:27 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211104230/j/MSNBC/Components/Photo/_new/110106_sidney_crosby.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211104324id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/spt-110210-penguins-kings.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Fri, 11 Feb 2011 10:43:25 GMT",
+        "etag": "\"b5152d0a4c9cb1:0\"",
+        "last-modified": "Fri, 11 Feb 2011 04:33:21 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211104324/j/MSNBC/Components/Photo/_new/spt-110210-penguins-kings.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211104344id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/spt-110210-uconnstjohns.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2128",
+        "date": "Fri, 11 Feb 2011 10:43:44 GMT",
+        "etag": "\"b78cf6be93c9cb1:0\"",
+        "last-modified": "Fri, 11 Feb 2011 02:31:11 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET",
+        "x-wr-modification": "Content-Length"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211104344/j/MSNBC/Components/Photo/_new/spt-110210-uconnstjohns.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211104348id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/g-spt-110210-ray-allen-611p.thumb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Fri, 11 Feb 2011 10:43:48 GMT",
+        "etag": "\"cc8b22c392c9cb1:0\"",
+        "last-modified": "Fri, 11 Feb 2011 02:24:08 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "msnbcmedia.msn.com/20110211104348/j/MSNBC/Components/Photo/_new/g-spt-110210-ray-allen-611p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20110211103227",
+        "site": "worldfeedstoday.com",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&font=Arial&font_size=12&src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032112%2Fdevice%2Frss%2Frss.xml&target=blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130320035632id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/ss-121218-malala-tease.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20130320035632/j/MSNBC/Components/Photo/_new/ss-121218-malala-tease.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210225349id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/bill-m--fink42208F69-EE7E-8173-7E2E-92F88EACA974.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131210225349/j/MSNBC/Components/Photo/_new/bill-m--fink42208F69-EE7E-8173-7E2E-92F88EACA974.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210230215id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/121017-coslog-centauri-350p.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131210230215/j/MSNBC/Components/Photo/_new/121017-coslog-centauri-350p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210231219id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/130319-JupiterPhoto-hmed-1150a_files.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131210231219/j/MSNBC/Components/Photo/_new/130319-JupiterPhoto-hmed-1150a_files.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/electronics.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210233233id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6525227-121012-5c1c4252499-screen-shot-2012-10-12-11-42.thumb.jpeg": {
+    "path": "msnbcmedia.msn.com/20131210233233/j/MSNBC/Components/Photo/_new/1c6525227-121012-5c1c4252499-screen-shot-2012-10-12-11-42.thumb.jpeg",
+    "used-by": [
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210233752id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6511635-screenshot-4.thumb.png": {
+    "path": "msnbcmedia.msn.com/20131210233752/j/MSNBC/Components/Photo/_new/1c6511635-screenshot-4.thumb.png",
+    "used-by": [
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210235947id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6512055-traffic.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131210235947/j/MSNBC/Components/Photo/_new/1c6512055-traffic.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130723030407",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/electronics.php"
+      },
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213154504id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/bill-m--finkA19BB1D6-CBDA-1B86-1DB9-24CB2E785529.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213154504/j/MSNBC/Components/Photo/_new/bill-m--finkA19BB1D6-CBDA-1B86-1DB9-24CB2E785529.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213155532id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/bill-m--finkE46207D5-B9BB-631E-D1D6-853BE4DFF1C3.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213155532/j/MSNBC/Components/Photo/_new/bill-m--finkE46207D5-B9BB-631E-D1D6-853BE4DFF1C3.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213162820id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/bill-m--fink08C4AEC8-51B7-53E0-88BB-253D65EB3D70.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213162820/j/MSNBC/Components/Photo/_new/bill-m--fink08C4AEC8-51B7-53E0-88BB-253D65EB3D70.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728192403",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213164500id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/130318-pearl-vmed-135p.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213164500/j/MSNBC/Components/Photo/_new/130318-pearl-vmed-135p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213164924id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/130318-vatican-hmed-910p.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213164924/j/MSNBC/Components/Photo/_new/130318-vatican-hmed-910p.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213165824id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/pope-tease.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213165824/j/MSNBC/Components/Photo/_new/pope-tease.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213170306id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/2013/March/130318/130319-syria-chemical-831a.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213170306/j/MSNBC/Components/Photo/2013/March/130318/130319-syria-chemical-831a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213170342id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6512046-image.thumb.jpeg": {
+    "path": "msnbcmedia.msn.com/20131213170342/j/MSNBC/Components/Photo/_new/1c6512046-image.thumb.jpeg",
+    "used-by": [
+      {
+        "capture": "20130728195239",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213170924id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6464917-march-madness-caesars.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213170924/j/MSNBC/Components/Photo/_new/1c6464917-march-madness-caesars.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728195239",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213171606id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6510603-online-reviews-traxo-screengrab.thumb.png": {
+    "path": "msnbcmedia.msn.com/20131213171606/j/MSNBC/Components/Photo/_new/1c6510603-online-reviews-traxo-screengrab.thumb.png",
+    "used-by": [
+      {
+        "capture": "20130728195239",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213171814id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/130319-fletcher-palestinians-01a.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213171814/j/MSNBC/Components/Photo/_new/130319-fletcher-palestinians-01a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213173303id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/130319-iraq-church-01.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213173303/j/MSNBC/Components/Photo/_new/130319-iraq-church-01.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213174205id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/130319-baghdad-blast-530a.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213174205/j/MSNBC/Components/Photo/_new/130319-baghdad-blast-530a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213174643id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/1c6472428-315amylunamanderino1.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213174643/j/MSNBC/Components/Photo/_new/1c6472428-315amylunamanderino1.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728195239",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131213175056id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/msn-130319-iraq2003-430a.thumb.jpg": {
+    "path": "msnbcmedia.msn.com/20131213175056/j/MSNBC/Components/Photo/_new/msn-130319-iraq2003-430a.thumb.jpg",
+    "used-by": [
+      {
+        "capture": "20130728201145",
+        "site": "atomworldnews.com",
+        "url": "http://atomworldnews.com/index_content.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220411191343id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110111-biden-hmed-110a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Mon, 11 Apr 2022 19:13:43 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220411191347id_/http://msnbcmedia.msn.com/j/ap/mideast%2520israel%2520palestinians--1454215117_v2.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Mon, 11 Apr 2022 19:13:46 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220516233341id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Slideshows/_production/twip_110203_/twip_110203_-tease.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Mon, 16 May 2022 23:33:40 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220517001510id_/http://msnbcmedia.msn.com/j/ap/gop%2520spending%2520analysis-33741649_v2.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Tue, 17 May 2022 00:15:10 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220517001510id_/http://msnbcmedia.msn.com/j/ap/reagan%2520cheney--82773877_v2.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Tue, 17 May 2022 00:15:10 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220517001511id_/http://msnbcmedia.msn.com/j/ap/issa%2520obama-1557703207_v2.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Tue, 17 May 2022 00:15:11 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220517042406id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/110128-tunisia-hmed-935a.thumb.jpg": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Tue, 17 May 2022 04:24:05 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220517042409id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/StewartTwitterRevolution.thumb.png": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Tue, 17 May 2022 04:24:09 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220517042409id_/http://msnbcmedia.msn.com/j/MSNBC/Components/Photo/_new/tattoo.thumb.png": {
+    "http": {
+      "headers": {
+        "content-length": "142",
+        "date": "Tue, 17 May 2022 04:24:09 GMT",
+        "server": "Microsoft-IIS/10.0",
+        "x-powered-by": "ASP.NET"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626084737id_/http://msnbcmedia.msn.com/j/ap/dubai": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 08:47:37 GMT",
+        "x-msedge-ref": "Ref A: 448F6FB6575E402FBA63427617A91E25 Ref B: PAOEDGE0609 Ref C: 2023-06-26T08:47:37Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626084737id_/http://msnbcmedia.msn.com/j/ap/rangers": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 08:47:37 GMT",
+        "x-msedge-ref": "Ref A: 30A11B02A00E4885A41E2C52C0D5A1F6 Ref B: PAOEDGE0515 Ref C: 2023-06-26T08:47:37Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626084805id_/http://msnbcmedia.msn.com/j/ap/newton": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 08:48:04 GMT",
+        "x-msedge-ref": "Ref A: D589C1730E0940FE81FABE0FF72F6D7D Ref B: PAOEDGE0511 Ref C: 2023-06-26T08:48:05Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626190928id_/http://msnbcmedia.msn.com/j/ap/luger": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:09:27 GMT",
+        "x-msedge-ref": "Ref A: D11F1360EC2E4541915DA8DA71BF7A2E Ref B: CO1EDGE1211 Ref C: 2023-06-26T19:09:28Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626190930id_/http://msnbcmedia.msn.com/j/ap/jazz": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:09:30 GMT",
+        "x-msedge-ref": "Ref A: 0A3CA05824E1436FB0341A87771E922D Ref B: CO1EDGE1620 Ref C: 2023-06-26T19:09:30Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626190930id_/http://msnbcmedia.msn.com/j/ap/nascar": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:09:29 GMT",
+        "x-msedge-ref": "Ref A: 3B30D52E7FBF43ECA17EAD1472B0BF48 Ref B: CO1EDGE1908 Ref C: 2023-06-26T19:09:30Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626190930id_/http://msnbcmedia.msn.com/j/ap/pistons": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:09:29 GMT",
+        "x-msedge-ref": "Ref A: 37721828CE46491D93CA5AE0474D95BA Ref B: CO1EDGE1218 Ref C: 2023-06-26T19:09:30Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626191034id_/http://msnbcmedia.msn.com/j/ap/jazz": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:10:33 GMT",
+        "x-msedge-ref": "Ref A: 5AF67DABDC834CA886C4A397935302BB Ref B: BY3EDGE0505 Ref C: 2023-06-26T19:10:34Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626191034id_/http://msnbcmedia.msn.com/j/ap/nascar": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:10:33 GMT",
+        "x-msedge-ref": "Ref A: EB9DE7B61AAD4FAB9E4F4DE1AF51053C Ref B: CO1EDGE2013 Ref C: 2023-06-26T19:10:34Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230626191036id_/http://msnbcmedia.msn.com/j/ap/pistons": {
+    "http": {
+      "headers": {
+        "content-length": "0",
+        "date": "Mon, 26 Jun 2023 19:10:35 GMT",
+        "x-msedge-ref": "Ref A: 26660EE38C7043CBA63407B48B3FD7A1 Ref B: PAOEDGE0518 Ref C: 2023-06-26T19:10:36Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20250911155631id_/https://msnbcmedia.msn.com/j/ap/germany": {
+    "http": {
+      "headers": {
+        "accept-ch": "Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version",
+        "content-length": "0",
+        "date": "Thu, 11 Sep 2025 15:56:31 GMT",
+        "x-msedge-ref": "Ref A: 07571F6256864CE991A6ECF885099CFB Ref B: YMQ31EDGE0220 Ref C: 2025-09-11T15:56:31Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20250911210401id_/https://msnbcmedia.msn.com/j/ap/rangers": {
+    "http": {
+      "headers": {
+        "accept-ch": "Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version",
+        "content-length": "0",
+        "date": "Thu, 11 Sep 2025 21:04:00 GMT",
+        "x-msedge-ref": "Ref A: 926CB2EAFB014CB1AAA034862D6F5247 Ref B: DUS30EDGE0822 Ref C: 2025-09-11T21:04:01Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20250911210813id_/https://msnbcmedia.msn.com/j/ap/jazz": {
+    "http": {
+      "headers": {
+        "accept-ch": "Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version",
+        "content-length": "0",
+        "date": "Thu, 11 Sep 2025 21:08:12 GMT",
+        "x-msedge-ref": "Ref A: 01A3A4B9BF7E43488409E2E85928A379 Ref B: AMS04EDGE1707 Ref C: 2025-09-11T21:08:13Z"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20250912015822id_/https://msnbcmedia.msn.com/j/ap/dubai": {
+    "http": {
+      "headers": {
+        "accept-ch": "Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version",
+        "content-length": "0",
+        "date": "Fri, 12 Sep 2025 01:58:22 GMT",
+        "x-msedge-ref": "Ref A: 538B5A02DFF54D61910F410D06B9DA0D Ref B: AMS04EDGE2210 Ref C: 2025-09-12T01:58:22Z"
+      },
+      "status": 301
+    }
+  }
+}

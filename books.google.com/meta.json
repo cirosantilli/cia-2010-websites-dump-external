@@ -1,0 +1,1195 @@
+{
+  "https://web.archive.org/web/20090929113020id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "cache-control": "private, x-gzip-ok=\"\"",
+        "date": "Tue, 29 Sep 2009 11:33:10 GMT",
+        "last-modified": "Wed, 23 Sep 2009 22:30:16 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "books.google.com/20090929113020/books/api.js",
+    "used-by": [
+      {
+        "capture": "20090923210829",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091029012414id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "cache-control": "private, x-gzip-ok=\"\"",
+        "date": "Thu, 29 Oct 2009 01:24:14 GMT",
+        "last-modified": "Thu, 22 Oct 2009 14:15:46 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "books.google.com/20091029012414/books/api.js",
+    "used-by": [
+      {
+        "capture": "20091029094337",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100513052059id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_36251d0f02a9eaa9d12162759978caad.js?hl=en",
+    "path": "books.google.com/20100513052059/books/api_36251d0f02a9eaa9d12162759978caad.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20100511001610",
+        "site": "lesummumdelafinance.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100722005708id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_458c4e3622a405869029dbed614ef8a4.js?hl=en",
+    "path": "books.google.com/20100722005708/books/api_458c4e3622a405869029dbed614ef8a4.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20100722072357",
+        "site": "europeantravelcafe.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20100722072357",
+        "site": "www.europeantravelcafe.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101103043359id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_cc66d870f8c5121e58bd5cef2281e141.js?hl=en",
+    "path": "books.google.com/20101103043359/books/api_cc66d870f8c5121e58bd5cef2281e141.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20101103044922",
+        "site": "mythriftytrip.com",
+        "url": "http://www.google.com/jsapi"
+      },
+      {
+        "capture": "20101103044922",
+        "site": "www.mythriftytrip.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101229010149id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en",
+    "path": "books.google.com/20101229010149/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20101227015921",
+        "site": "directoalgrano.net",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101230204622id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en",
+    "path": "books.google.com/20101230204622/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20101230164341",
+        "site": "noticiasmusica.net",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110106075449id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en",
+    "path": "books.google.com/20110106075449/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110106043758",
+        "site": "fixashion.net",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110106162955id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Thu, 06 Jan 2011 16:29:55 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110106163014id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en",
+    "path": "books.google.com/20110106163014/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110106220800",
+        "site": "politicalscope.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110106163014id_/http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "84339",
+        "cache-control": "public, max-age=2419200",
+        "date": "Wed, 05 Jan 2011 17:04:35 GMT",
+        "expires": "Wed, 02 Feb 2011 17:04:35 GMT",
+        "last-modified": "Fri, 17 Dec 2010 00:29:06 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110107130027id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en",
+    "path": "books.google.com/20110107130027/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110107081532",
+        "site": "world-news-now.net",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110109075902id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Sun, 09 Jan 2011 07:59:03 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110109075905id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en",
+    "path": "books.google.com/20110109075905/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110109074416",
+        "site": "directoalgrano.net",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110109075905id_/http://books.google.com/books/api_e9b2ca3e66be30cfdcad265c0f8d9209.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "1676988",
+        "cache-control": "public, max-age=2419200",
+        "date": "Mon, 20 Dec 2010 22:09:17 GMT",
+        "expires": "Mon, 17 Jan 2011 22:09:17 GMT",
+        "last-modified": "Fri, 17 Dec 2010 00:29:06 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110130121733id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Sun, 30 Jan 2011 12:17:34 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110130121734id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en",
+    "path": "books.google.com/20110130121734/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110128095941",
+        "site": "100yardas.com",
+        "url": "http://100yardas.com/js/combo_script.js"
+      },
+      {
+        "capture": "20110129032914",
+        "site": "cricket-cafe.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20110129234723",
+        "site": "kukrinews.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110130121734id_/http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "162156",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 28 Jan 2011 15:14:58 GMT",
+        "expires": "Fri, 25 Feb 2011 15:14:58 GMT",
+        "last-modified": "Sat, 22 Jan 2011 02:53:31 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201180220id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en",
+    "path": "books.google.com/20110201180220/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110128213548",
+        "site": "autonewsarabia.com",
+        "url": "http://www.google.com/jsapi"
+      },
+      {
+        "capture": "20110201192039",
+        "site": "eurosportssummary.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20110201205657",
+        "site": "techtopnews.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201233808id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_aa71bec69335b1fc1067ebea747aa1d7.js?hl=en",
+    "path": "books.google.com/20110201233808/books/api_aa71bec69335b1fc1067ebea747aa1d7.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110201225724",
+        "site": "techtopnews.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202040354id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_aa71bec69335b1fc1067ebea747aa1d7.js?hl=en",
+    "path": "books.google.com/20110202040354/books/api_aa71bec69335b1fc1067ebea747aa1d7.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110129020327",
+        "site": "globalbaseballnews.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202041750id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_aa71bec69335b1fc1067ebea747aa1d7.js?hl=en",
+    "path": "books.google.com/20110202041750/books/api_aa71bec69335b1fc1067ebea747aa1d7.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110202050500",
+        "site": "ballbatstumpsandbails.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202094927id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en",
+    "path": "books.google.com/20110202094927/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110202094922",
+        "site": "deprensaenlarevisiondehoy.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202151941id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en",
+    "path": "books.google.com/20110202151941/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110202144304",
+        "site": "europeantravelcafe.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20110202144304",
+        "site": "www.europeantravelcafe.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202205622id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_aa71bec69335b1fc1067ebea747aa1d7.js?hl=en",
+    "path": "books.google.com/20110202205622/books/api_aa71bec69335b1fc1067ebea747aa1d7.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110202213658",
+        "site": "smart-financeology.com",
+        "url": "https://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203024824id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en",
+    "path": "books.google.com/20110203024824/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110203024810",
+        "site": "fightskillsresource.com",
+        "url": "https://www.google.com/jsapi"
+      },
+      {
+        "capture": "20110203023008",
+        "site": "smart-travel-consultant.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204143339id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Fri, 04 Feb 2011 14:33:39 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110204143341id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en",
+    "path": "books.google.com/20110204143341/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110204124210",
+        "site": "politicalscope.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204143341id_/http://books.google.com/books/api_c1a08ce5e2cb9d699d871808b6f7ec86.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "156199",
+        "cache-control": "public, max-age=2419200",
+        "date": "Wed, 02 Feb 2011 19:10:22 GMT",
+        "expires": "Wed, 02 Mar 2011 19:10:22 GMT",
+        "last-modified": "Sat, 22 Jan 2011 02:53:31 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110206195249id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en",
+    "path": "books.google.com/20110206195249/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110208022718",
+        "site": "playonnews.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110206195249id_/http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "165580",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 04 Feb 2011 21:53:10 GMT",
+        "expires": "Fri, 04 Mar 2011 21:53:10 GMT",
+        "last-modified": "Fri, 04 Feb 2011 01:12:48 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207135652id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Mon, 07 Feb 2011 13:56:52 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110208095202id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 08 Feb 2011 09:52:02 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110208095959id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 08 Feb 2011 09:59:59 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110208105752id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 08 Feb 2011 10:57:52 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110208105753id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en",
+    "path": "books.google.com/20110208105753/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110208104841",
+        "site": "freshtechonline.com",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20110208111408",
+        "site": "subcontinentnews.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208105753id_/http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "306283",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 04 Feb 2011 21:53:10 GMT",
+        "expires": "Fri, 04 Mar 2011 21:53:10 GMT",
+        "last-modified": "Fri, 04 Feb 2011 01:12:48 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110209093043id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Wed, 09 Feb 2011 09:30:43 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110209093051id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en",
+    "path": "books.google.com/20110209093051/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110208100016",
+        "site": "stylishlydressed.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110209093051id_/http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "385215",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 04 Feb 2011 22:30:36 GMT",
+        "expires": "Fri, 04 Mar 2011 22:30:36 GMT",
+        "last-modified": "Fri, 04 Feb 2011 01:12:48 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110209143100id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Wed, 09 Feb 2011 14:31:00 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110209143102id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en",
+    "path": "books.google.com/20110209143102/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110210040337",
+        "site": "mythriftytrip.com",
+        "url": "https://www.google.com/jsapi"
+      },
+      {
+        "capture": "20110209165618",
+        "site": "spectranewsonline.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110209143102id_/http://books.google.com/books/api_d73ad91ca6f4f7da63d6fb5b4c2ff8ce.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "405472",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 04 Feb 2011 21:53:10 GMT",
+        "expires": "Fri, 04 Mar 2011 21:53:10 GMT",
+        "last-modified": "Fri, 04 Feb 2011 01:12:48 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110224211343id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Thu, 24 Feb 2011 21:13:43 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110224211346id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_4845a61f59d94ce0749488ad29501f23.js?hl=en",
+    "path": "books.google.com/20110224211346/books/api_4845a61f59d94ce0749488ad29501f23.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110224155056",
+        "site": "ballbatstumpsandbails.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110224211346id_/http://books.google.com/books/api_4845a61f59d94ce0749488ad29501f23.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "89239",
+        "cache-control": "public, max-age=2419200",
+        "date": "Wed, 23 Feb 2011 20:26:27 GMT",
+        "expires": "Wed, 23 Mar 2011 20:26:27 GMT",
+        "last-modified": "Fri, 18 Feb 2011 23:27:12 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110226031219id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Sat, 26 Feb 2011 03:12:19 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110226031225id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_f1eb63e8771942fb143faa772ecf65fd.js?hl=en",
+    "path": "books.google.com/20110226031225/books/api_f1eb63e8771942fb143faa772ecf65fd.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110226050031",
+        "site": "ballbatstumpsandbails.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110226031225id_/http://books.google.com/books/api_f1eb63e8771942fb143faa772ecf65fd.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "68035",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 25 Feb 2011 08:18:30 GMT",
+        "expires": "Fri, 25 Mar 2011 08:18:30 GMT",
+        "last-modified": "Thu, 24 Feb 2011 23:27:17 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110412101107id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 12 Apr 2011 10:11:07 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110412140407id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_ca1f8212699aca1304131c3b00dddffb.js?hl=en",
+    "path": "books.google.com/20110412140407/books/api_ca1f8212699aca1304131c3b00dddffb.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110412063654",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110412140407id_/http://books.google.com/books/api_ca1f8212699aca1304131c3b00dddffb.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "42022",
+        "cache-control": "public, max-age=2419200",
+        "date": "Tue, 12 Apr 2011 02:23:45 GMT",
+        "expires": "Tue, 10 May 2011 02:23:45 GMT",
+        "last-modified": "Tue, 29 Mar 2011 00:19:36 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110413122447id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Wed, 13 Apr 2011 12:24:47 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110413122448id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_ca1f8212699aca1304131c3b00dddffb.js?hl=en",
+    "path": "books.google.com/20110413122448/books/api_ca1f8212699aca1304131c3b00dddffb.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110413143802",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110413122448id_/http://books.google.com/books/api_ca1f8212699aca1304131c3b00dddffb.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "122463",
+        "cache-control": "public, max-age=2419200",
+        "date": "Tue, 12 Apr 2011 02:23:45 GMT",
+        "expires": "Tue, 10 May 2011 02:23:45 GMT",
+        "last-modified": "Tue, 29 Mar 2011 00:19:36 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110829074815id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Mon, 29 Aug 2011 07:48:15 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    },
+    "original_url": "http://books.google.com/books/api_513c8eb327ac75d5a136034f2c23484f.js?hl=en",
+    "path": "books.google.com/20110829074815/books/api_513c8eb327ac75d5a136034f2c23484f.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110830101520",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110829074815id_/http://books.google.com/books/api_513c8eb327ac75d5a136034f2c23484f.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "55526",
+        "cache-control": "public, max-age=2419200",
+        "date": "Sun, 28 Aug 2011 16:22:49 GMT",
+        "expires": "Sun, 25 Sep 2011 16:22:49 GMT",
+        "last-modified": "Mon, 22 Aug 2011 19:55:50 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110830064131id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 30 Aug 2011 06:41:32 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110919130627id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Mon, 19 Sep 2011 13:06:27 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20110919130628id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_66f0c6bfdecde669a9ec1b05531f344f.js?hl=en",
+    "path": "books.google.com/20110919130628/books/api_66f0c6bfdecde669a9ec1b05531f344f.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20110918211138",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110919130628id_/http://books.google.com/books/api_66f0c6bfdecde669a9ec1b05531f344f.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "264513",
+        "cache-control": "public, max-age=2419200",
+        "date": "Fri, 16 Sep 2011 11:37:55 GMT",
+        "expires": "Fri, 14 Oct 2011 11:37:55 GMT",
+        "last-modified": "Fri, 09 Sep 2011 21:07:14 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111014042851id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_cb6958885fc6bea97856e75bbb6b4497.js?hl=en",
+    "path": "books.google.com/20111014042851/books/api_cb6958885fc6bea97856e75bbb6b4497.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20111014192519",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20111014192519",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi/?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111018002740id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 18 Oct 2011 00:27:40 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20111018002741id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_cb6958885fc6bea97856e75bbb6b4497.js?hl=en",
+    "path": "books.google.com/20111018002741/books/api_cb6958885fc6bea97856e75bbb6b4497.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20111018002816",
+        "site": "noticiasmusica.net",
+        "url": "https://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111018002741id_/http://books.google.com/books/api_cb6958885fc6bea97856e75bbb6b4497.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "29506",
+        "cache-control": "public, max-age=2419200",
+        "date": "Mon, 17 Oct 2011 16:15:55 GMT",
+        "expires": "Mon, 14 Nov 2011 16:15:55 GMT",
+        "last-modified": "Wed, 12 Oct 2011 18:41:19 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111025093319id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "249",
+        "date": "Tue, 25 Oct 2011 09:33:19 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20111026101502id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/api_be2c05abb00eae7f87cbb0f9648cf171.js?hl=en",
+    "path": "books.google.com/20111026101502/books/api_be2c05abb00eae7f87cbb0f9648cf171.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20111025002704",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111026101502id_/http://books.google.com/books/api_be2c05abb00eae7f87cbb0f9648cf171.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "485647",
+        "cache-control": "public, max-age=2419200",
+        "date": "Thu, 20 Oct 2011 19:20:55 GMT",
+        "expires": "Thu, 17 Nov 2011 19:20:55 GMT",
+        "last-modified": "Tue, 18 Oct 2011 18:16:19 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120217082001id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "283",
+        "date": "Fri, 17 Feb 2012 08:20:01 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20120217082003id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_b189a3f7641def71a0444a6be64cc8b4.js?hl=en",
+    "path": "books.google.com/20120217082003/books/javascript/api_b189a3f7641def71a0444a6be64cc8b4.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120216234936",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120219184356",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120217082003id_/http://books.google.com/books/javascript/api_b189a3f7641def71a0444a6be64cc8b4.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "35824",
+        "cache-control": "public, max-age=2419200",
+        "date": "Thu, 16 Feb 2012 22:22:59 GMT",
+        "expires": "Thu, 15 Mar 2012 22:22:59 GMT",
+        "last-modified": "Wed, 15 Feb 2012 21:01:40 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120622101802id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_69f260bb20f79e65daa67a90d5a828b5.js?hl=en",
+    "path": "books.google.com/20120622101802/books/javascript/api_69f260bb20f79e65daa67a90d5a828b5.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120629103258",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120629103258",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120701081623id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_b9ee852b3231a450c67d122471b67ac7.js?hl=en",
+    "path": "books.google.com/20120701081623/books/javascript/api_b9ee852b3231a450c67d122471b67ac7.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120630221914",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120630221914",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120730114936id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_e2fade9d59a8d1b7a287277ed5d8bc1b.js?hl=en",
+    "path": "books.google.com/20120730114936/books/javascript/api_e2fade9d59a8d1b7a287277ed5d8bc1b.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120730075750",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120730075750",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120830143928id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "283",
+        "date": "Thu, 30 Aug 2012 14:39:28 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20120830143929id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_b2e31953bca9cd83eb7c0d2949651346.js?hl=en",
+    "path": "books.google.com/20120830143929/books/javascript/api_b2e31953bca9cd83eb7c0d2949651346.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120830050053",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120830180009",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120830050053",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120830180009",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120830143929id_/http://books.google.com/books/javascript/api_b2e31953bca9cd83eb7c0d2949651346.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "141671",
+        "cache-control": "public, max-age=2419200",
+        "date": "Tue, 28 Aug 2012 23:18:18 GMT",
+        "expires": "Tue, 25 Sep 2012 23:18:18 GMT",
+        "last-modified": "Mon, 27 Aug 2012 17:06:19 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130602211916id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_db322ac7b0f33d23b5c2bb54fd516414.js?hl=en",
+    "path": "books.google.com/20130602211916/books/javascript/api_db322ac7b0f33d23b5c2bb54fd516414.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20130603110143",
+        "site": "globalbaseballnews.com",
+        "url": "https://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130602211916id_/http://books.google.com/books/javascript/api_db322ac7b0f33d23b5c2bb54fd516414.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "46481",
+        "cache-control": "public, max-age=2419200",
+        "date": "Sun, 02 Jun 2013 08:24:35 GMT",
+        "expires": "Sun, 30 Jun 2013 08:24:35 GMT",
+        "last-modified": "Tue, 28 May 2013 19:44:07 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130603213426id_/http://books.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "283",
+        "date": "Mon, 03 Jun 2013 21:34:26 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130626041721id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://books.google.com/books/javascript/api_b37ec3564daffe2306902d4657547280.js?hl=en",
+    "path": "books.google.com/20130626041721/books/javascript/api_b37ec3564daffe2306902d4657547280.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20130625195643",
+        "site": "techtopnews.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20211104193329id_/http://books.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://books.google.com/books/javascript/api_c2cd905bf438f67cbaaf84a3c531be0a.js?hl=en",
+    "path": "books.google.com/20211104193329/books/javascript/api_c2cd905bf438f67cbaaf84a3c531be0a.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20130519004417",
+        "site": "ballbatstumpsandbails.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  }
+}

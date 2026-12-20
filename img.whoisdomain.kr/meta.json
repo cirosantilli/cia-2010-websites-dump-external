@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/web/20110702051109id_/http://img.whoisdomain.kr/banners/banner_common.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "793",
+        "date": "Sat, 02 Jul 2011 05:11:09 GMT",
+        "etag": "\"2ea8a9-319-4945eb4c\"",
+        "last-modified": "Mon, 15 Dec 2008 05:29:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "img.whoisdomain.kr/20110702051109/banners/banner_common.js",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130304061442id_/http://img.whoisdomain.kr/banners/update_view.php?id=8701": {
+    "content_type": "application/javascript",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 04 Mar 2013 06:14:42 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "img.whoisdomain.kr/20130304061442/banners/update_view.php%3Fid=8701",
+    "used-by": [
+      {
+        "capture": "20130917174211",
+        "site": "worldnewscenter.net",
+        "url": "http://img.whoisdomain.kr/banners/8701/banner_8701_utf8.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130917174211id_/http://img.whoisdomain.kr/banners/8701/banner_8701_utf8.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "540",
+        "date": "Tue, 17 Sep 2013 17:42:11 GMT",
+        "etag": "\"2eac0c-21c-5236bece\"",
+        "last-modified": "Mon, 16 Sep 2013 08:18:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "img.whoisdomain.kr/20130917174211/banners/8701/banner_8701_utf8.js",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131205164452id_/http://img.whoisdomain.kr/banners/8701/20130916171821.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "41407",
+        "date": "Thu, 05 Dec 2013 16:44:52 GMT",
+        "etag": "\"2ead13-a1bf-5236bece\"",
+        "last-modified": "Mon, 16 Sep 2013 08:18:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "img.whoisdomain.kr/20131205164452/banners/8701/20130916171821.jpg",
+    "used-by": [
+      {
+        "capture": "20130917174211",
+        "site": "worldnewscenter.net",
+        "url": "http://img.whoisdomain.kr/banners/8701/banner_8701_utf8.js"
+      }
+    ]
+  }
+}

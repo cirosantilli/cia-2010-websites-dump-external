@@ -1,0 +1,104 @@
+{
+  "https://web.archive.org/web/20210817130054id_/https://imasdk.googleapis.com/js/sdkloader/loader.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "137",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "public, max-age=900",
+        "content-length": "18973",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 12:58:37 GMT",
+        "expires": "Tue, 17 Aug 2021 13:13:37 GMT",
+        "last-modified": "Mon, 09 Aug 2021 21:36:29 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "imasdk.googleapis.com/20210817130054/js/sdkloader/loader.js",
+    "used-by": [
+      {
+        "capture": "20210817130619",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130619id_/https://imasdk.googleapis.com/js/sdkloader/ima3.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "private, max-age=900, stale-while-revalidate=3600",
+        "content-length": "349691",
+        "date": "Tue, 17 Aug 2021 13:06:19 GMT",
+        "expires": "Tue, 17 Aug 2021 13:06:19 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "imasdk.googleapis.com/20210817130619/js/sdkloader/ima3.js",
+    "used-by": [
+      {
+        "capture": "20210817130634",
+        "site": "rokan-news.com",
+        "url": "https://f.vimeocdn.com/p/3.39.1/js/player.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130731id_/https://imasdk.googleapis.com/js/sdkloader/ima3.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "private, max-age=900, stale-while-revalidate=3600",
+        "content-length": "349691",
+        "date": "Tue, 17 Aug 2021 13:07:31 GMT",
+        "expires": "Tue, 17 Aug 2021 13:07:31 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "imasdk.googleapis.com/20210817130731/js/sdkloader/ima3.js",
+    "used-by": [
+      {
+        "capture": "20210817130742",
+        "site": "rokan-news.com",
+        "url": "https://f.vimeocdn.com/p/3.39.1/js/chromeless.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130850id_/https://imasdk.googleapis.com/js/sdkloader/loader.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "public, max-age=900",
+        "content-length": "53343",
+        "cross-origin-resource-policy": "cross-origin",
+        "date": "Tue, 17 Aug 2021 13:08:50 GMT",
+        "expires": "Tue, 17 Aug 2021 13:23:50 GMT",
+        "last-modified": "Mon, 09 Aug 2021 21:36:29 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "imasdk.googleapis.com/20210817130850/js/sdkloader/loader.js",
+    "used-by": [
+      {
+        "capture": "20210817130731",
+        "site": "rokan-news.com",
+        "url": "https://imasdk.googleapis.com/js/sdkloader/ima3.js"
+      }
+    ]
+  }
+}

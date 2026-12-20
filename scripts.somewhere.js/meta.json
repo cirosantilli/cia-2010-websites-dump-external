@@ -1,0 +1,8 @@
+{
+  "https://web.archive.org/web/20110202194525id_/http://scripts.somewhere.js/scripts/theScript.js?p=XXX": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202194525id_/http://scripts.somewhere.js/scripts/theScript.js?p=YYY": {
+    "status": "missing"
+  }
+}

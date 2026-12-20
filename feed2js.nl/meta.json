@@ -1,0 +1,86 @@
+{
+  "https://web.archive.org/web/20110113180112id_/http://feed2js.nl/feed/feed2js.php?src=http%3A%2F%2Fwww.orbitz.com%2Frss%2Ftopdeals-vacationpackages.rss.xml&num=5&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "path": "feed2js.nl/20110113180112/feed/feed2js.php%3Fsrc=http%3A%2F%2Fwww.orbitz.com%2Frss%2Ftopdeals-vacationpackages.rss.xml&num=5&desc=1&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20101227002235",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/"
+      },
+      {
+        "capture": "20101227002235",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/index.html"
+      },
+      {
+        "capture": "20110112204925",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/"
+      },
+      {
+        "capture": "20110214144153",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110113180117id_/http://feed2js.nl/feed/feed2js.php?src=http%3A%2F%2Fwww.orbitz.com%2Frss%2Ftopdeals-hotels.rss.xml&num=5&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "path": "feed2js.nl/20110113180117/feed/feed2js.php%3Fsrc=http%3A%2F%2Fwww.orbitz.com%2Frss%2Ftopdeals-hotels.rss.xml&num=5&desc=1&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20101227002235",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/"
+      },
+      {
+        "capture": "20101227002235",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/index.html"
+      },
+      {
+        "capture": "20110112204925",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/"
+      },
+      {
+        "capture": "20110214144153",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110113180122id_/http://feed2js.nl/feed/feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Ftravelindustrywire%2FfMvq%3Fformat%3Dxml&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "path": "feed2js.nl/20110113180122/feed/feed2js.php%3Fsrc=http%3A%2F%2Ffeeds.feedburner.com%2Ftravelindustrywire%2FfMvq%3Fformat%3Dxml&desc=1&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20101227002428",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/rss_worldtravel.html"
+      },
+      {
+        "capture": "20110112205013",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/rss_worldtravel.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110113180128id_/http://feed2js.nl/feed/feed2js.php?src=http%3A%2F%2Fwww.europe-travelers.eu%2Fspip.php%3Fpage%3Dbackend%26id_rubrique%3D1&num=8&desc=400&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "path": "feed2js.nl/20110113180128/feed/feed2js.php%3Fsrc=http%3A%2F%2Fwww.europe-travelers.eu%2Fspip.php%3Fpage%3Dbackend%26id_rubrique%3D1&num=8&desc=400&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20101227002243",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/rss_travel_europe.html"
+      },
+      {
+        "capture": "20110112205058",
+        "site": "yourtripfinder.net",
+        "url": "http://yourtripfinder.net/rss_travel_europe.html"
+      }
+    ]
+  }
+}

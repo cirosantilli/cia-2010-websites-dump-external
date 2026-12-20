@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110203082654id_/http://www.rayaneh.com/banner/rayaneh-star30.jpg": {
+    "original_url": "http://rayaneh.com/banner/rayaneh-star30.jpg",
+    "path": "rayaneh.com/20110203082654/banner/rayaneh-star30.jpg",
+    "used-by": [
+      {
+        "capture": "20110204140004",
+        "site": "pars-technews.com",
+        "url": "http://pars-technews.com/"
+      },
+      {
+        "capture": "20110204140004",
+        "site": "pars-technews.com",
+        "url": "http://pars-technews.com/index.html"
+      }
+    ]
+  }
+}

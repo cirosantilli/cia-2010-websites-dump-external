@@ -1,0 +1,596 @@
+{
+  "https://web.archive.org/web/20080518011324id_/http://app.quotemedia.com/quotetools/scrollingNews.go?toolWidth=160&toolHeight=350&bordercolor=cccccc&topics=business,SUNW,QMCI,ART&bg=FFFFFF&fg=000000&highlight=0000ff&hbg=dddddd&hfg=000000&hhl=ff0000&newsfontsize=11&headfontsize=11": {
+    "content_type": "application/javascript; charset=ISO-8859-1",
+    "path": "app.quotemedia.com/20080518011324/quotetools/scrollingNews.go%3FtoolWidth=160&toolHeight=350&bordercolor=cccccc&topics=business,SUNW,QMCI,ART&bg=FFFFFF&fg=000000&highlight=0000ff&hbg=dddddd&hfg=000000&hhl=ff0000&newsfontsize=11&headfontsize=11",
+    "used-by": [
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      },
+      {
+        "capture": "20081007094851",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20080808100431id_/http://app.quotemedia.com/css/tools.css": {
+    "path": "app.quotemedia.com/20080808100431/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20081006171515id_/http://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "content-length": "9012",
+        "date": "Mon, 06 Oct 2008 17:15:14 GMT",
+        "etag": "\"AAAARyV8aZQ\"",
+        "expires": "Tue, 07 Oct 2008 01:15:15 GMT",
+        "last-modified": "Wed, 24 Sep 2008 19:59:14 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20081006171515/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20081007094851",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100415010652id_/http://app.quotemedia.com/css/tools.css": {
+    "path": "app.quotemedia.com/20100415010652/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20100415194355",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20100415194355",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      },
+      {
+        "capture": "20100415194425",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100524015641id_/http://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "content-length": "8712",
+        "date": "Mon, 24 May 2010 01:56:40 GMT",
+        "etag": "\"AAAASiIzmAQ\"",
+        "expires": "Mon, 24 May 2010 09:56:40 GMT",
+        "last-modified": "Tue, 11 May 2010 19:19:06 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20100524015641/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20100523221155",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100526021413id_/http://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "content-length": "8712",
+        "date": "Wed, 26 May 2010 02:14:12 GMT",
+        "etag": "\"AAAASiIzmAQ\"",
+        "expires": "Wed, 26 May 2010 10:14:13 GMT",
+        "last-modified": "Tue, 11 May 2010 19:19:06 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20100526021413/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20100525204834",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100701164005id_/http://app.quotemedia.com/css/tools.css": {
+    "path": "app.quotemedia.com/20100701164005/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20100702145113",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20100702145113",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100702024607id_/http://app.quotemedia.com/images/qmSortDesc.gif": {
+    "path": "app.quotemedia.com/20100702024607/images/qmSortDesc.gif",
+    "used-by": [
+      {
+        "capture": "20100703030130",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100702024628id_/http://app.quotemedia.com/images/qmSortAsc.gif": {
+    "path": "app.quotemedia.com/20100702024628/images/qmSortAsc.gif",
+    "used-by": [
+      {
+        "capture": "20100701164005",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      },
+      {
+        "capture": "20100703030130",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100703030130id_/http://app.quotemedia.com/css/tools.css": {
+    "path": "app.quotemedia.com/20100703030130/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20100702161518",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100708052618id_/http://app.quotemedia.com/images/qmSortDesc.gif": {
+    "path": "app.quotemedia.com/20100708052618/images/qmSortDesc.gif",
+    "used-by": [
+      {
+        "capture": "20100701164005",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201112005id_/http://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "content-length": "12591",
+        "date": "Tue, 01 Feb 2011 11:20:05 GMT",
+        "etag": "\"AAAAS1iAJ8g\"",
+        "expires": "Tue, 01 Feb 2011 19:20:05 GMT",
+        "last-modified": "Fri, 07 Jan 2011 19:42:44 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20110201112005/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20110201095953",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201112008id_/http://app.quotemedia.com/images/qmSortAsc.gif": {
+    "http": {
+      "headers": {
+        "content-length": "49",
+        "date": "Tue, 01 Feb 2011 11:20:08 GMT",
+        "etag": "\"AAAAS1iAJ8g\"",
+        "expires": "Tue, 01 Feb 2011 19:20:08 GMT",
+        "last-modified": "Fri, 07 Jan 2011 19:42:44 GMT",
+        "server": "Resin/2.1.14",
+        "set-cookie": "JSESSIONID=cy-YaEOyVUye; path=/"
+      }
+    },
+    "path": "app.quotemedia.com/20110201112008/images/qmSortAsc.gif",
+    "used-by": [
+      {
+        "capture": "20110201112005",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201112017id_/http://app.quotemedia.com/images/qmSortDesc.gif": {
+    "http": {
+      "headers": {
+        "content-length": "48",
+        "date": "Tue, 01 Feb 2011 11:20:17 GMT",
+        "etag": "\"AAAAS1iAJ8g\"",
+        "expires": "Tue, 01 Feb 2011 19:20:17 GMT",
+        "last-modified": "Fri, 07 Jan 2011 19:42:44 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20110201112017/images/qmSortDesc.gif",
+    "used-by": [
+      {
+        "capture": "20110201112005",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110301030302id_/http://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "content-length": "15185",
+        "date": "Tue, 01 Mar 2011 03:03:02 GMT",
+        "etag": "\"AAAAS5vErOg\"",
+        "expires": "Tue, 01 Mar 2011 11:03:02 GMT",
+        "last-modified": "Tue, 01 Mar 2011 01:40:20 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20110301030302/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20110228235457",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110301034617id_/http://app.quotemedia.com/images/qmSortAsc.gif": {
+    "http": {
+      "headers": {
+        "content-length": "49",
+        "date": "Tue, 01 Mar 2011 03:46:17 GMT",
+        "etag": "\"AAAAS5vErOg\"",
+        "expires": "Tue, 01 Mar 2011 11:46:17 GMT",
+        "last-modified": "Tue, 01 Mar 2011 01:40:20 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20110301034617/images/qmSortAsc.gif",
+    "used-by": [
+      {
+        "capture": "20110301030302",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110301034633id_/http://app.quotemedia.com/images/qmSortDesc.gif": {
+    "http": {
+      "headers": {
+        "content-length": "48",
+        "date": "Tue, 01 Mar 2011 03:46:33 GMT",
+        "etag": "\"AAAAS5vErOg\"",
+        "expires": "Tue, 01 Mar 2011 11:46:33 GMT",
+        "last-modified": "Tue, 01 Mar 2011 01:40:20 GMT",
+        "server": "Resin/2.1.14",
+        "set-cookie": "JSESSIONID=efClwazFqpEg; path=/"
+      }
+    },
+    "path": "app.quotemedia.com/20110301034633/images/qmSortDesc.gif",
+    "used-by": [
+      {
+        "capture": "20110301030302",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110405141714id_/http://app.quotemedia.com/quotetools/applet/vnews/vnews.jar": {
+    "content_type": "application/java-archive",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "content-length": "16309",
+        "date": "Tue, 05 Apr 2011 14:17:13 GMT",
+        "etag": "\"AAAAS8Cymfw\"",
+        "last-modified": "Tue, 29 Mar 2011 18:05:10 GMT",
+        "server": "Resin/2.1.14",
+        "set-cookie": "JSESSIONID=d35D5RGlNSW8; path=/"
+      }
+    },
+    "path": "app.quotemedia.com/20110405141714/quotetools/applet/vnews/vnews.jar",
+    "used-by": [
+      {
+        "capture": "20080518011324",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/quotetools/scrollingNews.go?toolWidth=160&toolHeight=350&bordercolor=cccccc&topics=business,SUNW,QMCI,ART&bg=FFFFFF&fg=000000&highlight=0000ff&hbg=dddddd&hfg=000000&hhl=ff0000&newsfontsize=11&headfontsize=11"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120617134144id_/http://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "content-length": "16513",
+        "date": "Sun, 17 Jun 2012 13:41:45 GMT",
+        "etag": "\"AAAATftO8PQ\"",
+        "expires": "Sun, 17 Jun 2012 21:41:45 GMT",
+        "last-modified": "Thu, 14 Jun 2012 23:02:26 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20120617134144/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20120617045346",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120617134147id_/http://app.quotemedia.com/images/qmSortAsc.gif": {
+    "http": {
+      "headers": {
+        "content-length": "49",
+        "date": "Sun, 17 Jun 2012 13:41:47 GMT",
+        "etag": "\"AAAATftO8PQ\"",
+        "expires": "Sun, 17 Jun 2012 21:41:47 GMT",
+        "last-modified": "Thu, 14 Jun 2012 23:02:26 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20120617134147/images/qmSortAsc.gif",
+    "used-by": [
+      {
+        "capture": "20120617134144",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120617134149id_/http://app.quotemedia.com/images/qmSortDesc.gif": {
+    "http": {
+      "headers": {
+        "content-length": "48",
+        "date": "Sun, 17 Jun 2012 13:41:49 GMT",
+        "etag": "\"AAAATftO8PQ\"",
+        "expires": "Sun, 17 Jun 2012 21:41:49 GMT",
+        "last-modified": "Thu, 14 Jun 2012 23:02:26 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20120617134149/images/qmSortDesc.gif",
+    "used-by": [
+      {
+        "capture": "20120617134144",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120617134151id_/http://app.quotemedia.com/quotetools/images/strike.png": {
+    "http": {
+      "headers": {
+        "content-length": "208",
+        "date": "Sun, 17 Jun 2012 13:41:50 GMT",
+        "etag": "\"AAAATftO8PQ\"",
+        "expires": "Sun, 17 Jun 2012 14:41:51 GMT",
+        "last-modified": "Thu, 14 Jun 2012 23:02:26 GMT",
+        "server": "Resin/2.1.14"
+      }
+    },
+    "path": "app.quotemedia.com/20120617134151/quotetools/images/strike.png",
+    "used-by": [
+      {
+        "capture": "20120617134144",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230702181812id_/http://app.quotemedia.com/images/qmSortAsc.gif": {
+    "path": "app.quotemedia.com/20230702181812/images/qmSortAsc.gif",
+    "used-by": [
+      {
+        "capture": "20230702204724",
+        "site": "globalventurestat.com",
+        "url": "https://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230702181812id_/https://app.quotemedia.com/quotetools/images/strike.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "Content-Type",
+        "access-control-allow-methods": "GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "https://app.quotemedia.com",
+        "access-control-max-age": "86400",
+        "cache-control": "public, max-age=86400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7e08e3d509bcb939-AMS",
+        "connection": "keep-alive",
+        "content-length": "208",
+        "content-security-policy": "default-src 'self' *.quotemedia.com *.quotestream.com *.kscope.io cdnjs.cloudflare.com 'unsafe-inline' 'unsafe-eval'; style-src 'self' *.quotemedia.com 'unsafe-inline'; img-src * data: blob: 'unsafe-inline'",
+        "date": "Sun, 02 Jul 2023 18:18:12 GMT",
+        "expires": "Mon, 03 Jul 2023 18:18:12 GMT",
+        "last-modified": "Thu, 14 Jul 2022 23:28:53 GMT",
+        "p3p": "CP=\"NOI CURa ADMa DEVa TAIa OUR BUS IND UNI COM NAV INT\"",
+        "referrer-policy": "no-referrer",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-frame-options": "SAMEORIGIN",
+        "x-qm-origin": "west-prod",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "app.quotemedia.com/20230702181812/quotetools/images/strike.png",
+    "used-by": [
+      {
+        "capture": "20230702204724",
+        "site": "globalventurestat.com",
+        "url": "https://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230702181813id_/https://app.quotemedia.com/images/qmSortDesc.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "Content-Type",
+        "access-control-allow-methods": "GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "https://app.quotemedia.com",
+        "access-control-max-age": "86400",
+        "cache-control": "public, max-age=86400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7e08e3d68a35b915-AMS",
+        "connection": "keep-alive",
+        "content-length": "48",
+        "content-security-policy": "upgrade-insecure-requests; default-src 'none'; script-src 'self'; style-src 'self' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-M1kGOWjNSlJppsMie9dwdhzSu4/KCyPdtUrnwt99g5c='; img-src 'self' static.quotemedia.com; frame-ancestors 'none'",
+        "date": "Sun, 02 Jul 2023 18:18:13 GMT",
+        "expires": "Mon, 03 Jul 2023 18:18:13 GMT",
+        "last-modified": "Thu, 14 Jul 2022 23:28:53 GMT",
+        "p3p": "CP=\"NOI CURa ADMa DEVa TAIa OUR BUS IND UNI COM NAV INT\"",
+        "referrer-policy": "no-referrer",
+        "server": "cloudflare",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "x-frame-options": "SAMEORIGIN",
+        "x-qm-origin": "west-prod",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "app.quotemedia.com/20230702181813/images/qmSortDesc.gif",
+    "used-by": [
+      {
+        "capture": "20230702204724",
+        "site": "globalventurestat.com",
+        "url": "https://app.quotemedia.com/css/tools.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230702191648id_/http://app.quotemedia.com/quotetools/ledTicker.go?bordercolor=CCCCCC": {
+    "content_type": "application/javascript; charset=ISO-8859-1",
+    "path": "app.quotemedia.com/20230702191648/quotetools/ledTicker.go%3Fbordercolor=CCCCCC",
+    "used-by": [
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      },
+      {
+        "capture": "20081007094851",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230702191648id_/http://app.quotemedia.com/quotetools/scalingMarketWatch.go?symbols=.DJI&symbols=COMP&symbols=.SP500&symbols=RLG&symbols=XAU&symbols=GOX&symbols=XNA&symbols=TNX&symbols=BTK&symbols=XOI&toolWidth=145": {
+    "content_type": "application/javascript; charset=ISO-8859-1",
+    "original_url": "https://app.quotemedia.com/quotetools/scalingMarketWatch.go?symbols=.DJI&symbols=COMP&symbols=.SP500&symbols=RLG&symbols=XAU&symbols=GOX&symbols=XNA&symbols=TNX&symbols=BTK&symbols=XOI&toolWidth=145",
+    "path": "app.quotemedia.com/20230702191648/quotetools/scalingMarketWatch.go%3Fsymbols=.DJI&symbols=COMP&symbols=.SP500&symbols=RLG&symbols=XAU&symbols=GOX&symbols=XNA&symbols=TNX&symbols=BTK&symbols=XOI&toolWidth=145",
+    "used-by": [
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      },
+      {
+        "capture": "20081007094851",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230702191648id_/https://app.quotemedia.com/quotetools/scalingMarketWatch.go?symbols=.DJI&symbols=COMP&symbols=.SP500&symbols=RLG&symbols=XAU&symbols=GOX&symbols=XNA&symbols=TNX&symbols=BTK&symbols=XOI&toolWidth=145": {
+    "http": {
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "Content-Type",
+        "access-control-allow-methods": "GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "https://app.quotemedia.com",
+        "access-control-max-age": "86400",
+        "cache-control": "no-store, no-cache, must-revalidate, max-age=0",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "7e0939a90d4924d6-SJC",
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'self' *.quotemedia.com *.quotestream.com *.kscope.io cdnjs.cloudflare.com 'unsafe-inline' 'unsafe-eval'; style-src 'self' *.quotemedia.com 'unsafe-inline'; img-src * data: blob: 'unsafe-inline'",
+        "date": "Sun, 02 Jul 2023 19:16:48 GMT",
+        "expires": "Wed, 31 Dec 1969 23:59:59 GMT",
+        "p3p": "CP=\"NOI CURa ADMa DEVa TAIa OUR BUS IND UNI COM NAV INT\"",
+        "pragma": "no-cache",
+        "referrer-policy": "no-referrer",
+        "server": "cloudflare",
+        "set-cookie": "JSESSIONID=793351CE4CB71DB87495CDA5C9CA95EB.jboss-qt-c; Path=/; HttpOnly; Secure; SameSite=Strict",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "x-frame-options": "SAMEORIGIN",
+        "x-qm-origin": "west-prod",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230702204724id_/https://app.quotemedia.com/css/tools.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-headers": "Content-Type",
+        "access-control-allow-methods": "GET,POST,PUT,DELETE,OPTIONS",
+        "access-control-allow-origin": "https://app.quotemedia.com",
+        "access-control-max-age": "86400",
+        "age": "23148",
+        "cache-control": "public, max-age=86400",
+        "cf-cache-status": "HIT",
+        "cf-ray": "7e09be608dcf9878-SJC",
+        "connection": "close",
+        "content-length": "19987",
+        "content-security-policy": "default-src 'self' *.quotemedia.com *.kscope.io; style-src 'self' *.quotemedia.com 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-M1kGOWjNSlJppsMie9dwdhzSu4/KCyPdtUrnwt99g5c='; frame-ancestors 'self'; img-src * data: blob: 'unsafe-inline'",
+        "date": "Sun, 02 Jul 2023 20:47:24 GMT",
+        "expires": "Mon, 03 Jul 2023 20:47:24 GMT",
+        "last-modified": "Thu, 14 Jul 2022 23:28:53 GMT",
+        "p3p": "CP=\"NOI CURa ADMa DEVa TAIa OUR BUS IND UNI COM NAV INT\"",
+        "referrer-policy": "strict-origin",
+        "server": "cloudflare",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "app.quotemedia.com/20230702204724/css/tools.css",
+    "used-by": [
+      {
+        "capture": "20230702191648",
+        "site": "globalventurestat.com",
+        "url": "http://app.quotemedia.com/quotetools/ledTicker.go?bordercolor=CCCCCC"
+      },
+      {
+        "capture": "20230702191648",
+        "site": "globalventurestat.com",
+        "url": "https://app.quotemedia.com/quotetools/scalingMarketWatch.go?symbols=.DJI&symbols=COMP&symbols=.SP500&symbols=RLG&symbols=XAU&symbols=GOX&symbols=XNA&symbols=TNX&symbols=BTK&symbols=XOI&toolWidth=145"
+      }
+    ]
+  }
+}

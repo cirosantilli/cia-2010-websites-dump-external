@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20160215032717id_/https://connect.facebook.net/en_US/all/vb.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "connect.facebook.net/20160215032717/en_US/all/vb.js",
+    "used-by": [
+      {
+        "capture": "20160215021112",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/js/player.8CC8C5EA5F08CF80D071F89795A8F703.min.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224224159id_/https://connect.facebook.net/en_US/all/vb.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "connect.facebook.net/20160224224159/en_US/all/vb.js",
+    "used-by": [
+      {
+        "capture": "20160224195102",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/js/player.8CC8C5EA5F08CF80D071F89795A8F703.min.js"
+      }
+    ]
+  }
+}

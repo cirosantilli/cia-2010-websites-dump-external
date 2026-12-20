@@ -1,0 +1,800 @@
+{
+  "https://web.archive.org/web/20230624205912id_/http://www.cellphones.ca/news/upload/2010/12/HTC-Thunderbolt-4G.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/HTC-Thunderbolt-4G.jpg",
+    "path": "www.cellphones.ca/20230624205912/images/news/2010/12/HTC-Thunderbolt-4G.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624205912id_/https://www.cellphones.ca/images/news/2010/12/HTC-Thunderbolt-4G.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:11",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "56ab3136c5e624edd4e164c07ec4139c",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7e4ae2cfb6429-SJC",
+        "connection": "keep-alive",
+        "content-length": "7824",
+        "date": "Sat, 24 Jun 2023 20:59:13 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:11 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=2aoVj73yD0%2BHLmiE742IUaS5SPdJqMMGVsuiuuq06v%2BIXrs9%2FWzKsCzy8bDlZxIjHvGMqG0Q2DvTRT0hhbOSAUTkXPulLf0%2BitOfxPMKjy5HlsbAGb14onjJ1bS3zxleRL%2FU\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 1c4c65e5223e10e3b9e99a624fe0a8ec.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "h02JJ0xGE9lYE6OuIubJGB7jwUIPiRjp-9oJHdjfXKS6-6uAOJhuHg==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-bo-compressionratio": "87.21%",
+        "x-bo-origindownloadtime": "31",
+        "x-bo-processingtime": "10",
+        "x-bo-server": "ASB-211",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "61160",
+        "x-varnish": "40125 2957588"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624205912id_/https://www.cellphones.ca/news/upload/2010/12/HTC-Thunderbolt-4G.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7e4acd929ce44-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 20:59:12 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=sUg63FI39Ey%2BKQnACo7diBkU2QOT5mpm0vi2S2V9OFuQsWhhjxXJdxYwjMT2KDUoj4SWW1l6nFK9%2FhnWx1MvcJ23B4fBah2zol1DSFXjCJK26fE4Qc2fLzJE1E6%2BxJ5ekLtJ\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 fa899decf29a8515a5481334de6baf5c.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "XO9H0L4KgCOxgamhzbvkd3WZ1Snh3N3kXATB12yY9HjlU8oe_orNrA==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624205913id_/https://www.cellphones.ca/news/upload/2010/12/No-to-different-charging-ports.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7e4b36f16cefd-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 20:59:13 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=%2FV%2Bwx39wpLPa0zlRIchzYrx1WdmQe4bJpcycXRRGh5V594Kj2ESymdPiy5Ch8DyBd%2BzDVgI5p4o8u9cX43OczpSdpmorqnagrkh0WqZ9kPTvLSVNIP8DnzvjFsbi9ovIoaCm\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 fa899decf29a8515a5481334de6baf5c.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "Mgw7atEeQvW58buEdlaUas2VrIo6g1BvpCQyiWfk4e4FemcuSF8Ihw==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624205914id_/http://www.cellphones.ca/news/upload/2010/12/No-to-different-charging-ports.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/No-to-different-charging-ports.jpg",
+    "path": "www.cellphones.ca/20230624205914/images/news/2010/12/No-to-different-charging-ports.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624205914id_/https://www.cellphones.ca/images/news/2010/12/No-to-different-charging-ports.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/20/2023 19:43:15",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "584a5564fb021ebee73e26424d2788ed",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7e4b4dcfcf99b-SJC",
+        "connection": "keep-alive",
+        "content-length": "15124",
+        "date": "Sat, 24 Jun 2023 20:59:14 GMT",
+        "last-modified": "Tue, 20 Jun 2023 19:43:15 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=caVZaNBc3CLnpOSRb77EeVevSRg0rTUEmzNd%2FhfCoBzCjo0OGEKgpNWolTajA1Ty2AEtjUqRlOsDh7Ta5FRbrcQW0H3MNXaWMMdEiGSkRo3wWK3RU2u%2B5RhesFunO2Mulhir\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 89d40f9555bb19bc571952b32ca87398.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "9gOj_lm0olzA1qph5OfJxZvKs_s0gJZfGe0OSSVPPD83a_jrloTGww==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "49.52%",
+        "x-bo-origindownloadtime": "17",
+        "x-bo-processingtime": "5",
+        "x-bo-server": "ASB-194",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "29961",
+        "x-varnish": "2957603 1672242"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624205920id_/http://www.cellphones.ca/news/upload/2010/06/Verizon-iPhone.png": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/06/Verizon-iPhone.png",
+    "path": "www.cellphones.ca/20230624205920/images/news/2010/06/Verizon-iPhone.png",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624205920id_/https://www.cellphones.ca/images/news/2010/06/Verizon-iPhone.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:19",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "a275b6be36305646ba87933cdc06d921",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7e4df3a8724fa-SJC",
+        "connection": "keep-alive",
+        "content-length": "60711",
+        "date": "Sat, 24 Jun 2023 20:59:21 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:19 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=a7iKJD%2FzKfQWTfYLkVlM5wGDJzbDAVNwEb6A1n5%2BZxpqvsgzDvlh0ogeubXjU8kmwLqkMhG3dqRci4yEBmtWNfNVULHJuu8gmD0CebI6wWntYAAhiJ8YBq63WybdM5i9sUkH\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 617383234aa18e133ce6e5179e83aa88.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "3odVHJw1k_DBiPdY9IZqeUYnXTyb_HfzWz4WamMf5DYnDKg_Gxbc8w==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "50.06%",
+        "x-bo-origindownloadtime": "56",
+        "x-bo-processingtime": "12",
+        "x-bo-server": "ASB-209",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "121576",
+        "x-varnish": "40136 40134"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624205920id_/https://www.cellphones.ca/news/upload/2010/06/Verizon-iPhone.png": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7e4de2bc215a0-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 20:59:20 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=gMqwQV552NQeWjvwShg0du%2BETtSyhPT3xpn45n2cgYoRefp3sPbmhFXpAprwMIBn3DLNqzcQUj0KATAvi3Inz7YthMPyoqZ93yZPUwMOlfan8XuUHQ6TvAUvD15UWUQWrp8s\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 b9123be426d0e732cf10eff602d871c8.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "ve45mN9dJlUZ-13gQwB1-kOMQC7ItAzLiEWW_ph3GrDwi1xQh6GeBA==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210412id_/http://www.cellphones.ca/news/upload/2010/06/iPhone-4-219x300.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/06/iPhone-4-219x300.jpg",
+    "path": "www.cellphones.ca/20230624210412/images/news/2010/06/iPhone-4-219x300.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210412id_/http://www.cellphones.ca/news/upload/2010/12/X10-Mini-2.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/X10-Mini-2.jpg",
+    "path": "www.cellphones.ca/20230624210412/images/news/2010/12/X10-Mini-2.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210412id_/http://www.cellphones.ca/news/upload/2010/12/x10-mini-2-1.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/x10-mini-2-1.jpg",
+    "path": "www.cellphones.ca/20230624210412/images/news/2010/12/x10-mini-2-1.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210412id_/https://www.cellphones.ca/images/news/2010/06/iPhone-4-219x300.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:21",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "3ceea05aacbba77b819918e941d5448b",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7ec00acc115fd-SJC",
+        "connection": "keep-alive",
+        "content-length": "16107",
+        "date": "Sat, 24 Jun 2023 21:04:12 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:21 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=39LWPOtjfmPDWWughNZ40gIexIja2fqj39uBth4dnPGPI3RVKYpRDDDySKNfakJDt%2Fm%2FQznCvuRMgBZnnhUVDronrdTED3E9rDnaHHTHUwHn1TVdnGCLLi0hgkaTjOMNOaJZ\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 ab6fdf5fb199d6495c32e485c23f5728.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "NeZSlPQ_RqQ8cf-JekC4xiwX0lhiG9G1YKC7fp2azKtvG8rfF92n1Q==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-bo-compressionratio": "17.23%",
+        "x-bo-origindownloadtime": "70",
+        "x-bo-processingtime": "1",
+        "x-bo-server": "ASB-208",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "19461",
+        "x-varnish": "1657702 5156496"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210412id_/https://www.cellphones.ca/images/news/2010/12/X10-Mini-2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:28",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "ac6752d1c0f82523231db4df55eba62c",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7ebfe7ea8943e-SJC",
+        "connection": "keep-alive",
+        "content-length": "23831",
+        "date": "Sat, 24 Jun 2023 21:04:12 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:28 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=qf2JSzbciK7pKRPY%2FuCR9sLH6WUvsi%2FgaDeALkQoU2r5fl7FJec93KzIzbMJ9c%2B4Z45bwLxMdABzXtpAqvmUGaY5ojKTaMH6OXkaRAcW7Ur8qj1tMOLlQygd%2FpalxEGwQOVZ\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 85331abd84b5669394785900a34f7b14.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "OcoT9zARenpECzKSZ4agI-cmnHIQBOJjUH7FWOhYGuKn9MPJ5oqQHg==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "59.99%",
+        "x-bo-origindownloadtime": "15",
+        "x-bo-processingtime": "13",
+        "x-bo-server": "ASB-208",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "59559",
+        "x-varnish": "5156566 3937377"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210412id_/https://www.cellphones.ca/images/news/2010/12/x10-mini-2-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:28",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "380789289611dc1464cefa179f7cf2b5",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7ebfec938cf93-SJC",
+        "connection": "keep-alive",
+        "content-length": "32944",
+        "date": "Sat, 24 Jun 2023 21:04:12 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:28 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=%2FekJZ1DR9h1PwSII0Q0iceS57GucD51bdHXIg%2FPMcZUicySs2EDD4AIms96lfmMbro2Cgahli7HxKgSwHoBGd%2BrBN6U9ob4SuhO5MvMSc04SabDZjl%2BcmVg50A8XBYaat9bP\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 a146031241521fa507561533d8591850.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "gVWN_1B_WFpLMarVlfZaqccyy9viYUiykkxZu6bcd9SwSmmIDCSjyA==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-bo-compressionratio": "60%",
+        "x-bo-origindownloadtime": "11",
+        "x-bo-processingtime": "16",
+        "x-bo-server": "ASB-195",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "82354",
+        "x-varnish": "1657700 5483625"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210412id_/https://www.cellphones.ca/news/upload/2010/06/iPhone-4-219x300.jpg": {
+    "http": {
+      "headers": {
+        "age": "291",
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "HIT",
+        "cf-ray": "7dc7ec001a522344-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:04:12 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=RKSO0EOpImm3X8MtO8dhqA%2FzIfq3rHPO53Qq3LnZAf8siHEga8p7NDAy%2FNo3qQQc9Qr2ZvfMs0LnT7F1whZqMb2VqGhMExPzbcGTF7LovFdd2JlzqeZFYhGrgx2JzggKDtma\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 bfad77da64cd65a36fcbbe44acb655e8.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "FlEBCTKMLvkEpN3f8LDOZvBWbeWxpVDurRuj2eaSdNSOzuG1NVpBdQ==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210412id_/https://www.cellphones.ca/news/upload/2010/12/X10-Mini-2.jpg": {
+    "http": {
+      "headers": {
+        "age": "284",
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "HIT",
+        "cf-ray": "7dc7ebfd6fc52544-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:04:12 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=Z%2FPrNePV44fCfVb74KzWHYkCG5PbxaEswuUzMMooTSI48CZmiAVLmPFPqNAgWi3pNJSbex3exUsm5ewBHaY4HVnWsvNPxOloyN4ZlyhyBvoo5txOkxBtyPT7EMQQLTPlrmNR\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 28663e5849ed20a9d037ca8066957990.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "3pembrRyqFi8yT-FqjS5fncRUPOyeEfSQ9rjmxE9OTzhqKaGkyQvGg==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210412id_/https://www.cellphones.ca/news/upload/2010/12/x10-mini-2-1.jpg": {
+    "http": {
+      "headers": {
+        "age": "284",
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "HIT",
+        "cf-ray": "7dc7ebfdcbf4f993-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:04:12 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=LU355MEoeZ7pkbUve%2B3VSbGP1VvOBTPbTVXPqKrVTb2Xx3CNiUpUTD6NNt5ixJUUqU3R%2BA1%2FJwvqm4oKo3KV6GIyPYlX%2BryeEAz25t5JaEIRY7O4lmk%2F%2FM%2FCUFUuPvciMToz\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 e44b5448148b021c5ed201cf2434b6cc.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "pOVp-ZFvb5QkT65D-h5iHX31mrMwBwVURgDL0RIIqxwSAFPOZmAtUQ==",
+        "x-amz-cf-pop": "LAX53-P4",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210413id_/http://www.cellphones.ca/news/upload/2010/08/BlackBerry-Curve-3G-89x150.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/08/BlackBerry-Curve-3G-89x150.jpg",
+    "path": "www.cellphones.ca/20230624210413/images/news/2010/08/BlackBerry-Curve-3G-89x150.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210413id_/http://www.cellphones.ca/news/upload/2010/12/Skype-3.0-iPhone-app-with-video-calling-.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/Skype-3.0-iPhone-app-with-video-calling-.jpg",
+    "path": "www.cellphones.ca/20230624210413/images/news/2010/12/Skype-3.0-iPhone-app-with-video-calling-.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210413id_/https://www.cellphones.ca/images/news/2010/08/BlackBerry-Curve-3G-89x150.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:27",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "ba8a58ab425b6d22655e7417a3e78998",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7ec031ddef9ed-SJC",
+        "connection": "keep-alive",
+        "content-length": "4275",
+        "date": "Sat, 24 Jun 2023 21:04:13 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:27 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=KnqViDqe8VIiXdeG3tE0W6rYEZyKMgLlIFDIx2BjWRP4CYw3i%2FcjJxLqhZvSY65UNNdZrByCmAwQzadnhG31LjblrpXSpyv9CMttWUtH5F0vAU9QjRK8ADIuBJN1Jco%2BShrN\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 89d40f9555bb19bc571952b32ca87398.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "GwcRmzHOtcGb3j30SAKMyhPUbWL-KaFjxd48nFIyjqtIUBnbRziTVQ==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "19.96%",
+        "x-bo-origindownloadtime": "10",
+        "x-bo-processingtime": "0",
+        "x-bo-server": "ASB-194",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "5341",
+        "x-varnish": "5156571 4831990"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210413id_/https://www.cellphones.ca/images/news/2010/12/Skype-3.0-iPhone-app-with-video-calling-.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "age": "289",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:24",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "670ae2c903feb621e541202bd7a5ce36",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-bgj": "imgq:100,h2pri",
+        "cf-cache-status": "HIT",
+        "cf-polished": "origSize=21276",
+        "cf-ray": "7dc7ec03bbafcffd-SJC",
+        "connection": "keep-alive",
+        "content-length": "20592",
+        "date": "Sat, 24 Jun 2023 21:04:13 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:24 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=ueZdItB20L6NspNSgBFTDGrH5Di8b1hxdObo5pShAvSFHRNFdSPlBOauYqJi1DhTzcSKyMFwLHjhDFdHszIqes7FfLG7Ie8CHuap8vb3mO1g%2Fmf891Nm0N7Yw8m%2B5g8BAbVC\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 9b05bee34f8fe26600ed49d4c4b99986.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "YPwzv01ZpYyvRpQM0gK9-mblTvNTT6dutU14EMYEtC0Ec1l-jcG2qg==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "73.03%",
+        "x-bo-origindownloadtime": "45",
+        "x-bo-processingtime": "12",
+        "x-bo-server": "ASB-196",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "78897",
+        "x-varnish": "1657615"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210413id_/https://www.cellphones.ca/news/upload/2010/08/BlackBerry-Curve-3G-89x150.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7ec01789f96e9-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:04:13 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=%2FIByK7peqEVIxWcGqJiNeI%2FWhTANrg6Xno3E6mF%2BD9zHpZJziZXvhBeDPngYDrTawQVqaXQHKuL9LWzN2uNhBqwoSsvsKSTlpgVzshm9yfWBb8QV0eekigBnCyZ3o0TTx0xM\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 5fa120f79d5713714191c32768eca58c.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "z0a40DpNOPsN-JlgF6blb1t_rCDYmSB6pHYRA1ht_zeA59aa_2siyw==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210413id_/https://www.cellphones.ca/news/upload/2010/12/Skype-3.0-iPhone-app-with-video-calling-.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7ec0278cc96d1-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:04:13 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=W091lLHxkbCpZMX%2BIG6%2Fc0vienwBsW8EayyYPiv84lLGx9lDWCLAURw7%2BZLz%2FG6Hb64h8emaxRV2PC4q4oUfWdhqZB630BocMho8VwX9QO5ShKNgc0wnUD9cqTI%2BrLwlQO0m\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 6ee3eecd683392286f206a7ea6e9ac0c.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "hpyexdds2wT8CbA3cbP2GWfkIF10kLTgdQ67cjx0hpoUqu-CC64rLg==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210613id_/http://www.cellphones.ca/news/upload/2010/12/Samsung-Wave-Bada.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/Samsung-Wave-Bada.jpg",
+    "path": "www.cellphones.ca/20230624210613/images/news/2010/12/Samsung-Wave-Bada.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210613id_/http://www.cellphones.ca/news/upload/2010/12/Windows-Marketplace-apps.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/Windows-Marketplace-apps.jpg",
+    "path": "www.cellphones.ca/20230624210613/images/news/2010/12/Windows-Marketplace-apps.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210613id_/https://www.cellphones.ca/images/news/2010/12/Samsung-Wave-Bada.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:31",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "292915152553ccf3d08c62c4be647433",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7eef22c0b9e62-SJC",
+        "connection": "keep-alive",
+        "content-length": "19049",
+        "date": "Sat, 24 Jun 2023 21:06:13 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:31 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=B43%2FF2zWoaa0MeJACvkQF7R3lgfNg1PIUr3hNlx%2FUSLI7hGDZDy0mkAHHgHcpE0ORgr%2Fd9nPTb2YVAr4Wy9IZ%2FSu3Zz7nH2%2B3%2Bb8zdb9p%2BBfSFuAl5NVz79Ci6A%2FkTH6QhKg\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 2f6759c17f128a7a3caee8d7fd76340e.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "IUwmzPxp2okDjvV8ftoYqvTXn2rOij82eYcKBHNAXX91cWBN5KoY2A==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "56.69%",
+        "x-bo-origindownloadtime": "88",
+        "x-bo-processingtime": "6",
+        "x-bo-server": "ASB-209",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "43986",
+        "x-varnish": "5483758 40161"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210613id_/https://www.cellphones.ca/images/news/2010/12/Windows-Marketplace-apps.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/24/2023 20:59:31",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "8231af7f54f5c411ba84752adbc12fdc",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7eef22c01fa7e-SJC",
+        "connection": "keep-alive",
+        "content-length": "5510",
+        "date": "Sat, 24 Jun 2023 21:06:13 GMT",
+        "last-modified": "Sat, 24 Jun 2023 20:59:31 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=M1PdyXo4e%2BPcB7PSPf60CSbjvZ5jvGnNSZoBYlu04r4%2BPSubeE%2B97%2BsWJHG%2Fcw%2FcmYJCQnLoepGnZUT7gippJpf467RX83lfpTyi3%2FeiXPSO2RMi7e7eW7ils50qK6rnzTHS\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 aae94205fef749bc8580cf140c626670.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "XcLDXuM4GDkflTsN7VB1rGz_V8RHz6ez3u5zpe5c3GSeSF6dLZSlzQ==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-bo-compressionratio": "85.77%",
+        "x-bo-origindownloadtime": "74",
+        "x-bo-processingtime": "10",
+        "x-bo-server": "ASB-209",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "38710",
+        "x-varnish": "1657753 5483635"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210613id_/https://www.cellphones.ca/news/upload/2010/12/Samsung-Wave-Bada.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7eef10aa916fa-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:06:13 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=RqPq6CY8F3wFH3cn%2BnuOPqxAg54QVpVKvHfayP6tbDpMZBRNXIe5n2WDOCtaeLknH7HfDrqfl%2F7gA6fzddbLTjF2g1YeLuqiqeeoC18qzlPML34%2FEaQQ%2F49jwLwLpFfm8jVo\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 099189655b83d166e49fb0d4f2925b9c.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "TtuJsccktlRJA6tjAmKLCd8M47xwsOEtUG_nHc_25GWp9GUn-C6j2w==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210613id_/https://www.cellphones.ca/news/upload/2010/12/Windows-Marketplace-apps.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7eef07982228b-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:06:13 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=CLiZmVPnWfojJd2L0amaJCQHKmAw4Opm%2BwaPbkCWLXG2OfyT8ofGqSmOJHc9CKsIKL3F1CTUX7YXQG0TvHD4enOXy9UUM40GQQ5jiBpMOWU2a3eis6yZJWVInkIEiyc5oHUU\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 ec53ea7490128507417199834543513a.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "oU5mqPzzR0_ftpLUceJBJ6x68geR3FHgS6onMZp5P3whIlsg4MZO9g==",
+        "x-amz-cf-pop": "SFO5-C1",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20230624210614id_/http://www.cellphones.ca/news/upload/2010/12/Motorola-Cliq-2.jpg": {
+    "original_url": "https://www.cellphones.ca/images/news/2010/12/Motorola-Cliq-2.jpg",
+    "path": "www.cellphones.ca/20230624210614/images/news/2010/12/Motorola-Cliq-2.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171228",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.cellphones.ca%2Fcellphonesetc&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230624210614id_/https://www.cellphones.ca/images/news/2010/12/Motorola-Cliq-2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "public, max-age=2592000",
+        "cdn-cache": "MISS",
+        "cdn-cachedat": "06/20/2023 18:32:29",
+        "cdn-edgestorageid": "925",
+        "cdn-proxyver": "1.03",
+        "cdn-pullzone": "1399653",
+        "cdn-requestcountrycode": "US",
+        "cdn-requestid": "307401ed496d865e45e9f4348bd2484f",
+        "cdn-requestpullcode": "200",
+        "cdn-requestpullsuccess": "True",
+        "cdn-status": "200",
+        "cdn-uid": "0bd4d05c-e1e8-4233-a152-c2fe81b1d465",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7eef8fd2ccfa4-SJC",
+        "connection": "keep-alive",
+        "content-length": "9797",
+        "date": "Sat, 24 Jun 2023 21:06:14 GMT",
+        "last-modified": "Tue, 20 Jun 2023 18:32:29 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=wYIlt8JC5D2RlePB5sD1haGVfrtHiCdW0HnowgNf59N1tWYr0lEvAfI03VzEnWhZCFrbYFiQlsQJokSkZQhFSdMPIZzMLoprWXWCVJCxIEWnmIIMVH7Zea2rN0Z%2Fxeth5kW%2B\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.1), 1.1 cb0b891eddf58d69d157d55977c68bce.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "OHZQW9daeHdPTFgayVtbzwUNT7sfIo0UBDCNg_wgGyM8P5FBPhhN4Q==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-bo-compressionratio": "86.32%",
+        "x-bo-origindownloadtime": "32",
+        "x-bo-processingtime": "7",
+        "x-bo-server": "ASB-194",
+        "x-cache": "Miss from cloudfront",
+        "x-downloadsize": "71608",
+        "x-varnish": "1657755 1507873"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230624210614id_/https://www.cellphones.ca/news/upload/2010/12/Motorola-Cliq-2.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=14400",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7dc7eef74c80642f-SJC",
+        "connection": "keep-alive",
+        "date": "Sat, 24 Jun 2023 21:06:14 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=DVhfesiOq85DCSP8XernaF2T5o7K%2Btd8CCtNVKZcla%2B3nc6ujuj2GutiKGDHx8RRL%2FfwmGzjAaavi8QABQwQKcegp60qzuJIh1VrqA%2BtPb3k884kfSBGAb5IryPMfjPu2qKn\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding",
+        "via": "1.1 1c4c65e5223e10e3b9e99a624fe0a8ec.cloudfront.net (CloudFront)",
+        "x-amz-cf-id": "hlk8MqdLGYtOBQ43BuQV7hD3AMVUWg_FPPMW5SGNTpmlVs6Rc8fIgA==",
+        "x-amz-cf-pop": "SFO53-P2",
+        "x-cache": "Miss from cloudfront"
+      },
+      "status": 301
+    }
+  }
+}

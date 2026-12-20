@@ -1,0 +1,36 @@
+{
+  "https://web.archive.org/web/20110211133539id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Frss.dw-world.de%2Frdf%2Frss-ar-all&chan=title&num=6&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "original_url": "http://jangmt.com/feed2js/feed2js.php?src=http%3A%2F%2Frss.dw-world.de%2Frdf%2Frss-ar-all&chan=title&num=6&desc=1&targ=y&utf=y",
+    "path": "jangmt.com/20110211133539/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Frss.dw-world.de%2Frdf%2Frss-ar-all&chan=title&num=6&desc=1&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20100510080933",
+        "site": "worldnewsandent.com",
+        "url": "http://www.worldnewsandent.com/rss-index1.html"
+      },
+      {
+        "capture": "20110210043810",
+        "site": "worldnewsandent.com",
+        "url": "http://worldnewsandent.com/rss-index1.html"
+      },
+      {
+        "capture": "20100510080933",
+        "site": "www.worldnewsandent.com",
+        "url": "http://www.worldnewsandent.com/rss-index1.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211133624id_/http://mtchang.blogdns.org/feed2js/feed2js.php?src=http%3A%2F%2Fwww.ipsnews.net%2Frss%2Farabic.xml&chan=title&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "original_url": "http://jangmt.com/feed2js/feed2js.php?src=http%3A%2F%2Fwww.ipsnews.net%2Frss%2Farabic.xml&chan=title&desc=1&targ=y&utf=y",
+    "path": "jangmt.com/20110211133624/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fwww.ipsnews.net%2Frss%2Farabic.xml&chan=title&desc=1&targ=y&utf=y",
+    "used-by": [
+      {
+        "capture": "20110210072437",
+        "site": "arabicnewsunfiltered.com",
+        "url": "http://arabicnewsunfiltered.com/rss-index3.html"
+      }
+    ]
+  }
+}

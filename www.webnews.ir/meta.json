@@ -1,0 +1,17 @@
+{
+  "https://web.archive.org/web/20051211014334id_/http://www.webnews.ir/logo.jpg": {
+    "path": "www.webnews.ir/20051211014334/logo.jpg",
+    "used-by": [
+      {
+        "capture": "20110204140004",
+        "site": "pars-technews.com",
+        "url": "http://pars-technews.com/"
+      },
+      {
+        "capture": "20110204140004",
+        "site": "pars-technews.com",
+        "url": "http://pars-technews.com/index.html"
+      }
+    ]
+  }
+}

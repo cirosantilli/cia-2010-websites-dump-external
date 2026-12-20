@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20081014231831id_/http://www.feedrollpro.com/view_rss.js": {
+    "path": "www.feedrollpro.com/20081014231831/view_rss.js",
+    "used-by": [
+      {
+        "capture": "20081015232218",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/education.htm"
+      },
+      {
+        "capture": "20081015232218",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/education.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091019091328id_/http://www.feedrollpro.com/view_rss.js": {
+    "path": "www.feedrollpro.com/20091019091328/view_rss.js",
+    "used-by": [
+      {
+        "capture": "20091022084439",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/education.htm"
+      }
+    ]
+  }
+}

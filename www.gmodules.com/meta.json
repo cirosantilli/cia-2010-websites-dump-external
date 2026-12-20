@@ -1,0 +1,23 @@
+{
+  "https://web.archive.org/web/20110128210606id_/http://www.gmodules.com/ig/ifr?url=http://hosting.gmodules.com/ig/gadgets/file/111225588215874052921/cope.xml&up_title=&up_tabFontSize=0.9em&up_showFeedDesc=0&up_feed1=http%3A%2F%2Fwww.cope.es%2Frss.0.false&up_feedTitle1=%C3%9Altima%20hora&up_feed2=http%3A%2F%2Fwww.cope.es%2Frss.1.false&up_feedTitle2=Espa%C3%B1a&up_feed3=http%3A%2F%2Fwww.cope.es%2Frss.2.false&up_feedTitle3=Internacional&up_feed4=http%3A%2F%2Fwww.cope.es%2Frss.4.false&up_feedTitle4=Econom%C3%ADa&up_feed5=http%3A%2F%2Fwww.cope.es%2Frss.6.false&up_feedTitle5=Deportes&up_entries=3&up_summaries=100&up_renderHtml=1&up_showTimestamp=0&up_selectedTab=&synd=open&w=640&h=380&title=&output=js": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130530143402id_/http://gmodules.com/ig/ifr?url=http://www.google.com/ig/modules/youtube_videos.xml&w=242&h=306&border=%23ffffff%7C3px%2C1px%20solid%20%23999999&synd=open&output=js&": {
+    "content_type": "application/javascript; charset=utf-8",
+    "original_url": "http://www.gmodules.com/gadgets/ifr?url=http://www.google.com/ig/modules/youtube_igoogle/v2/youtube.xml&w=242&h=306&border=%23ffffff%7C3px%2C1px%20solid%20%23999999&synd=open&output=js",
+    "path": "www.gmodules.com/20130530143402/gadgets/ifr%3Furl=http%3A%2F%2Fwww.google.com%2Fig%2Fmodules%2Fyoutube_igoogle%2Fv2%2Fyoutube.xml&w=242&h=306&border=%23ffffff%7C3px%2C1px%20solid%20%23999999&synd=open&output=js",
+    "used-by": [
+      {
+        "capture": "20110201213000",
+        "site": "technologytodayandtomorrow.com",
+        "url": "http://technologytodayandtomorrow.com/"
+      },
+      {
+        "capture": "20110201213000",
+        "site": "technologytodayandtomorrow.com",
+        "url": "http://technologytodayandtomorrow.com/index.html"
+      }
+    ]
+  }
+}

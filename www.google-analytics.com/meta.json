@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20100511140124id_/http://www.google-analytics.com/__utm.gif": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20100511140124id_/http://www.google-analytics.com/urchin.js": {
+    "path": "www.google-analytics.com/20100511140124/urchin.js",
+    "used-by": [
+      {
+        "capture": "20100511111253",
+        "site": "lesummumdelafinance.com",
+        "url": "http://www.sanebull.com/widget_world_watch.jsp?market=all"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118234235id_/https://www.google-analytics.com/analytics.js": {
+    "path": "www.google-analytics.com/20210118234235/analytics.js",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  }
+}

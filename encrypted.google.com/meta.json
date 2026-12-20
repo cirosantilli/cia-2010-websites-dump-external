@@ -1,0 +1,176 @@
+{
+  "https://web.archive.org/web/20120627153234id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_9e4299d394b7bfd082e100d0976bce29.js?hl=en",
+    "path": "encrypted.google.com/20120627153234/books/javascript/api_9e4299d394b7bfd082e100d0976bce29.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120629103258",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120629103258",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120701081624id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_b9ee852b3231a450c67d122471b67ac7.js?hl=en",
+    "path": "encrypted.google.com/20120701081624/books/javascript/api_b9ee852b3231a450c67d122471b67ac7.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120630221914",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120630221914",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120730114936id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_e2fade9d59a8d1b7a287277ed5d8bc1b.js?hl=en",
+    "path": "encrypted.google.com/20120730114936/books/javascript/api_e2fade9d59a8d1b7a287277ed5d8bc1b.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120730075750",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120730075750",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120830143928id_/https://encrypted.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "288",
+        "date": "Thu, 30 Aug 2012 14:39:29 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20120830143929id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_b2e31953bca9cd83eb7c0d2949651346.js?hl=en",
+    "path": "encrypted.google.com/20120830143929/books/javascript/api_b2e31953bca9cd83eb7c0d2949651346.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20120830050053",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120830180009",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120830050053",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      },
+      {
+        "capture": "20120830180009",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120830143929id_/https://encrypted.google.com/books/javascript/api_b2e31953bca9cd83eb7c0d2949651346.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "4727",
+        "cache-control": "public, max-age=2419200",
+        "date": "Thu, 30 Aug 2012 13:20:42 GMT",
+        "expires": "Thu, 27 Sep 2012 13:20:42 GMT",
+        "last-modified": "Mon, 27 Aug 2012 17:06:19 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130602211916id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_db322ac7b0f33d23b5c2bb54fd516414.js?hl=en",
+    "path": "encrypted.google.com/20130602211916/books/javascript/api_db322ac7b0f33d23b5c2bb54fd516414.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20130603110143",
+        "site": "globalbaseballnews.com",
+        "url": "https://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130602211916id_/https://encrypted.google.com/books/javascript/api_db322ac7b0f33d23b5c2bb54fd516414.js?hl=en": {
+    "http": {
+      "headers": {
+        "age": "4894",
+        "cache-control": "public, max-age=2419200",
+        "date": "Sun, 02 Jun 2013 19:57:42 GMT",
+        "expires": "Sun, 30 Jun 2013 19:57:42 GMT",
+        "last-modified": "Tue, 28 May 2013 19:44:07 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130603213427id_/https://encrypted.google.com/books/api.js": {
+    "http": {
+      "headers": {
+        "content-length": "288",
+        "date": "Mon, 03 Jun 2013 21:34:28 GMT",
+        "p3p": "policyref=\"http://www.google.com/googlebooks/p3p.xml\", CP=\"DSP NON ADM DEV OUR BUS NAV COM INT STA\"",
+        "server": "OFE/0.1",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      },
+      "status": 302
+    }
+  },
+  "https://web.archive.org/web/20130626041721id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_b37ec3564daffe2306902d4657547280.js?hl=en",
+    "path": "encrypted.google.com/20130626041721/books/javascript/api_b37ec3564daffe2306902d4657547280.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20130625195643",
+        "site": "techtopnews.com",
+        "url": "http://www.google.com/jsapi"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20170831074126id_/https://encrypted.google.com/books/api.js": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://encrypted.google.com/books/javascript/api_c2cd905bf438f67cbaaf84a3c531be0a.js?hl=en",
+    "path": "encrypted.google.com/20170831074126/books/javascript/api_c2cd905bf438f67cbaaf84a3c531be0a.js%3Fhl=en",
+    "used-by": [
+      {
+        "capture": "20130519004417",
+        "site": "ballbatstumpsandbails.com",
+        "url": "http://www.google.com/jsapi?key=notsupplied-wizard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20100529141457id_/http://downloads.thespringbox.com/web/wrapper.php?file=Clock.sbw": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "downloads.thespringbox.com/20100529141457/web/wrapper.php%3Ffile=Clock.sbw",
+    "used-by": [
+      {
+        "capture": "20110208004120",
+        "site": "yellow-chair-report.com",
+        "url": "http://yellow-chair-report.com/"
+      },
+      {
+        "capture": "20110208004120",
+        "site": "yellow-chair-report.com",
+        "url": "http://yellow-chair-report.com/index.html"
+      }
+    ]
+  }
+}

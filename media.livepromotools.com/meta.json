@@ -1,0 +1,29 @@
+{
+  "https://web.archive.org/web/20120323123352id_/http://media.livepromotools.com//swf/gen_MsnStreamBannerPopUp200x150v14.swf": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "content-length": "61980",
+        "date": "Fri, 23 Mar 2012 12:33:52 GMT",
+        "etag": "\"182056247\"",
+        "expires": "Fri, 30 Mar 2012 12:33:52 GMT",
+        "last-modified": "Thu, 08 Sep 2011 13:25:40 GMT",
+        "server": "ECAcc (sjc/4EB6)",
+        "x-cache": "HIT"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120323123352id_/http://media.livepromotools.com/swf/gen_MsnStreamBannerPopUp200x150v14.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "http://media.livepromotools.com//swf/gen_MsnStreamBannerPopUp200x150v14.swf",
+    "path": "media.livepromotools.com/20120323123352/%00/swf/gen_MsnStreamBannerPopUp200x150v14.swf",
+    "used-by": [
+      {
+        "capture": "20120323123347",
+        "site": "middle-east-newstoday.com",
+        "url": "http://ads.sexier.com/BannerV2.ashx?template=56&wid=125123907930&LinkID=1078&cid=10&QueryID=6&promocode=BCODEEC76H2BH_00000&landing=1"
+      }
+    ]
+  }
+}

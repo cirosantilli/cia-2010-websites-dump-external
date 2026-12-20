@@ -1,0 +1,62 @@
+{
+  "https://web.archive.org/web/20220424194603id_/http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&date=1&font=Verdana&font_size=12&fgcolor=000000&src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Fworld%2Frss.xml&target=_blank": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://www.pornommm.com/",
+    "path": "www.pornommm.com/20220424194603/index",
+    "used-by": [
+      {
+        "capture": "20110210022549",
+        "site": "worldedgenews.com",
+        "url": "http://worldedgenews.com/bbc.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230809094218id_/http://convert.rss-to-javascript.com/?desc=1&font_size=10&src=http%3A%2F%2Fnews.search.yahoo.com%2Fnews%2Frss%3Fp%3Dworld%2Bfinancial%2Bnews%26ei%3DUTF-8%26fl%3D0%26x%3Dwrt&target=_blank": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "http://www.pornommm.com/",
+    "path": "www.pornommm.com/20230809094218/index",
+    "used-by": [
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230809094218id_/http://www.pornommm.com/": {
+    "http": {
+      "headers": {
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "7f3f0c5da8802714-SJC",
+        "connection": "keep-alive",
+        "date": "Wed, 09 Aug 2023 09:42:18 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=acrt0H6qM7boDxU5xdheWhCxnitSPHLG54g%2F2c80nhBU31ar1%2BS4lnuoKCmR30Hwp1yYnVqXpTcqq%2FLna9DdoogQTiW7RKd9LfbRl6d0sPSLQzd4xCJz5qL7J8hJVlTnl7U8\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230809131609id_/http://www.pornommm.com/?desc=1&font_size=10&src=http%253A%252F%252Fnews.search.yahoo.com%252Fnews%252Frss%253Fp%253Dworld%252Bfinancial%252Bnews%2526ei%253DUTF-8%2526fl%253D0%2526x%253Dwrt&target=_blank": {
+    "http": {
+      "headers": {
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "7f4045a03f1e9822-SJC",
+        "connection": "keep-alive",
+        "date": "Wed, 09 Aug 2023 13:16:09 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v3?s=O3ZdC80J8yHbFHPPrGfTv5NQSF9JVwoC442boJnIEwDDL8ZTDY96chKNMrX8ijpovJI3AR49Lm3sl8GeME%2BYzjwYVw%2FjnUoVKMktsNTeumYgceAKgPS8WXcP4PR6kDe7FcIm\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "status": 301
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110202132711id_/http://widgets.clearspring.com/o/4823216b49bed5b8/4a5bf5352d19afa0/4823216b49bed5b8/8421a235": {
+    "content_type": "text/html; charset=UTF-8",
+    "path": "widgets.clearspring.com/20110202132711/o/4823216b49bed5b8/4a5bf5352d19afa0/4823216b49bed5b8/8421a235",
+    "used-by": [
+      {
+        "capture": "20110201194602",
+        "site": "eurosportssummary.com",
+        "url": "http://eurosportssummary.com/"
+      },
+      {
+        "capture": "20110201194602",
+        "site": "eurosportssummary.com",
+        "url": "http://eurosportssummary.com/index.html"
+      }
+    ]
+  }
+}

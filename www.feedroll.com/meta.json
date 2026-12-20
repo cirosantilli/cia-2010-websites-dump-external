@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20110129012716id_/http://www.feedroll.com/rssviewer/view_rss.php?type=js&source_id=20&feed_width=100%&frame_color=&title_textcolor=&title_bgcolor=&box_textcolor=&box_bgcolor=&feed_showborder=0&feed_spacing=4&feed_align=left&feed_textsize=10&feed_textfont=Arial,%20Helvetica,%20sans-serif&feed_maxitems=30&feed_desclimit=500&feed_compact=0&feed_xmlbutton=0&link_openblank=1": {
+    "content_type": "application/javascript; charset=iso-8859-1",
+    "path": "www.feedroll.com/20110129012716/rssviewer/view_rss.php%3Fc73f96fbc4e880c5d34fb356fd1bf9e8d03209dacfeb2e29f4e76e3cd361b856",
+    "used-by": [
+      {
+        "capture": "20110128182048",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/africa.htm"
+      }
+    ]
+  }
+}

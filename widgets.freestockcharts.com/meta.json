@@ -1,0 +1,189 @@
+{
+  "https://web.archive.org/web/20110110114451id_/http://widgets.freestockcharts.com/WidgetServer/images/bluGridBG.png": {
+    "path": "widgets.freestockcharts.com/20110110114451/WidgetServer/images/bluGridBG.png",
+    "used-by": [
+      {
+        "capture": "20110202195505",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195310id_/http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200": {
+    "content_type": "text/html; charset=utf-8",
+    "path": "widgets.freestockcharts.com/20110202195310/WidgetServer/WatchListWidget.aspx%3Fsym=EUR%2FUSD,USD%2FJPY,GBP%2FUSD,USD%2FCAD,AUD%2FUSD&style=WLBlueStyle&w=200",
+    "used-by": [
+      {
+        "capture": "20110202205124",
+        "site": "smart-financeology.com",
+        "url": "http://smart-financeology.com/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195358id_/http://widgets.freestockcharts.com/js/jquery-1.3.1.min.js": {
+    "path": "widgets.freestockcharts.com/20110202195358/js/jquery-1.3.1.min.js",
+    "used-by": [
+      {
+        "capture": "20110202195310",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195408id_/http://widgets.freestockcharts.com/WidgetServer/images/greenup.png": {
+    "path": "widgets.freestockcharts.com/20110202195408/WidgetServer/images/greenup.png",
+    "used-by": [
+      {
+        "capture": "20110202195310",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195444id_/http://widgets.freestockcharts.com/js/jquery.autocomplete.js": {
+    "path": "widgets.freestockcharts.com/20110202195444/js/jquery.autocomplete.js",
+    "used-by": [
+      {
+        "capture": "20110202195310",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195456id_/http://widgets.freestockcharts.com/WidgetServer/WLBase.css": {
+    "path": "widgets.freestockcharts.com/20110202195456/WidgetServer/WLBase.css",
+    "used-by": [
+      {
+        "capture": "20110202195310",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195505id_/http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css": {
+    "path": "widgets.freestockcharts.com/20110202195505/WidgetServer/WLBlueStyle.css",
+    "used-by": [
+      {
+        "capture": "20110202195310",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=EUR/USD,USD/JPY,GBP/USD,USD/CAD,AUD/USD&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195533id_/http://widgets.freestockcharts.com/WidgetServer/images/greenGridBG.png": {
+    "path": "widgets.freestockcharts.com/20110202195533/WidgetServer/images/greenGridBG.png",
+    "used-by": [
+      {
+        "capture": "20110202195505",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202195552id_/http://widgets.freestockcharts.com/WidgetServer/images/redGridBG.png": {
+    "path": "widgets.freestockcharts.com/20110202195552/WidgetServer/images/redGridBG.png",
+    "used-by": [
+      {
+        "capture": "20110202195505",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002542id_/http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200": {
+    "content_type": "text/html; charset=utf-8",
+    "path": "widgets.freestockcharts.com/20110203002542/WidgetServer/WatchListWidget.aspx%3Fsym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200",
+    "used-by": [
+      {
+        "capture": "20110202205120",
+        "site": "smart-financeology.com",
+        "url": "http://smart-financeology.com/"
+      },
+      {
+        "capture": "20110202205120",
+        "site": "smart-financeology.com",
+        "url": "http://smart-financeology.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002547id_/http://widgets.freestockcharts.com/js/jquery.autocomplete.js": {
+    "path": "widgets.freestockcharts.com/20110203002547/js/jquery.autocomplete.js",
+    "used-by": [
+      {
+        "capture": "20110203002542",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002551id_/http://widgets.freestockcharts.com/js/jquery-1.3.1.min.js": {
+    "path": "widgets.freestockcharts.com/20110203002551/js/jquery-1.3.1.min.js",
+    "used-by": [
+      {
+        "capture": "20110203002542",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002555id_/http://widgets.freestockcharts.com/WidgetServer/WLBase.css": {
+    "path": "widgets.freestockcharts.com/20110203002555/WidgetServer/WLBase.css",
+    "used-by": [
+      {
+        "capture": "20110203002542",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002559id_/http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css": {
+    "path": "widgets.freestockcharts.com/20110203002559/WidgetServer/WLBlueStyle.css",
+    "used-by": [
+      {
+        "capture": "20110203002542",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002603id_/http://widgets.freestockcharts.com/WidgetServer/images/greenup.png": {
+    "path": "widgets.freestockcharts.com/20110203002603/WidgetServer/images/greenup.png",
+    "used-by": [
+      {
+        "capture": "20110203002542",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WatchListWidget.aspx?sym=DIA,NYSE,COMPQX,SPY&style=WLBlueStyle&w=200"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002822id_/http://widgets.freestockcharts.com/WidgetServer/images/redGridBG.png": {
+    "path": "widgets.freestockcharts.com/20110203002822/WidgetServer/images/redGridBG.png",
+    "used-by": [
+      {
+        "capture": "20110203002559",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203002831id_/http://widgets.freestockcharts.com/WidgetServer/images/greenGridBG.png": {
+    "path": "widgets.freestockcharts.com/20110203002831/WidgetServer/images/greenGridBG.png",
+    "used-by": [
+      {
+        "capture": "20110203002559",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110226095531id_/http://widgets.freestockcharts.com/WidgetServer/images/bluGridBG.png": {
+    "path": "widgets.freestockcharts.com/20110226095531/WidgetServer/images/bluGridBG.png",
+    "used-by": [
+      {
+        "capture": "20110203002559",
+        "site": "smart-financeology.com",
+        "url": "http://widgets.freestockcharts.com/WidgetServer/WLBlueStyle.css"
+      }
+    ]
+  }
+}

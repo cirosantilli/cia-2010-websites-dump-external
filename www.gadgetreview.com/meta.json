@@ -1,0 +1,332 @@
+{
+  "https://web.archive.org/web/20110128124147id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Audio-engine-N22.jpg": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "37437",
+        "date": "Fri, 28 Jan 2011 12:41:46 GMT",
+        "etag": "\"585461346\"",
+        "expires": "Thu, 03 Feb 2011 19:54:01 GMT",
+        "last-modified": "Thu, 27 Jan 2011 19:53:57 GMT",
+        "server": "lighttpd/1.4.19",
+        "via": "1.1 varnish",
+        "x-cache": "HIT",
+        "x-cache-hits": "205",
+        "x-cacheable": "YES",
+        "x-served-by": "189358-web1",
+        "x-varnish": "1132112042 1131798742"
+      }
+    },
+    "path": "www.gadgetreview.com/20110128124147/wp-content/uploads/2011/01/Audio-engine-N22.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129062702id_/http://www.gadgetreview.com/wp-content/plugins/star-rating-for-reviews/images/star.png": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "657",
+        "date": "Sat, 29 Jan 2011 06:27:01 GMT",
+        "etag": "\"-1448249571\"",
+        "expires": "Sat, 05 Feb 2011 01:20:29 GMT",
+        "last-modified": "Wed, 27 Oct 2010 05:16:40 GMT",
+        "server": "lighttpd/1.4.19",
+        "via": "1.1 varnish",
+        "x-cache": "HIT",
+        "x-cache-hits": "7",
+        "x-cacheable": "YES",
+        "x-served-by": "189358-web1",
+        "x-varnish": "1132415404 1132344838"
+      }
+    },
+    "path": "www.gadgetreview.com/20110129062702/wp-content/plugins/star-rating-for-reviews/images/star.png",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205191554id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/verizon_iphone_voice_plans.jpg": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "11681",
+        "date": "Sat, 05 Feb 2011 19:15:53 GMT",
+        "etag": "\"-801638828\"",
+        "expires": "Sat, 12 Feb 2011 14:45:45 GMT",
+        "last-modified": "Thu, 27 Jan 2011 16:19:52 GMT",
+        "server": "lighttpd/1.4.19",
+        "via": "1.1 varnish",
+        "x-cache": "HIT",
+        "x-cache-hits": "3",
+        "x-cacheable": "YES",
+        "x-served-by": "189358-web1",
+        "x-varnish": "1135369825 1135288251"
+      }
+    },
+    "path": "www.gadgetreview.com/20110205191554/wp-content/uploads/2011/01/verizon_iphone_voice_plans.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205191609id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/verizon_iphone_data_plans.jpg": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "13299",
+        "date": "Sat, 05 Feb 2011 19:16:09 GMT",
+        "etag": "\"1412844342\"",
+        "expires": "Sat, 12 Feb 2011 14:45:45 GMT",
+        "last-modified": "Thu, 27 Jan 2011 16:20:21 GMT",
+        "server": "lighttpd/1.4.19",
+        "via": "1.1 varnish",
+        "x-cache": "HIT",
+        "x-cache-hits": "3",
+        "x-cacheable": "YES",
+        "x-served-by": "189358-web1",
+        "x-varnish": "1135369874 1135288252"
+      }
+    },
+    "path": "www.gadgetreview.com/20110205191609/wp-content/uploads/2011/01/verizon_iphone_data_plans.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205191621id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/095916-verizon_iphone_messaging_plans.jpg": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "11972",
+        "date": "Sat, 05 Feb 2011 19:16:21 GMT",
+        "etag": "\"-399096502\"",
+        "expires": "Sat, 12 Feb 2011 14:45:45 GMT",
+        "last-modified": "Thu, 27 Jan 2011 16:20:54 GMT",
+        "server": "lighttpd/1.4.19",
+        "via": "1.1 varnish",
+        "x-cache": "HIT",
+        "x-cache-hits": "3",
+        "x-cacheable": "YES",
+        "x-served-by": "189358-web1",
+        "x-varnish": "1135369916 1135288256"
+      }
+    },
+    "path": "www.gadgetreview.com/20110205191621/wp-content/uploads/2011/01/095916-verizon_iphone_messaging_plans.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205191631id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/fire_with_fire_installation.jpg": {
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "68824",
+        "date": "Sat, 05 Feb 2011 19:16:31 GMT",
+        "etag": "\"-1946120736\"",
+        "expires": "Sat, 12 Feb 2011 14:45:44 GMT",
+        "last-modified": "Thu, 27 Jan 2011 16:35:53 GMT",
+        "server": "lighttpd/1.4.19",
+        "via": "1.1 varnish",
+        "x-cache": "HIT",
+        "x-cache-hits": "3",
+        "x-cacheable": "YES",
+        "x-served-by": "189358-web1",
+        "x-varnish": "1135370003 1135288250"
+      }
+    },
+    "path": "www.gadgetreview.com/20110205191631/wp-content/uploads/2011/01/fire_with_fire_installation.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113104id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Top-5-Reasons-Google-voice.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "762db2c40e80079",
+        "connection": "keep-alive",
+        "content-length": "46500",
+        "date": "Wed, 29 May 2013 11:31:03 GMT",
+        "expires": "Wed, 05 Jun 2013 11:31:03 GMT",
+        "last-modified": "Fri, 28 Jan 2011 19:56:23 GMT",
+        "server": "cloudflare-nginx",
+        "set-cookie": "__cfduid=d9e5048f43b0d453ef9412d6c1572e3331369827063; expires=Mon, 23-Dec-2019 23:50:00 GMT; path=/; domain=.gadgetreview.com",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.gadgetreview.com/20130529113104/wp-content/uploads/2011/01/Top-5-Reasons-Google-voice.png",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113105id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Monster-iMotion.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "762db3539330078",
+        "connection": "keep-alive",
+        "content-length": "168901",
+        "date": "Wed, 29 May 2013 11:31:05 GMT",
+        "expires": "Wed, 05 Jun 2013 11:31:05 GMT",
+        "last-modified": "Fri, 28 Jan 2011 18:53:57 GMT",
+        "server": "cloudflare-nginx",
+        "set-cookie": "__cfduid=d977fb1a63d3e90e2c206eb7e49f649a41369827065; expires=Mon, 23-Dec-2019 23:50:00 GMT; path=/; domain=.gadgetreview.com",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.gadgetreview.com/20130529113105/wp-content/uploads/2011/01/Monster-iMotion.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113107id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Navigon-Car-Kit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "762db43e7430079",
+        "connection": "keep-alive",
+        "content-length": "51068",
+        "date": "Wed, 29 May 2013 11:31:07 GMT",
+        "expires": "Wed, 05 Jun 2013 11:31:07 GMT",
+        "last-modified": "Thu, 27 Jan 2011 18:35:25 GMT",
+        "server": "cloudflare-nginx",
+        "set-cookie": "__cfduid=d18c334e375743e4bef14b0a1b98fcf7f1369827067; expires=Mon, 23-Dec-2019 23:50:00 GMT; path=/; domain=.gadgetreview.com",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.gadgetreview.com/20130529113107/wp-content/uploads/2011/01/Navigon-Car-Kit.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113110id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Ricoh-CX5-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "762db56976a0079",
+        "connection": "keep-alive",
+        "content-length": "66863",
+        "date": "Wed, 29 May 2013 11:31:10 GMT",
+        "expires": "Wed, 05 Jun 2013 11:31:10 GMT",
+        "last-modified": "Thu, 27 Jan 2011 19:14:57 GMT",
+        "server": "cloudflare-nginx",
+        "set-cookie": "__cfduid=d78f93ad0e550071f556f50c3d876038d1369827070; expires=Mon, 23-Dec-2019 23:50:00 GMT; path=/; domain=.gadgetreview.com",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.gadgetreview.com/20130529113110/wp-content/uploads/2011/01/Ricoh-CX5-1.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113115id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Sony-PSP3-NGP.04-AM.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=604800",
+        "cf-cache-status": "HIT",
+        "cf-ray": "762db74c6030078",
+        "connection": "keep-alive",
+        "content-length": "39031",
+        "date": "Wed, 29 May 2013 11:31:15 GMT",
+        "expires": "Wed, 05 Jun 2013 11:31:15 GMT",
+        "last-modified": "Thu, 27 Jan 2011 20:25:40 GMT",
+        "server": "cloudflare-nginx",
+        "set-cookie": "__cfduid=da11cc86409cfab6fe2bd2bb12758dcbf1369827075; expires=Mon, 23-Dec-2019 23:50:00 GMT; path=/; domain=.gadgetreview.com",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.gadgetreview.com/20130529113115/wp-content/uploads/2011/01/Sony-PSP3-NGP.04-AM.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529113116id_/http://www.gadgetreview.com/wp-content/uploads/2011/01/Native-Union-Moshi-03i-11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "public, max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "762db78566e0079",
+        "connection": "keep-alive",
+        "content-length": "105116",
+        "date": "Wed, 29 May 2013 11:31:16 GMT",
+        "expires": "Wed, 05 Jun 2013 11:31:16 GMT",
+        "last-modified": "Thu, 27 Jan 2011 09:26:38 GMT",
+        "server": "cloudflare-nginx",
+        "set-cookie": "__cfduid=d82032c8ffb151fd561fee1a63852bb2e1369827075; expires=Mon, 23-Dec-2019 23:50:00 GMT; path=/; domain=.gadgetreview.com",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.gadgetreview.com/20130529113116/wp-content/uploads/2011/01/Native-Union-Moshi-03i-11.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025308",
+        "site": "electronictechreviews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.gadgetreview.com%2Fnewsreviewsfeed&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1227 @@
+{
+  "https://web.archive.org/web/20130718080125id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ed09190/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:24 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc7j1zzg; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:25 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080125/c/35217/f/654214/s/2ed09190/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080126id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ed0ee48/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:25 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoctqxycs; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:26 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080126/c/35217/f/654214/s/2ed0ee48/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080128id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ed0342a/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:28 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocnsu81i; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:28 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080128/c/35217/f/654214/s/2ed0342a/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080129id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecfe098/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:28 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc0ud5hz; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:29 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080129/c/35217/f/654214/s/2ecfe098/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080130id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecebf33/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:29 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc6hk5h6; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:30 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080130/c/35217/f/654214/s/2ecebf33/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080134id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecfd6ab/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:34 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc5d2ee3; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:34 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080134/c/35217/f/654214/s/2ecfd6ab/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080139id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecf9311/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:38 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc8t715o; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:39 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080139/c/35217/f/654214/s/2ecf9311/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080142id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecf8846/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:41 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc8ftzth; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:42 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080142/c/35217/f/654214/s/2ecf8846/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080145id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecf2aad/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:44 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc8xl5ol; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:45 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080145/c/35217/f/654214/s/2ecf2aad/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080146id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecf24df/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:45 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc3toh08; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:46 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080146/c/35217/f/654214/s/2ecf24df/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080148id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecd60d2/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:48 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocv6kh6w; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:48 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080148/c/35217/f/654214/s/2ecd60d2/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080150id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecedc2f/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:49 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoco5r4da; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:50 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080150/c/35217/f/654214/s/2ecedc2f/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080151id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ece3f26/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:51 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoclp2nwb; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:51 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080151/c/35217/f/654214/s/2ece3f26/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080153id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecea09a/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:53 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocj4p439; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:53 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080153/c/35217/f/654214/s/2ecea09a/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080155id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ece921c/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:55 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocejmc74; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:55 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080155/c/35217/f/654214/s/2ece921c/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080157id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ece4ad2/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:56 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc0q0kin; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:56 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080157/c/35217/f/654214/s/2ece4ad2/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080159id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ece4ad4/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:58 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocne2shr; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:01:59 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080159/c/35217/f/654214/s/2ece4ad4/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080200id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ece455f/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:01:59 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoc7q0ly1; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:00 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080200/c/35217/f/654214/s/2ece455f/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080201id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecab731/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:00 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufoct80g33; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:01 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080201/c/35217/f/654214/s/2ecab731/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080203id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecd5fed/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:03 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocmo6bwe; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:03 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080203/c/35217/f/654214/s/2ecd5fed/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080205id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ece2dfe/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:04 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocpy8ytz; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:05 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080205/c/35217/f/654214/s/2ece2dfe/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080206id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ec9efa9/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:06 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocur27ss; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:06 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080206/c/35217/f/654214/s/2ec9efa9/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080208id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecd9062/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:07 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocg86fx7; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:08 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080208/c/35217/f/654214/s/2ecd9062/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080209id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecaa1b4/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:08 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocekaxks; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:09 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080209/c/35217/f/654214/s/2ecaa1b4/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130718080211id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/2ecd88c8/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 18 Jul 2013 08:02:11 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=9eufocmdon1i; domain=.feedsportal.com; expires=Sat, 18-Jul-15 08:02:11 GMT; path=/"
+      }
+    },
+    "path": "reuters.us.feedsportal.com/20130718080211/c/35217/f/654214/s/2ecd88c8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130718080122",
+        "site": "dailynewsandsports.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.reuters.com%2FReuters%2FPoliticsNews%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131018053144id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/30351bd6/sc/2/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131018053144/c/35217/f/654214/s/30351bd6/sc/2/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071546id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fca6a11/sc/42/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071546/c/35217/f/654220/s/2fca6a11/sc/42/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071549id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30492238/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071549/c/35217/f/654202/s/30492238/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071553id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fe132ca/sc/3/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071553/c/35217/f/654220/s/2fe132ca/sc/3/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071617id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304996ed/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071617/c/35217/f/654214/s/304996ed/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071629id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303bf07f/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071629/c/35217/f/654214/s/303bf07f/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071635id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304ac5de/sc/25/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071635/c/35217/f/654202/s/304ac5de/sc/25/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071651id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304ea777/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071651/c/35217/f/654202/s/304ea777/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071656id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3046c853/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071656/c/35217/f/654214/s/3046c853/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071725id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303c0845/sc/20/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071725/c/35217/f/654214/s/303c0845/sc/20/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071740id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fbc1982/sc/5/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071740/c/35217/f/654220/s/2fbc1982/sc/5/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071812id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304824b3/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071812/c/35217/f/654214/s/304824b3/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071828id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fc4c3be/sc/32/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071828/c/35217/f/654220/s/2fc4c3be/sc/32/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071833id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304f648e/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071833/c/35217/f/654214/s/304f648e/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071842id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fe3bba3/sc/21/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071842/c/35217/f/654220/s/2fe3bba3/sc/21/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071853id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304d3e74/sc/2/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071853/c/35217/f/654202/s/304d3e74/sc/2/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071907id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/303d4cb8/sc/21/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071907/c/35217/f/654220/s/303d4cb8/sc/21/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219071956id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304df34b/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219071956/c/35217/f/654202/s/304df34b/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072001id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/30009211/sc/3/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072001/c/35217/f/654220/s/30009211/sc/3/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072010id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2f9c3aad/sc/26/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072010/c/35217/f/654220/s/2f9c3aad/sc/26/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072013id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fa40c24/sc/30/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072013/c/35217/f/654220/s/2fa40c24/sc/30/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072015id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30452d41/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072015/c/35217/f/654202/s/30452d41/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072042id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fadea8e/sc/14/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072042/c/35217/f/654220/s/2fadea8e/sc/14/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072148id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303e6cbf/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072148/c/35217/f/654214/s/303e6cbf/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072209id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3046a891/sc/20/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072209/c/35217/f/654214/s/3046a891/sc/20/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072215id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3051e7f0/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072215/c/35217/f/654214/s/3051e7f0/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072218id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304defcb/sc/18/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072218/c/35217/f/654202/s/304defcb/sc/18/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072218id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/30529144/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072218/c/35217/f/654214/s/30529144/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072402id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fa6e3ec/sc/43/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072402/c/35217/f/654220/s/2fa6e3ec/sc/43/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072413id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3044dc06/sc/11/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072413/c/35217/f/654202/s/3044dc06/sc/11/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072512id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3048fe67/sc/24/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072512/c/35217/f/654202/s/3048fe67/sc/24/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072515id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3048af15/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072515/c/35217/f/654202/s/3048af15/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072547id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3047f9fc/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072547/c/35217/f/654202/s/3047f9fc/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072601id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303cf624/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072601/c/35217/f/654214/s/303cf624/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072610id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3049408d/sc/33/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072610/c/35217/f/654214/s/3049408d/sc/33/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072615id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304660a1/sc/42/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072615/c/35217/f/654214/s/304660a1/sc/42/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072731id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304614d5/sc/18/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072731/c/35217/f/654202/s/304614d5/sc/18/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072837id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30456396/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072837/c/35217/f/654202/s/30456396/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072908id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304478e2/sc/2/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072908/c/35217/f/654214/s/304478e2/sc/2/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072912id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fadcd41/sc/14/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072912/c/35217/f/654220/s/2fadcd41/sc/14/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072920id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304454e7/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072920/c/35217/f/654202/s/304454e7/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072954id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fc4a3da/sc/26/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072954/c/35217/f/654220/s/2fc4a3da/sc/26/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219072956id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3046c84a/sc/20/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219072956/c/35217/f/654214/s/3046c84a/sc/20/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073135id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/30319c64/sc/21/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073135/c/35217/f/654220/s/30319c64/sc/21/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073142id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30490a31/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073142/c/35217/f/654202/s/30490a31/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073157id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2f98868b/sc/21/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073157/c/35217/f/654220/s/2f98868b/sc/21/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073247id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30471cd0/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073247/c/35217/f/654202/s/30471cd0/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073305id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/30334260/sc/2/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073305/c/35217/f/654214/s/30334260/sc/2/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073337id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30530760/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073337/c/35217/f/654202/s/30530760/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073341id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2ffeb612/sc/6/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073341/c/35217/f/654220/s/2ffeb612/sc/6/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073347id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304de01a/sc/20/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073347/c/35217/f/654214/s/304de01a/sc/20/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073359id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303d8d5f/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073359/c/35217/f/654214/s/303d8d5f/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073424id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/30492adc/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073424/c/35217/f/654214/s/30492adc/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073425id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3049f25e/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073425/c/35217/f/654214/s/3049f25e/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073431id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/3046351d/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073431/c/35217/f/654214/s/3046351d/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073445id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/3009b9ac/sc/3/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073445/c/35217/f/654220/s/3009b9ac/sc/3/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073459id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3046bce1/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073459/c/35217/f/654202/s/3046bce1/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073513id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3053075f/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073513/c/35217/f/654202/s/3053075f/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073530id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303b293c/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073530/c/35217/f/654214/s/303b293c/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073537id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2f93d031/sc/32/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073537/c/35217/f/654220/s/2f93d031/sc/32/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073548id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/30494d0d/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073548/c/35217/f/654202/s/30494d0d/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073628id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3049d7f9/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073628/c/35217/f/654202/s/3049d7f9/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073655id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2ff4294a/sc/14/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073655/c/35217/f/654220/s/2ff4294a/sc/14/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073702id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/304f566b/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073702/c/35217/f/654214/s/304f566b/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073709id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/3046deae/sc/38/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073709/c/35217/f/654220/s/3046deae/sc/38/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073840id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fa5a0d9/sc/32/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073840/c/35217/f/654220/s/2fa5a0d9/sc/32/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073841id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fa40de9/sc/11/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073841/c/35217/f/654220/s/2fa40de9/sc/11/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073919id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3050a4c1/sc/39/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073919/c/35217/f/654202/s/3050a4c1/sc/39/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073928id_/http://reuters.us.feedsportal.com/c/35217/f/654214/s/303becdf/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073928/c/35217/f/654214/s/303becdf/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823212051",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterspolitical_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219073929id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304738a4/sc/8/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219073929/c/35217/f/654202/s/304738a4/sc/8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074015id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/3051cd7b/sc/13/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219074015/c/35217/f/654202/s/3051cd7b/sc/13/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074147id_/http://reuters.us.feedsportal.com/c/35217/f/654202/s/304454ed/sc/7/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219074147/c/35217/f/654202/s/304454ed/sc/7/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823211838",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reuterssports_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074151id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/30303824/sc/21/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219074151/c/35217/f/654220/s/30303824/sc/21/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074229id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/2fb0fad5/sc/11/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219074229/c/35217/f/654220/s/2fb0fad5/sc/11/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131219074257id_/http://reuters.us.feedsportal.com/c/35217/f/654220/s/30019341/sc/29/mf.gif": {
+    "path": "reuters.us.feedsportal.com/20131219074257/c/35217/f/654220/s/30019341/sc/29/mf.gif",
+    "used-by": [
+      {
+        "capture": "20130823220125",
+        "site": "dailynewsandsports.com",
+        "url": "http://dailynewsandsports.com/reutersscience_rss.php"
+      }
+    ]
+  }
+}

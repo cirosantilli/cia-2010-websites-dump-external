@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20220513195655id_/http://static.polldaddy.com/p/4330433.js": {
+    "content_type": "application/javascript; charset=utf-8",
+    "http": {
+      "headers": {
+        "cache-control": "max-age=300, s-maxage=31536000",
+        "connection": "keep-alive",
+        "content-length": "33127",
+        "date": "Fri, 13 May 2022 19:56:55 GMT",
+        "last-modified": "Fri, 19 Apr 2019 15:17:51 GMT",
+        "server": "nginx",
+        "vary": "Accept-Encoding",
+        "x-ac": "4.sjc _bur",
+        "x-nc": "HIT sjc 2"
+      }
+    },
+    "path": "static.polldaddy.com/20220513195655/p/4330433.js",
+    "used-by": [
+      {
+        "capture": "20110202194829",
+        "site": "dailywellnessnews.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.fitwatch.com%2F%3Ffeed%3Drss2&num=10&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

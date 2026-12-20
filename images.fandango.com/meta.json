@@ -1,0 +1,62 @@
+{
+  "https://web.archive.org/web/20130929233454id_/http://images.fandango.com/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fCloudy_with_a_Chance_of_Meatballs_v3_HD-2500_1600x1200_2408585332_gen_320x240_2408585949_gen.jpg/image.jpg": {
+    "path": "images.fandango.com/20130929233454/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fCloudy_with_a_Chance_of_Meatballs_v3_HD-2500_1600x1200_2408585332_gen_320x240_2408585949_gen.jpg/image.jpg",
+    "used-by": [
+      {
+        "capture": "20130930043308",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/hol_t.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130929233711id_/http://images.fandango.com/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fDonJonCastIntvws-2500_1600x1200_2354577232_gen.jpg/image.jpg": {
+    "path": "images.fandango.com/20130929233711/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fDonJonCastIntvws-2500_1600x1200_2354577232_gen.jpg/image.jpg",
+    "used-by": [
+      {
+        "capture": "20130930043308",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/hol_t.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130929233716id_/http://images.fandango.com/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fA_Madea_Christmas_DOM_Trailer_1A_ProRes_1080p-1500_1600x1200_2406204215_gen_320x240_2406205114_gen.jpg/image.jpg": {
+    "path": "images.fandango.com/20130929233716/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fA_Madea_Christmas_DOM_Trailer_1A_ProRes_1080p-1500_1600x1200_2406204215_gen_320x240_2406205114_gen.jpg/image.jpg",
+    "used-by": [
+      {
+        "capture": "20130930043308",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/hol_t.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130929233804id_/http://images.fandango.com/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fFandango_Pullingstringsexcl2_320x240_2407254131_gen.jpg/image.jpg": {
+    "path": "images.fandango.com/20130929233804/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fFandango_Pullingstringsexcl2_320x240_2407254131_gen.jpg/image.jpg",
+    "used-by": [
+      {
+        "capture": "20130930043308",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/hol_t.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130929233936id_/http://images.fandango.com/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fFREEBIRDSTRAILER2_320x240_2408327065_gen.jpg/image.jpg": {
+    "path": "images.fandango.com/20130929233936/r90.6/imagerelay/121/87/video.fandango.com%2fFandangoMovies%2fFREEBIRDSTRAILER2_320x240_2408327065_gen.jpg/image.jpg",
+    "used-by": [
+      {
+        "capture": "20130930043308",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/hol_t.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131001103255id_/http://images.fandango.com/r90.6//images/global/btn_buy_tickets_homepage.png": {
+    "path": "images.fandango.com/20131001103255/r90.6/%00/images/global/btn_buy_tickets_homepage.png",
+    "used-by": [
+      {
+        "capture": "20130930043308",
+        "site": "hollywoodscreen.net",
+        "url": "http://hollywoodscreen.net/hol_t.php"
+      }
+    ]
+  }
+}

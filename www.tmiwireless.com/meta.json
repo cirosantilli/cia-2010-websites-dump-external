@@ -1,0 +1,23 @@
+{
+  "https://web.archive.org/web/20110303113715id_/http://www.tmiwireless.com/banners/ATT_0410_1003098_510x70AttWaf-Wed-2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "17250",
+        "date": "Thu, 03 Mar 2011 11:40:51 GMT",
+        "etag": "\"f2fcee16cddfca1:146f\"",
+        "last-modified": "Mon, 19 Apr 2010 14:32:07 GMT",
+        "server": "Microsoft-IIS/5.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.tmiwireless.com/20110303113715/banners/ATT_0410_1003098_510x70AttWaf-Wed-2.jpg",
+    "used-by": [
+      {
+        "capture": "20101231171235",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fabcmobilephones%3Fformat%3Dxml&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

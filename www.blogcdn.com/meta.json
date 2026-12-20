@@ -1,0 +1,295 @@
+{
+  "https://web.archive.org/web/20110127154620id_/http://www.blogcdn.com/www.engadget.com/media/2011/01/psp2-ngp-rm-eng-hands-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=3593",
+        "connection": "close",
+        "content-length": "32169",
+        "date": "Thu, 27 Jan 2011 15:46:20 GMT",
+        "expires": "Thu, 27 Jan 2011 16:46:13 GMT",
+        "last-modified": "Thu, 27 Jan 2011 08:04:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.blogcdn.com/20110127154620/www.engadget.com/media/2011/01/psp2-ngp-rm-eng-hands-1.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201205539id_/http://www.blogcdn.com/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0141-rm-eng_thumbnail.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110201205539id_/http://www.blogcdn.com/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3511_thumbnail.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110201205539id_/http://www.blogcdn.com/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3522_thumbnail.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110202124123id_/http://www.blogcdn.com/www.engadget.com/media/2011/02/11x02018b34app.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=1682",
+        "connection": "close",
+        "content-length": "45028",
+        "date": "Wed, 02 Feb 2011 12:41:23 GMT",
+        "expires": "Wed, 02 Feb 2011 13:09:25 GMT",
+        "last-modified": "Tue, 01 Feb 2011 07:37:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.blogcdn.com/20110202124123/www.engadget.com/media/2011/02/11x02018b34app.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202130906id_/http://www.blogcdn.com/www.engadget.com/media/2011/02/sony-hx-100-rm-eng-1296541822.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=900",
+        "connection": "close",
+        "content-length": "63673",
+        "date": "Wed, 02 Feb 2011 13:09:06 GMT",
+        "expires": "Wed, 02 Feb 2011 13:24:06 GMT",
+        "last-modified": "Tue, 01 Feb 2011 06:30:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.blogcdn.com/20110202130906/www.engadget.com/media/2011/02/sony-hx-100-rm-eng-1296541822.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203080034id_/http://www.blogcdn.com/www.engadget.com/media/2011/01/20110118-13142983-shogun-bros-chameleon-x1-main-img3606.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2391",
+        "connection": "close",
+        "content-length": "51939",
+        "date": "Thu, 03 Feb 2011 08:00:34 GMT",
+        "expires": "Thu, 03 Feb 2011 08:40:25 GMT",
+        "last-modified": "Tue, 18 Jan 2011 21:14:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.blogcdn.com/20110203080034/www.engadget.com/media/2011/01/20110118-13142983-shogun-bros-chameleon-x1-main-img3606.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220507202558id_/http://www.blogcdn.com/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0140-rm-eng_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "1",
+        "cache-control": "max-age=15552000",
+        "content-length": "1806",
+        "date": "Sat, 07 May 2022 20:25:58 GMT",
+        "etag": "\"871256a0e3b6d706809c33eed8cf08fe\"",
+        "expires": "Thu, 03 Nov 2022 20:25:58 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:23:14 GMT",
+        "server": "ECS (dcb/7FA3)",
+        "x-amz-id-2": "QM7+PvISpt3apbHR265TL/T9fem+FWyoeveiQj3yShR5+LciHSxOIQQI6n1cITJThk4VKxAuX34=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "E7NB9C07E7X8NYQ4",
+        "x-amz-version-id": "hpEd8HXVsuq5uQMINJKaeQiGEVHKqDVK",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220507202558/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0140-rm-eng_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220507202558id_/http://www.blogcdn.com/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0142-rm-eng_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "1",
+        "cache-control": "max-age=15552000",
+        "content-length": "1739",
+        "date": "Sat, 07 May 2022 20:25:58 GMT",
+        "etag": "\"9987238f9adb71a69968eab499c451b7\"",
+        "expires": "Thu, 03 Nov 2022 20:25:58 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:23:14 GMT",
+        "server": "ECS (dcb/7EED)",
+        "x-amz-id-2": "TvLeDpVPei8mzuE8QT9YggOHMoZGhj+V4morDIhhdJ9qCc1odoTzU8Io+HYhz8kX5qv60c9eP7g=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "E7N0QTB75JHDYB74",
+        "x-amz-version-id": "PF_eMrU9AVffSlPMx2TX1DNdiMXF_HMf",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220507202558/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0142-rm-eng_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220507202558id_/http://www.blogcdn.com/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0143-rm-eng_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "1",
+        "cache-control": "max-age=15552000",
+        "content-length": "1683",
+        "date": "Sat, 07 May 2022 20:25:58 GMT",
+        "etag": "\"27ced8ded5fe866d823a81bee6d26457\"",
+        "expires": "Thu, 03 Nov 2022 20:25:58 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:23:14 GMT",
+        "server": "ECS (dcb/7F3B)",
+        "x-amz-id-2": "2Mi4erICvQJfhGOiduqCha2sINMF+Ojf/ssS5KrmGKm9DOKHymjmmpXaOKwTAHYIQoPOMaqdIY4=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "E7NFSJHXY4YNZG2Q",
+        "x-amz-version-id": "0aUqBiuncBAns182P1H1q5CaEDH_vwM_",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220507202558/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0143-rm-eng_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513224735id_/http://www.blogcdn.com/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0144-rm-eng_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "526898",
+        "cache-control": "max-age=15552000",
+        "content-length": "1609",
+        "date": "Fri, 13 May 2022 22:47:35 GMT",
+        "etag": "\"fb18f55eef74535e5f3f8fe8eb1197dc\"",
+        "expires": "Wed, 09 Nov 2022 22:47:35 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:23:14 GMT",
+        "server": "ECS (dcb/7F84)",
+        "x-amz-id-2": "qJA5+I30jDgibS6lmAZWPFz6rMuM/YsLoqGcPFbEeo77RsxGcBKGRvsDH5IzTsUilY8uSW0wtUw=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "E7N7F80DM6ZAPQ2Q",
+        "x-amz-version-id": "YNQVB4cOT5MprSQbmhbk5gmVqMJ5a76_",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220513224735/cn.engadget.com/media/2011/01/sony-ngp-hands2-dsc0144-rm-eng_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513224736id_/http://www.blogcdn.com/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3510_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "526898",
+        "cache-control": "max-age=15552000",
+        "content-length": "1874",
+        "date": "Fri, 13 May 2022 22:47:36 GMT",
+        "etag": "\"0f132556dbcd857c4be31e0594d7f6a2\"",
+        "expires": "Wed, 09 Nov 2022 22:47:36 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:25:05 GMT",
+        "server": "ECS (dcb/7EA4)",
+        "x-amz-id-2": "YMe5zg5IOJA2F8PksDlhBca2h5ONeusll6wwXcN0p2xfXfYQFDs0Qth4UxEWCrYKLHhbYkW/v/E=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "CAPXTNC9W18YCG90",
+        "x-amz-version-id": "x536UxiygVK3NQopzquoAb2yw3801Ajc",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220513224736/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3510_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513224736id_/http://www.blogcdn.com/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3515_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "526899",
+        "cache-control": "max-age=15552000",
+        "content-length": "2011",
+        "date": "Fri, 13 May 2022 22:47:36 GMT",
+        "etag": "\"4e140bde63ca3e7f0a4be1c021fde8c1\"",
+        "expires": "Wed, 09 Nov 2022 22:47:36 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:25:05 GMT",
+        "server": "ECS (dcb/7F3C)",
+        "x-amz-id-2": "UopLfJAX2uzU0laKlQ56yneXUIWZ1fnWzIB9E5TyqBMdHqFEGZiD/9RvV/cRpKOlLhGJKOH9tzg=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "E7N485YT2RNG0K25",
+        "x-amz-version-id": "9YcdwsIbkXy7Nt44MT9Wbl4Cg_JcaIgV",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220513224736/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3515_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220513224739id_/http://www.blogcdn.com/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3519_thumbnail.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "526902",
+        "cache-control": "max-age=15552000",
+        "content-length": "2082",
+        "date": "Fri, 13 May 2022 22:47:39 GMT",
+        "etag": "\"8fffbdf998feb4544b41583634a522da\"",
+        "expires": "Wed, 09 Nov 2022 22:47:39 GMT",
+        "last-modified": "Mon, 08 Aug 2016 02:25:05 GMT",
+        "server": "ECS (dcb/7EED)",
+        "x-amz-id-2": "F3XLDUW36aiGdhsZMT/VTQsYUptu+G0SiAKjtHU+aoZ80J2xXfCPx44AYYzpnJApO7lzQqkmcC8=",
+        "x-amz-replication-status": "COMPLETED",
+        "x-amz-request-id": "E7N5WW29AVN0GWX9",
+        "x-amz-version-id": "zj1C.9qhGlFExj04QtVb.xzAqI52vO3N",
+        "x-cache": "HIT"
+      }
+    },
+    "path": "www.blogcdn.com/20220513224739/cn.engadget.com/media/2011/02/20110118-11315745-shogun-bros-chameleon-800-img3519_thumbnail.jpg",
+    "used-by": [
+      {
+        "capture": "20110201205539",
+        "site": "tech-love-home.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.feedburner.com%2Fengadget%2FabmG%3Fformat%3Dxml&targ=y&utf=y&num=4&html=a"
+      }
+    ]
+  }
+}

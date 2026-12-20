@@ -1,0 +1,73 @@
+{
+  "https://web.archive.org/web/20130313034208id_/http://player.vimeo.com/video/35472413?title=0&byline=0&portrait=0": {
+    "content_type": "text/html; charset=UTF-8",
+    "http": {
+      "headers": {
+        "age": "0",
+        "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "connection": "close",
+        "date": "Wed, 13 Mar 2013 03:42:09 GMT",
+        "expires": "Thu, 14 Mar 2013 03:42:08 GMT",
+        "p3p": "CP=\"IDC DSP COR ADM DEVi TAIi PSA PSD IVAi IVDi CONi HIS OUR IND CNT\"",
+        "server": "Apache",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish",
+        "x-server": "10.90.128.108",
+        "x-ua-compatible": "IE=EmulateIE9",
+        "x-varnish": "2545683466",
+        "x-varnish-cache": "0",
+        "x-vserver": "10.90.128.195"
+      }
+    },
+    "path": "player.vimeo.com/20130313034208/video/35472413%3Ftitle=0&byline=0&portrait=0",
+    "used-by": [
+      {
+        "capture": "20120204040903",
+        "site": "rokan-news.com",
+        "url": "http://rokan-news.com/n2_kabulpress.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130750id_/http://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0": {
+    "content_type": "text/html; charset=UTF-8",
+    "original_url": "https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0",
+    "path": "player.vimeo.com/20210817130750/video/35472792%3Ftitle=0&byline=0&portrait=0",
+    "used-by": [
+      {
+        "capture": "20120204040903",
+        "site": "rokan-news.com",
+        "url": "http://rokan-news.com/n2_kabulpress.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210817130750id_/https://player.vimeo.com/video/35472792?title=0&byline=0&portrait=0": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "connection": "keep-alive",
+        "content-length": "12764",
+        "content-security-policy": "script-src 'self' 'unsafe-inline' blob: resource: https://f.vimeocdn.com https://vimeo.com https://js-agent.newrelic.com https://imasdk.googleapis.com/ https://adservice.google.com/ https://s0.2mdn.net/instream/video/ https://bam.nr-data.net https://src.litix.io https://www.gstatic.com https://cdn.streamroot.io https://wirewax.s3.eu-west-1.amazonaws.com https://f.vimeocdn.com; style-src 'self' 'unsafe-inline' https://f.vimeocdn.com https://f.vimeocdn.com; connect-src 'self' ws: wss: https://vimeo.com https://vimeo.dev https://api.vimeo.com https://api.vimeo.dev https://*.ci.vimeows.com https://csi.gstatic.com https://fresnel.vimeocdn.com https://fresnel-player-staging.vimeows.com https://player-telemetry.vimeo.com https://*.akamaized.net https://*.akamaized-staging.net https://*.vimeocdn.com https://netflux.cloud.vimeo.com https://lic.staging.drmtoday.com https://lic.drmtoday.com https://wv.service.expressplay.com https://fp.service.expressplay.com https://pr.service.expressplay.com https://sentry.io https://*.ingest.sentry.io https://storage.googleapis.com https://bam.nr-data.net https://live-api.cloud.vimeo.com https://live-api-dev.cloud.vimeo.com https://*.litix.io/ https://collector.vhx.tv https://collector.vhxstaging.com https://backend.dna-delivery.com https://mimir.cloud.vimeo.com https://*.wirewax.com https://wirewax.s3.eu-west-1.amazonaws.com https://sqs.us-east-1.amazonaws.com; media-src 'self' blob: https://*.vimeocdn.com https://*.akamaized.net https://*.akamaized-staging.net https://*.gvt1.com https://live-api.cloud.vimeo.com https://live-api-dev.cloud.vimeo.com; object-src 'self' https://*.vimeocdn.com https://*.akamaized.net https://*.akamaized-staging.net; default-src 'none'; img-src 'self' data: https://i.vimeocdn.com https://secure-b.vimeocdn.com https://f.vimeocdn.com https://vimeo.com https://secure.gravatar.com https://i0.wp.com https://i1.wp.com https://i2.wp.com https://pagead2.googlesyndication.com https://player.vimeo.com https://*.ci.vimeows.com https://videoapi-sprites.vimeocdn.com https://i.vimeocdn.com https://wirewax.s3.eu-west-1.amazonaws.com https://studio-media.wirewax.com https://f.vimeocdn.com; frame-src 'self' https://imasdk.googleapis.com/ https://f.vimeocdn.com",
+        "date": "Tue, 17 Aug 2021 13:07:50 GMT",
+        "expires": "Tue, 17 Aug 2021 13:17:50 GMT",
+        "link": "<https://fresnel.vimeocdn.com>; rel=preconnect; crossorigin",
+        "p3p": "CP=\"This is not a P3P policy! See https://vimeo.com/privacy\"",
+        "server": "nginx",
+        "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish, 1.1 varnish",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "x-content-type-options": "nosniff",
+        "x-player-backend": "p",
+        "x-served-by": "cache-bma1658-BMA",
+        "x-timer": "S1629205670.414354,VS0,VE272",
+        "x-varnish-cache": "0",
+        "x-vimeo-dc": "ge",
+        "x-vserver": "infra-playproxy-b-8",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  }
+}

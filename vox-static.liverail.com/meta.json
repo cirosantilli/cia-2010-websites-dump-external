@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20160216184602id_/http://vox-static.liverail.com/swf/v4/admanager.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "vox-static.liverail.com/20160216184602/swf/v4/admanager.swf",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160223120953id_/http://vox-static.liverail.com/swf/v4/admanager.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "vox-static.liverail.com/20160223120953/swf/v4/admanager.swf",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  }
+}

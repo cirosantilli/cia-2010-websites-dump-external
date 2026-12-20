@@ -1,0 +1,18 @@
+{
+  "https://web.archive.org/web/20110201100054id_/http://feedlocka.com//feed2js.php?src=http%3A%2F%2Fnews.google.com%2Fnews%3Fned%3Dus%26topic%3Dw%26output%3Drss&chan=n&num=6&desc=200&targ=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110201100054id_/http://feedlocka.com//feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_uk_edition%2Fworld%2Frss.xml&chan=n&num=10&desc=200&date=n&targ=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110201100054id_/http://feedlocka.com//feed2js.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fedition_world.rss&chan=n&num=10&desc=0&targ=y": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20110201100054id_/http://feedlocka.com//feed2js.php?src=http%3A%2F%2Frss.msnbc.msn.com%2Fid%2F3032506%2Fdevice%2Frss%2Frss.xml&num=8&targ=y&html=a": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20210817132928id_/https://ww5player.s3-eu-west-1.amazonaws.com/playerAssets/video-not-_ere.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "413260",
+        "date": "Tue, 17 Aug 2021 13:29:26 GMT",
+        "etag": "\"15373cffba5d5fdfff4b0fb9d01ad00e\"",
+        "last-modified": "Mon, 20 Jan 2020 04:31:51 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "BgOFBfLRih2uZOGRdBvRlemDQ2Id30xG0IMUKopULWMp81usFawoGHOqnmqEuHM5L0EUP6nTkBQ=",
+        "x-amz-request-id": "FZ4R2182D56P84RA"
+      }
+    },
+    "path": "ww5player.s3-eu-west-1.amazonaws.com/20210817132928/playerAssets/video-not-_ere.gif",
+    "used-by": [
+      {
+        "capture": "20210817132114",
+        "site": "rokan-news.com",
+        "url": "https://wirewax.s3.eu-west-1.amazonaws.com/creativeData/bcp-wirewax-n-1/wirewax-plugin.js"
+      }
+    ]
+  }
+}

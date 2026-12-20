@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20061211195150id_/http://p.feeddirect.com/page?c=Consumer%3A%20travel%20news&o=js&n=20": {
+    "content_type": "application/javascript; charset=iso-8859-1",
+    "path": "p.feeddirect.com/20061211195150/page%3Fc=Consumer%3A%20travel%20news&o=js&n=20",
+    "used-by": [
+      {
+        "capture": "20061126213720",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/news.html"
+      },
+      {
+        "capture": "20061126213720",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20070630054938id_/http://p.feeddirect.com/page?c=Consumer%3A%20travel%20news&o=js&n=20": {
+    "content_type": "application/javascript; charset=iso-8859-1",
+    "path": "p.feeddirect.com/20070630054938/page%3Fc=Consumer%3A%20travel%20news&o=js&n=20",
+    "used-by": [
+      {
+        "capture": "20090327045957",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/news.html"
+      },
+      {
+        "capture": "20090327045957",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208152008id_/http://p.feeddirect.com/page?c=Consumer%3A%20travel%20news&o=js&n=20": {
+    "content_type": "application/javascript; charset=iso-8859-1",
+    "path": "p.feeddirect.com/20110208152008/page%3Fc=Consumer%3A%20travel%20news&o=js&n=20",
+    "used-by": [
+      {
+        "capture": "20090427014525",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      },
+      {
+        "capture": "20090529072558",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  }
+}

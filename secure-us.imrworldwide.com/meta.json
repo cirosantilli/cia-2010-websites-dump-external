@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20100820135815id_/http://a.rfihub.com/eus.gif?eui=2225": {
+    "content_type": "image/gif",
+    "original_url": "http://secure-us.imrworldwide.com/cgi-bin/m?ci=us-rocketfuel&cg=369295169563186036&cc=1",
+    "path": "secure-us.imrworldwide.com/20100820135815/cgi-bin/m%3Fci=us-rocketfuel&cg=369295169563186036&cc=1",
+    "used-by": [
+      {
+        "capture": "20091017204255",
+        "site": "great-gadgets.net",
+        "url": "http://convert.rss-to-javascript.com/?simple_chan=1&desc=1&num=25&src=http%3A%2F%2Fwww.informationweek.com%2Frss%2Fall.xml&target=_blank"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100820135815id_/http://secure-us.imrworldwide.com/cgi-bin/m?ci=us-rocketfuel&cg=369295169563186036&cc=1": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "close",
+        "date": "Fri, 20 Aug 2010 13:58:15 GMT",
+        "expires": "Thu, 01 Dec 1994 16:00:00 GMT",
+        "p3p": "policyref=\"http://www.imrworldwide.com/w3c/p3p.xml\", CP=\"NOI DSP COR NID PSA ADM OUR IND UNI NAV COM\"",
+        "pragma": "no-cache",
+        "server": "Apache"
+      }
+    }
+  }
+}

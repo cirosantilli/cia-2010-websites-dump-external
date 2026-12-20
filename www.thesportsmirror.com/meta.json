@@ -1,0 +1,551 @@
+{
+  "https://web.archive.org/web/20120508050426id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/Dwayne-Smith-300x225.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120508050426id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/London-Olympics-300x200.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120508050426id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/premier-league-300x189.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120701083329id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/13som-300x264.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120701083329id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/Coach-Arthur-Papas.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120701083329id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/Swimming-300x198.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20120701083329id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/day-night-test-300x197.jpg": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20130308035818id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Yuvraj-Singh-289x300.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21209",
+        "date": "Fri, 08 Mar 2013 03:58:18 GMT",
+        "last-modified": "Mon, 10 Sep 2012 15:47:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.thesportsmirror.com/20130308035818/wp-content/uploads/2012/09/Yuvraj-Singh-289x300.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140712102541id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/Tony-300x200.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14985",
+        "date": "Sat, 12 Jul 2014 10:25:41 GMT",
+        "last-modified": "Wed, 27 Jun 2012 12:08:19 GMT",
+        "server": "nginx/1.6.0"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140712102541/wp-content/uploads/2012/06/Tony-300x200.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140712210132id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/FA_Cup-300x225.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15968",
+        "date": "Sat, 12 Jul 2014 21:01:32 GMT",
+        "last-modified": "Sat, 05 May 2012 07:19:34 GMT",
+        "server": "nginx/1.6.0"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140712210132/wp-content/uploads/2012/05/FA_Cup-300x225.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140713173734id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Sourav-Ganguly-300x192.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21303",
+        "date": "Sun, 13 Jul 2014 17:37:35 GMT",
+        "last-modified": "Sat, 08 Sep 2012 12:40:11 GMT",
+        "server": "nginx/1.6.0"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140713173734/wp-content/uploads/2012/09/Sourav-Ganguly-300x192.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140725165854id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/euro201219-300x220.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13201",
+        "date": "Fri, 25 Jul 2014 16:58:54 GMT",
+        "last-modified": "Wed, 27 Jun 2012 07:41:01 GMT",
+        "server": "nginx/1.6.0"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140725165854/wp-content/uploads/2012/06/euro201219-300x220.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140801014253id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/chennai-super-kings-2011-300x190.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19795",
+        "date": "Fri, 01 Aug 2014 01:42:54 GMT",
+        "last-modified": "Sat, 05 May 2012 01:54:08 GMT",
+        "server": "nginx/1.6.0"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140801014253/wp-content/uploads/2012/05/chennai-super-kings-2011-300x190.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140801231821id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/ipl-2012-300x192.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10519",
+        "date": "Fri, 01 Aug 2014 23:18:21 GMT",
+        "last-modified": "Sat, 05 May 2012 13:56:10 GMT",
+        "server": "nginx/1.6.0"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140801231821/wp-content/uploads/2012/05/ipl-2012-300x192.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140812080447id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Sourav-and-Dhoni.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "54781",
+        "date": "Tue, 12 Aug 2014 08:04:48 GMT",
+        "last-modified": "Sat, 08 Sep 2012 12:44:03 GMT",
+        "server": "nginx/1.6.1"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140812080447/wp-content/uploads/2012/09/Sourav-and-Dhoni.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140821004406id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/Cricket-20121-300x200.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10974",
+        "date": "Thu, 21 Aug 2014 00:44:06 GMT",
+        "last-modified": "Mon, 07 May 2012 03:07:32 GMT",
+        "server": "nginx/1.6.1"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140821004406/wp-content/uploads/2012/05/Cricket-20121-300x200.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140902055050id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/MVJ-300x169.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21113",
+        "date": "Tue, 02 Sep 2014 05:50:50 GMT",
+        "last-modified": "Tue, 11 Sep 2012 15:07:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140902055050/wp-content/uploads/2012/09/MVJ-300x169.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140902163228id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/serena-williams-300x192.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14855",
+        "date": "Tue, 02 Sep 2014 16:32:28 GMT",
+        "last-modified": "Tue, 11 Sep 2012 13:10:47 GMT",
+        "server": "nginx/1.6.1"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140902163228/wp-content/uploads/2012/09/serena-williams-300x192.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140911114759id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/lewis_hamilton-300x206.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14507",
+        "date": "Thu, 11 Sep 2014 11:47:59 GMT",
+        "last-modified": "Tue, 11 Sep 2012 15:15:54 GMT",
+        "server": "nginx/1.6.1"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140911114759/wp-content/uploads/2012/09/lewis_hamilton-300x206.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20140917074609id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Kim_Clijsters1-300x180.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11204",
+        "date": "Wed, 17 Sep 2014 07:46:09 GMT",
+        "last-modified": "Tue, 11 Sep 2012 12:58:35 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20140917074609/wp-content/uploads/2012/09/Kim_Clijsters1-300x180.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20141002025743id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/serena-williams1-300x192.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14855",
+        "date": "Thu, 02 Oct 2014 02:57:43 GMT",
+        "last-modified": "Tue, 11 Sep 2012 15:28:37 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20141002025743/wp-content/uploads/2012/09/serena-williams1-300x192.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150322090820id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Sachin-Tendulkar-211x300.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "23138",
+        "date": "Sun, 22 Mar 2015 09:08:20 GMT",
+        "last-modified": "Fri, 07 Sep 2012 05:06:37 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20150322090820/wp-content/uploads/2012/09/Sachin-Tendulkar-211x300.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150322095659id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Sachin-in-the-nets-222x300.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "27316",
+        "date": "Sun, 22 Mar 2015 09:56:59 GMT",
+        "last-modified": "Fri, 07 Sep 2012 04:59:35 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20150322095659/wp-content/uploads/2012/09/Sachin-in-the-nets-222x300.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150329111347id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/27TH_SANIA_MIRZA_1126363f-300x215.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16255",
+        "date": "Sun, 29 Mar 2015 11:13:47 GMT",
+        "last-modified": "Thu, 28 Jun 2012 03:14:40 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20150329111347/wp-content/uploads/2012/06/27TH_SANIA_MIRZA_1126363f-300x215.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150329181010id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/Fernando_Alonso-300x189.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12856",
+        "date": "Sun, 29 Mar 2015 18:10:10 GMT",
+        "last-modified": "Tue, 26 Jun 2012 10:28:12 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20150329181010/wp-content/uploads/2012/06/Fernando_Alonso-300x189.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20150402061023id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/sourav_ganguly_PWI-300x221.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "23326",
+        "date": "Thu, 02 Apr 2015 06:10:23 GMT",
+        "last-modified": "Sun, 06 May 2012 02:11:44 GMT",
+        "server": "nginx/1.6.2"
+      }
+    },
+    "path": "www.thesportsmirror.com/20150402061023/wp-content/uploads/2012/05/sourav_ganguly_PWI-300x221.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160730013340id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/empty-stadium-getty_630-300x200.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21740",
+        "date": "Sat, 30 Jul 2016 01:33:40 GMT",
+        "last-modified": "Sun, 24 Jun 2012 07:52:20 GMT",
+        "server": "nginx/1.10.1"
+      }
+    },
+    "path": "www.thesportsmirror.com/20160730013340/wp-content/uploads/2012/06/empty-stadium-getty_630-300x200.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160730013412id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/ipl-fever-rocks-sleepy-dharamshala-1097-300x242.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21276",
+        "date": "Sat, 30 Jul 2016 01:34:12 GMT",
+        "last-modified": "Sun, 24 Jun 2012 07:49:41 GMT",
+        "server": "nginx/1.10.1"
+      }
+    },
+    "path": "www.thesportsmirror.com/20160730013412/wp-content/uploads/2012/06/ipl-fever-rocks-sleepy-dharamshala-1097-300x242.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220127054010id_/http://www.thesportsmirror.com/wp-content/uploads/2012/09/Jerome-Valcke-300x214.jpg": {
+    "original_url": "https://www.thesportsmirror.com/wp-content/uploads/2012/09/Jerome-Valcke-300x214.jpg",
+    "path": "www.thesportsmirror.com/20220127054010/wp-content/uploads/2012/09/Jerome-Valcke-300x214.jpg",
+    "used-by": [
+      {
+        "capture": "20120912005905",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220127054010id_/https://www.thesportsmirror.com/wp-content/uploads/2012/09/Jerome-Valcke-300x214.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade, Keep-Alive",
+        "content-length": "16121",
+        "date": "Thu, 27 Jan 2022 05:40:10 GMT",
+        "keep-alive": "timeout=5, max=75",
+        "last-modified": "Tue, 11 Sep 2012 13:04:50 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c"
+      }
+    }
+  },
+  "https://web.archive.org/web/20220128094035id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/193643hp2-300x186.jpg": {
+    "original_url": "https://www.thesportsmirror.com/wp-content/uploads/2012/06/193643hp2-300x186.jpg",
+    "path": "www.thesportsmirror.com/20220128094035/wp-content/uploads/2012/06/193643hp2-300x186.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220128094035id_/https://www.thesportsmirror.com/wp-content/uploads/2012/06/193643hp2-300x186.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade, Keep-Alive",
+        "content-length": "21846",
+        "date": "Fri, 28 Jan 2022 09:40:35 GMT",
+        "keep-alive": "timeout=5, max=75",
+        "last-modified": "Sat, 30 Jun 2012 11:28:31 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c"
+      }
+    }
+  },
+  "https://web.archive.org/web/20220129124229id_/http://www.thesportsmirror.com/wp-content/uploads/2012/06/table-300x149.jpg": {
+    "path": "www.thesportsmirror.com/20220129124229/wp-content/uploads/2012/06/table-300x149.jpg",
+    "used-by": [
+      {
+        "capture": "20120701083329",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220707064316id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/Manchester-City-300x187.jpg": {
+    "original_url": "https://www.thesportsmirror.com/wp-content/uploads/2012/05/Manchester-City-300x187.jpg",
+    "path": "www.thesportsmirror.com/20220707064316/wp-content/uploads/2012/05/Manchester-City-300x187.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220707064316id_/https://www.thesportsmirror.com/wp-content/uploads/2012/05/Manchester-City-300x187.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade",
+        "content-length": "14417",
+        "date": "Thu, 07 Jul 2022 06:43:16 GMT",
+        "last-modified": "Tue, 08 May 2012 01:52:45 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c"
+      }
+    }
+  },
+  "https://web.archive.org/web/20240204183845id_/http://www.thesportsmirror.com/wp-content/uploads/2012/05/Cricket_TSM1-300x199.jpg": {
+    "original_url": "https://www.thesportsmirror.com/wp-content/uploads/2012/05/Cricket_TSM1-300x199.jpg",
+    "path": "www.thesportsmirror.com/20240204183845/wp-content/uploads/2012/05/Cricket_TSM1-300x199.jpg",
+    "used-by": [
+      {
+        "capture": "20120508050426",
+        "site": "mysportssource.com",
+        "url": "http://mysportssource.com/sportsmirror.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240204183845id_/https://www.thesportsmirror.com/wp-content/uploads/2012/05/Cricket_TSM1-300x199.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "Upgrade",
+        "content-length": "12983",
+        "date": "Sun, 04 Feb 2024 18:38:46 GMT",
+        "last-modified": "Sun, 06 May 2012 02:26:03 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c"
+      }
+    }
+  }
+}

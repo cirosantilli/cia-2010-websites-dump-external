@@ -1,0 +1,65 @@
+{
+  "https://web.archive.org/web/20100804223002id_/http://www.gocurrency.com/v2/gocurrcalc_t.php?id=53": {
+    "content_type": "application/javascript; charset=utf-8",
+    "http": {
+      "headers": {
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "date": "Wed, 04 Aug 2010 22:40:54 GMT",
+        "expires": "Wed, 11 Aug 2010 22:40:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "path": "www.gocurrency.com/20100804223002/v2/gocurrcalc_t.php%3Fid=53",
+    "used-by": [
+      {
+        "capture": "20100724024644",
+        "site": "europeantravelcafe.com",
+        "url": "http://www.europeantravelcafe.com/tools.html"
+      },
+      {
+        "capture": "20100724024644",
+        "site": "www.europeantravelcafe.com",
+        "url": "http://www.europeantravelcafe.com/tools.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100831023128id_/http://www.gocurrency.com/img/logo-poweredby3.gif": {
+    "path": "www.gocurrency.com/20100831023128/img/logo-poweredby3.gif",
+    "used-by": [
+      {
+        "capture": "20100804223002",
+        "site": "europeantravelcafe.com",
+        "url": "http://www.gocurrency.com/v2/gocurrcalc_t.php?id=53"
+      },
+      {
+        "capture": "20100804223002",
+        "site": "www.europeantravelcafe.com",
+        "url": "http://www.gocurrency.com/v2/gocurrcalc_t.php?id=53"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130821223533id_/http://www.gocurrency.com/img/logo-poweredby3.gif": {
+    "path": "www.gocurrency.com/20130821223533/img/logo-poweredby3.gif",
+    "used-by": [
+      {
+        "capture": "20130831221501",
+        "site": "financecentraltoday.com",
+        "url": "http://www.gocurrency.com/v2/gocurrcalc_t.php?id=53"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130831221501id_/http://www.gocurrency.com/v2/gocurrcalc_t.php?id=53": {
+    "content_type": "application/javascript; charset=utf-8",
+    "path": "www.gocurrency.com/20130831221501/v2/gocurrcalc_t.php%3Fid=53",
+    "used-by": [
+      {
+        "capture": "20130903022221",
+        "site": "financecentraltoday.com",
+        "url": "http://financecentraltoday.com/finan_ser.php"
+      }
+    ]
+  }
+}

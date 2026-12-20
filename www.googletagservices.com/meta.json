@@ -1,0 +1,33 @@
+{
+  "https://web.archive.org/web/20210817130500id_/https://www.googletagservices.com/activeview/js/current/osd.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-T051=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,h3-Q046=\":443\"; ma=2592000,h3-Q043=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
+        "cache-control": "private, max-age=3000",
+        "content-length": "74025",
+        "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/active-view-scs-read-write-acl",
+        "date": "Tue, 17 Aug 2021 13:05:00 GMT",
+        "etag": "\"1629113446242536\"",
+        "expires": "Tue, 17 Aug 2021 13:05:00 GMT",
+        "server": "sffe",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "0"
+      }
+    },
+    "path": "www.googletagservices.com/20210817130500/activeview/js/current/osd.js",
+    "used-by": [
+      {
+        "capture": "20210817130500",
+        "site": "rokan-news.com",
+        "url": "https://www.googletagservices.com/activeview/js/current/osd.js"
+      },
+      {
+        "capture": "20210817130817",
+        "site": "rokan-news.com",
+        "url": "https://pagead2.googlesyndication.com/pagead/osd.js"
+      }
+    ]
+  }
+}

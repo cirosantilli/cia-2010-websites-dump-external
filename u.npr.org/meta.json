@@ -1,0 +1,11 @@
+{
+  "https://web.archive.org/web/20110203013642id_/http://u.npr.org/iserver/site=NPR/area=Arts___Life.Movies/aamsz=300x80/position=rss1/pageid=1": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203013642id_/http://u.npr.org/iserver/site=NPR/area=Arts___Life.Movies/aamsz=300x80/position=rss2/pageid=1": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203013642id_/http://u.npr.org/iserver/site=NPR/area=Arts___Life.Movies/aamsz=300x80/position=rss3/pageid=1": {
+    "status": "missing-http-404"
+  }
+}

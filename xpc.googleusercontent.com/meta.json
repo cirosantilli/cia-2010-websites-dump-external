@@ -1,0 +1,289 @@
+{
+  "https://web.archive.org/web/20110829080853id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20110829080853/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20110830064133",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110829080853id_/https://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "http": {
+      "headers": {
+        "cache-control": "private,max-age=86400",
+        "content-length": "1194",
+        "date": "Mon, 29 Aug 2011 08:08:53 GMT",
+        "expires": "Tue, 30 Aug 2011 08:08:53 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110919130636id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "cache-control": "private,max-age=86400",
+        "content-length": "1194",
+        "date": "Mon, 19 Sep 2011 13:06:36 GMT",
+        "expires": "Tue, 20 Sep 2011 13:06:36 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "xpc.googleusercontent.com/20110919130636/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20110918212146",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111014233633id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "xpc.googleusercontent.com/20111014233633/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20111014185415",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20111014185415",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111018002747id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20111018002747/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20111018002746",
+        "site": "noticiasmusica.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111018002747id_/https://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "http": {
+      "headers": {
+        "cache-control": "private,max-age=86400",
+        "content-length": "1194",
+        "date": "Tue, 18 Oct 2011 00:27:47 GMT",
+        "expires": "Wed, 19 Oct 2011 00:27:47 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111025093323id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "cache-control": "private,max-age=86400",
+        "content-length": "1194",
+        "date": "Tue, 25 Oct 2011 09:33:23 GMT",
+        "expires": "Wed, 26 Oct 2011 09:33:23 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    },
+    "path": "xpc.googleusercontent.com/20111025093323/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20111025003111",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120217045342id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20120217045342/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20120216234946",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20120219183700",
+        "site": "morethanluck.org",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120217045342id_/https://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "http": {
+      "headers": {
+        "cache-control": "private,max-age=86400",
+        "content-length": "1194",
+        "date": "Fri, 17 Feb 2012 04:53:42 GMT",
+        "expires": "Sat, 18 Feb 2012 04:53:42 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120627235155id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20120627235155/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20120629103156",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20120629103156",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120703095756id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "xpc.googleusercontent.com/20120703095756/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20120630221918",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20120630221918",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120724140442id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "xpc.googleusercontent.com/20120724140442/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20120730075757",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20120730075757",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120830143931id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20120830143931/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20120830044609",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20120830044609",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120831081540id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "xpc.googleusercontent.com/20120831081540/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20120830180011",
+        "site": "myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      },
+      {
+        "capture": "20120830180011",
+        "site": "www.myhealthlibrary.net",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130515164223id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "xpc.googleusercontent.com/20130515164223/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20130519004426",
+        "site": "ballbatstumpsandbails.com",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130526085210id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "xpc.googleusercontent.com/20130526085210/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20130530143402",
+        "site": "technologytodayandtomorrow.com",
+        "url": "http://www.gmodules.com/gadgets/ifr?url=http://www.google.com/ig/modules/youtube_igoogle/v2/youtube.xml&w=242&h=306&border=%23ffffff%7C3px%2C1px%20solid%20%23999999&synd=open&output=js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130610153735id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20130610153735/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20130603105040",
+        "site": "globalbaseballnews.com",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130610153735id_/https://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "http": {
+      "headers": {
+        "cache-control": "private,max-age=86400",
+        "content-length": "1194",
+        "date": "Mon, 10 Jun 2013 15:37:35 GMT",
+        "expires": "Tue, 11 Jun 2013 15:37:35 GMT",
+        "server": "GSE",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130626101613id_/http://xpc.googleusercontent.com/gadgets/xpc.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "original_url": "https://xpc.googleusercontent.com/gadgets/xpc.swf",
+    "path": "xpc.googleusercontent.com/20130626101613/gadgets/xpc.swf",
+    "used-by": [
+      {
+        "capture": "20130625195455",
+        "site": "techtopnews.com",
+        "url": "http://www.google.com/friendconnect/script/friendconnect.js"
+      }
+    ]
+  }
+}

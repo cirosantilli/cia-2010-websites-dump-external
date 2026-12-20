@@ -1,0 +1,583 @@
+{
+  "https://web.archive.org/web/20130629232001id_/http://l3.yimg.com/bt/api/res/1.2/I5OCudNqY3NnV0Q1.giVmA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/92858730-1-400x240_original.jpg": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130701005801id_/http://l3.yimg.com/bt/api/res/1.2/I5OCudNqY3NnV0Q1.giVmA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/92858730-1-400x240_original.jpg": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130806164333id_/http://l3.yimg.com/bt/api/res/1.2/kP7BociYH5XJ4I7wO52bBw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/rtrjnb6-1-1-400x240_original.jpg": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130806164333id_/http://l3.yimg.com/bt/api/res/1.2/v_o7fy5sVAvWsTS6GRHStw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/llooyds2-1-400x240_original.jpg": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130907152005id_/http://l3.yimg.com/bt/api/res/1.2/mLk8SW81CVQ57bKuxhol7Q--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/SG_AHTTP_OLINBUS_Wrapper_NewFeed_1/2013-08-06T105947Z_1_CDEE9750UJR00_RTROPTP_3_COGNIZANT-RESULTS_original.jpg": {
+    "path": "l3.yimg.com/20130907152005/bt/api/res/1.2/mLk8SW81CVQ57bKuxhol7Q--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http%3A/%00/globalfinance.zenfs.com/images/SG_AHTTP_OLINBUS_Wrapper_NewFeed_1/2013-08-06T105947Z_1_CDEE9750UJR00_RTROPTP_3_COGNIZANT-RESULTS_original.jpg",
+    "used-by": [
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131005034213id_/http://l3.yimg.com/bt/api/res/1.2/ZPxNrBhO3D87x0DXYNToBA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/f327c7ce794576203e0f6a706700e1bf.jpg": {
+    "path": "l3.yimg.com/20131005034213/bt/api/res/1.2/ZPxNrBhO3D87x0DXYNToBA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/f327c7ce794576203e0f6a706700e1bf.jpg",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131008111754id_/http://l3.yimg.com/bt/api/res/1.2/TmyRc0U2koj2TpWwyw3GHQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T232707Z_1_CBRE98P1RVM00_RTROPTP_2_BLACKBERRY-AGM.JPG": {
+    "path": "l3.yimg.com/20131008111754/bt/api/res/1.2/TmyRc0U2koj2TpWwyw3GHQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T232707Z_1_CBRE98P1RVM00_RTROPTP_2_BLACKBERRY-AGM.JPG",
+    "used-by": [
+      {
+        "capture": "20130927084953",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131010064920id_/http://l3.yimg.com/bt/api/res/1.2/Iuc8x_I_H1bsUHMX.xfIig--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/5fa716347b4880203e0f6a706700aa6c.jpg": {
+    "path": "l3.yimg.com/20131010064920/bt/api/res/1.2/Iuc8x_I_H1bsUHMX.xfIig--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/5fa716347b4880203e0f6a706700aa6c.jpg",
+    "used-by": [
+      {
+        "capture": "20130927090442",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/health.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131010103247id_/http://l3.yimg.com/bt/api/res/1.2/QQGpZEJA_REowDXnxi7sAA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/LiveScience.com/air-pollution-110224-02.jpg1348180509": {
+    "content_type": "image/jpeg",
+    "path": "l3.yimg.com/20131010103247/bt/api/res/1.2/QQGpZEJA_REowDXnxi7sAA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/LiveScience.com/air-pollution-110224-02.jpg1348180509",
+    "used-by": [
+      {
+        "capture": "20130927080910",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/weather.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131015072359id_/http://l3.yimg.com/bt/api/res/1.2/TIU4hPwAJEFhjy7d.FZ9nQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/gma/us.abcnews.go.com/gty_vaccine_rf_kb_130926_16x9_992.jpg": {
+    "path": "l3.yimg.com/20131015072359/bt/api/res/1.2/TIU4hPwAJEFhjy7d.FZ9nQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/gma/us.abcnews.go.com/gty_vaccine_rf_kb_130926_16x9_992.jpg",
+    "used-by": [
+      {
+        "capture": "20130927090442",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/health.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131112231555id_/http://l3.yimg.com/bt/api/res/1.2/Njon72zYaf_H9dBMHJCfow--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-10-25T145541Z_1_CBRE99O15H000_RTROPTP_2_EU-SUMMIT.JPG": {
+    "path": "l3.yimg.com/20131112231555/bt/api/res/1.2/Njon72zYaf_H9dBMHJCfow--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-10-25T145541Z_1_CBRE99O15H000_RTROPTP_2_EU-SUMMIT.JPG",
+    "used-by": [
+      {
+        "capture": "20131025150934",
+        "site": "newsandweathersource.com",
+        "url": "http://newsandweathersource.com/nw5.php"
+      },
+      {
+        "capture": "20131025150934",
+        "site": "www.newsandweathersource.com",
+        "url": "http://www.newsandweathersource.com/nw5.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131127085512id_/http://l3.yimg.com/bt/api/res/1.2/JM91ynStyyniuJVucrdH3w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/9295622-1-1-400x240_original.jpg": {
+    "path": "l3.yimg.com/20131127085512/bt/api/res/1.2/JM91ynStyyniuJVucrdH3w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http%3A/%00/globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/9295622-1-1-400x240_original.jpg",
+    "used-by": [
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131127085730id_/http://l3.yimg.com/bt/api/res/1.2/L8c8rlXBN_RTug695ngpUg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http://globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/166205165-1-400x240_original.jpg": {
+    "path": "l3.yimg.com/20131127085730/bt/api/res/1.2/L8c8rlXBN_RTug695ngpUg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTcwO3E9ODU7dz03MA--/http%3A/%00/globalfinance.zenfs.com/images/UK_AHTTP_SKYNEWS_LIVE_1/166205165-1-400x240_original.jpg",
+    "used-by": [
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210035837id_/http://l3.yimg.com/bt/api/res/1.2/CVI4cT06zUsmZxhe4LPPtw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/09c3ba1385175518380f6a706700e891.jpg": {
+    "path": "l3.yimg.com/20131210035837/bt/api/res/1.2/CVI4cT06zUsmZxhe4LPPtw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/09c3ba1385175518380f6a706700e891.jpg",
+    "used-by": [
+      {
+        "capture": "20130723031752",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/worldnews.php"
+      },
+      {
+        "capture": "20130723031752",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/worldnews.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210042830id_/http://l3.yimg.com/bt/api/res/1.2/nGNCZxvCXihhSFdMLZ4fag--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-07-23T023541Z_4_CBRE96L1OMO00_RTROPTP_2_BRITAIN-ROYAL-BABY.JPG": {
+    "path": "l3.yimg.com/20131210042830/bt/api/res/1.2/nGNCZxvCXihhSFdMLZ4fag--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-07-23T023541Z_4_CBRE96L1OMO00_RTROPTP_2_BRITAIN-ROYAL-BABY.JPG",
+    "used-by": [
+      {
+        "capture": "20130723031752",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/worldnews.php"
+      },
+      {
+        "capture": "20130723031752",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/worldnews.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131210051027id_/http://l3.yimg.com/bt/api/res/1.2/ry4qBTZzgqVRRbMbDsInKw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-07-22T211907Z_1_CBRE96L1N7X00_RTROPTP_2_EGYPT-PROTESTS-CLASHES.JPG": {
+    "path": "l3.yimg.com/20131210051027/bt/api/res/1.2/ry4qBTZzgqVRRbMbDsInKw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-07-22T211907Z_1_CBRE96L1N7X00_RTROPTP_2_EGYPT-PROTESTS-CLASHES.JPG",
+    "used-by": [
+      {
+        "capture": "20130723031752",
+        "site": "altworldnews.com",
+        "url": "http://altworldnews.com/worldnews.php"
+      },
+      {
+        "capture": "20130723031752",
+        "site": "altworldnews.com:80",
+        "url": "http://altworldnews.com/worldnews.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131223233442id_/http://l3.yimg.com/bt/api/res/1.2/K4XopKQLkbWA6qW.6h5KDQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/afp.com/05edd57db43ae9565bf49a5e9b462fd7cb9d44b2.jpg": {
+    "path": "l3.yimg.com/20131223233442/bt/api/res/1.2/K4XopKQLkbWA6qW.6h5KDQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/afp.com/05edd57db43ae9565bf49a5e9b462fd7cb9d44b2.jpg",
+    "used-by": [
+      {
+        "capture": "20130927080910",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/weather.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224015453id_/http://l3.yimg.com/bt/api/res/1.2/n5Bs_dGTeHbz7JTz0.U1jA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/51d1c2907ac27d203e0f6a7067007904.jpg": {
+    "path": "l3.yimg.com/20131224015453/bt/api/res/1.2/n5Bs_dGTeHbz7JTz0.U1jA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/51d1c2907ac27d203e0f6a7067007904.jpg",
+    "used-by": [
+      {
+        "capture": "20130927085807",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224015921id_/http://l3.yimg.com/bt/api/res/1.2/xVyofCMss769wN_rWK9YnQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3B4b2ZmPTUwO3B5b2ZmPTA7cT04NTt3PTEzMA--/http://media.zenfs.com/en_us/News/ap_webfeeds/20297b367cc686203e0f6a70670077cf.jpg": {
+    "path": "l3.yimg.com/20131224015921/bt/api/res/1.2/xVyofCMss769wN_rWK9YnQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3B4b2ZmPTUwO3B5b2ZmPTA7cT04NTt3PTEzMA--/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/20297b367cc686203e0f6a70670077cf.jpg",
+    "used-by": [
+      {
+        "capture": "20130927072621",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/northamerica.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224020412id_/http://l3.yimg.com/bt/api/res/1.2/CmtOgwrFTu7Vx7hQ67fpUQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/7c3a9fc97c3584203e0f6a706700f2c8.jpg": {
+    "path": "l3.yimg.com/20131224020412/bt/api/res/1.2/CmtOgwrFTu7Vx7hQ67fpUQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/7c3a9fc97c3584203e0f6a706700f2c8.jpg",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224021058id_/http://l3.yimg.com/bt/api/res/1.2/r9nYoD7YjYmj3VUgqXTF4A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/0759a4e096bf88203e0f6a706700b572.jpg": {
+    "path": "l3.yimg.com/20131224021058/bt/api/res/1.2/r9nYoD7YjYmj3VUgqXTF4A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/0759a4e096bf88203e0f6a706700b572.jpg",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224021628id_/http://l3.yimg.com/bt/api/res/1.2/Ld19xOz34Uw3ZnpuwsSZ6Q--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Engadget/evernote-products.jpg": {
+    "path": "l3.yimg.com/20131224021628/bt/api/res/1.2/Ld19xOz34Uw3ZnpuwsSZ6Q--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Engadget/evernote-products.jpg",
+    "used-by": [
+      {
+        "capture": "20130927084953",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224022400id_/http://l3.yimg.com/bt/api/res/1.2/VfYlChOUXcgdV6hEkRVxpg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-27T011844Z_1_CBRE98Q03NL00_RTROPTP_2_USA-MILITARY-NAVYYARD.JPG": {
+    "path": "l3.yimg.com/20131224022400/bt/api/res/1.2/VfYlChOUXcgdV6hEkRVxpg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-27T011844Z_1_CBRE98Q03NL00_RTROPTP_2_USA-MILITARY-NAVYYARD.JPG",
+    "used-by": [
+      {
+        "capture": "20130927072621",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/northamerica.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224024156id_/http://l3.yimg.com/bt/api/res/1.2/VXnebdeUPKUWTQnWN5CaeQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T191051Z_3_CBRE98P19D600_RTROPTP_2_USA-HEALTHCARE-OUTREACH.JPG": {
+    "path": "l3.yimg.com/20131224024156/bt/api/res/1.2/VXnebdeUPKUWTQnWN5CaeQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T191051Z_3_CBRE98P19D600_RTROPTP_2_USA-HEALTHCARE-OUTREACH.JPG",
+    "used-by": [
+      {
+        "capture": "20130927072621",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/northamerica.php"
+      },
+      {
+        "capture": "20130927082622",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/politics.php"
+      },
+      {
+        "capture": "20130927090442",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/health.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224024315id_/http://l3.yimg.com/bt/api/res/1.2/78OtRjTDBwmYFWPt7Gis.w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/The%20Verge/Screen_Shot_2013-09-26_at_4.03.06_PM_large.png": {
+    "content_type": "image/jpeg",
+    "path": "l3.yimg.com/20131224024315/bt/api/res/1.2/78OtRjTDBwmYFWPt7Gis.w--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/The%20Verge/Screen_Shot_2013-09-26_at_4.03.06_PM_large.png",
+    "used-by": [
+      {
+        "capture": "20130927084953",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224030101id_/http://l3.yimg.com/bt/api/res/1.2/rWZXtSI2y2GLL1gS6hkBVA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T225659Z_1_CBRE98P1RR600_RTROPTP_2_USA.JPG": {
+    "path": "l3.yimg.com/20131224030101/bt/api/res/1.2/rWZXtSI2y2GLL1gS6hkBVA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T225659Z_1_CBRE98P1RR600_RTROPTP_2_USA.JPG",
+    "used-by": [
+      {
+        "capture": "20130927082622",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/politics.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224030238id_/http://l3.yimg.com/bt/api/res/1.2/4CGOg1ttmRV6J_PUmVRS0A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/The%20Verge/microsoftceosteveballmer_large.jpg": {
+    "path": "l3.yimg.com/20131224030238/bt/api/res/1.2/4CGOg1ttmRV6J_PUmVRS0A--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/The%20Verge/microsoftceosteveballmer_large.jpg",
+    "used-by": [
+      {
+        "capture": "20130927084953",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224030542id_/http://l3.yimg.com/bt/api/res/1.2/58IguZmFyiHLA3BvKR7ylg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T223828Z_1_CBRE98P1QWQ00_RTROPTP_2_MCDONALDS.JPG": {
+    "path": "l3.yimg.com/20131224030542/bt/api/res/1.2/58IguZmFyiHLA3BvKR7ylg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T223828Z_1_CBRE98P1QWQ00_RTROPTP_2_MCDONALDS.JPG",
+    "used-by": [
+      {
+        "capture": "20130927090442",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/health.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224030927id_/http://l3.yimg.com/bt/api/res/1.2/tLrTNVuDyUSrk_JPGO82tw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/SPACE.com/Source_of_Space_Weather,_Northern-f950e3e41cfe1d4aac419d57389d2ca8": {
+    "content_type": "image/jpeg",
+    "path": "l3.yimg.com/20131224030927/bt/api/res/1.2/tLrTNVuDyUSrk_JPGO82tw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/SPACE.com/Source_of_Space_Weather,_Northern-f950e3e41cfe1d4aac419d57389d2ca8",
+    "used-by": [
+      {
+        "capture": "20130927080910",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/weather.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224032805id_/http://l3.yimg.com/bt/api/res/1.2/dv_1tIRvg8AuZ_lFOZZzZg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/d8a77d317b457f203e0f6a7067009242.jpg": {
+    "path": "l3.yimg.com/20131224032805/bt/api/res/1.2/dv_1tIRvg8AuZ_lFOZZzZg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/d8a77d317b457f203e0f6a7067009242.jpg",
+    "used-by": [
+      {
+        "capture": "20130927082622",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/politics.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224033510id_/http://l3.yimg.com/bt/api/res/1.2/nrFvtoQVP6RXXkwmHqAE8g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/LiveScience.com/Wildfire-grass.jpg1380218560": {
+    "content_type": "image/jpeg",
+    "path": "l3.yimg.com/20131224033510/bt/api/res/1.2/nrFvtoQVP6RXXkwmHqAE8g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/LiveScience.com/Wildfire-grass.jpg1380218560",
+    "used-by": [
+      {
+        "capture": "20130927080910",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/weather.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224035211id_/http://l3.yimg.com/bt/api/res/1.2/wrI5C5yZwRZ9bdyBM3vogw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/05f0d52997ef8d203e0f6a706700c294.jpg": {
+    "path": "l3.yimg.com/20131224035211/bt/api/res/1.2/wrI5C5yZwRZ9bdyBM3vogw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/05f0d52997ef8d203e0f6a706700c294.jpg",
+    "used-by": [
+      {
+        "capture": "20130927072621",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/northamerica.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224040304id_/http://l3.yimg.com/bt/api/res/1.2/Xns7ahLfCRg3G7Z99z9cxg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/afp.com/9fe585553fcd2e511a0a392a8fd5503b744da3b1.jpg": {
+    "path": "l3.yimg.com/20131224040304/bt/api/res/1.2/Xns7ahLfCRg3G7Z99z9cxg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/afp.com/9fe585553fcd2e511a0a392a8fd5503b744da3b1.jpg",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224041004id_/http://l3.yimg.com/bt/api/res/1.2/rQkZWDtWtPudcrNsN7Cx.Q--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-27T072036Z_1_CBRE98Q0KEH00_RTROPTP_2_CNEWS-US-CHINA-CORRUPTION.JPG": {
+    "path": "l3.yimg.com/20131224041004/bt/api/res/1.2/rQkZWDtWtPudcrNsN7Cx.Q--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-27T072036Z_1_CBRE98Q0KEH00_RTROPTP_2_CNEWS-US-CHINA-CORRUPTION.JPG",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224041321id_/http://l3.yimg.com/bt/api/res/1.2/5CA35bLUZppbI2.LD97pLA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-27T035332Z_1_CBRE98Q0ATC00_RTROPTP_2_UN-ASSEMBLY.JPG": {
+    "path": "l3.yimg.com/20131224041321/bt/api/res/1.2/5CA35bLUZppbI2.LD97pLA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-27T035332Z_1_CBRE98Q0ATC00_RTROPTP_2_UN-ASSEMBLY.JPG",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224042740id_/http://l3.yimg.com/bt/api/res/1.2/Z7tZDt2LECz8wbGEoIzDWg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3B4b2ZmPTUwO3B5b2ZmPTA7cT04NTt3PTEzMA--/http://media.zenfs.com/en_us/News/afp.com/4a76791de4e6cc01d03e8766be332cfaab68ff1d.jpg": {
+    "path": "l3.yimg.com/20131224042740/bt/api/res/1.2/Z7tZDt2LECz8wbGEoIzDWg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3B4b2ZmPTUwO3B5b2ZmPTA7cT04NTt3PTEzMA--/http%3A/%00/media.zenfs.com/en_us/News/afp.com/4a76791de4e6cc01d03e8766be332cfaab68ff1d.jpg",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224043502id_/http://l3.yimg.com/bt/api/res/1.2/ci63_w29gH1qqw4gEryCvw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://l.yimg.com/os/publish-images/news/2013-09-24/32faee13-8d69-4789-99d8-0785134dc16e_h_51012551.jpg": {
+    "path": "l3.yimg.com/20131224043502/bt/api/res/1.2/ci63_w29gH1qqw4gEryCvw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/l.yimg.com/os/publish-images/news/2013-09-24/32faee13-8d69-4789-99d8-0785134dc16e_h_51012551.jpg",
+    "used-by": [
+      {
+        "capture": "20130927082622",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/politics.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224044814id_/http://l3.yimg.com/bt/api/res/1.2/tZcFr7QEZAUVR6qnQkXJWA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/c389c0ca5c9d69203e0f6a706700eef1.jpg": {
+    "path": "l3.yimg.com/20131224044814/bt/api/res/1.2/tZcFr7QEZAUVR6qnQkXJWA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/c389c0ca5c9d69203e0f6a706700eef1.jpg",
+    "used-by": [
+      {
+        "capture": "20130927085807",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224045029id_/http://l3.yimg.com/bt/api/res/1.2/EI5xl32.2TI2dG5hwJJ9PA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/gma/us.abcnews.go.com/GTY_hillary_clinton_cgi_jtm_130925_16x9_992.jpg": {
+    "path": "l3.yimg.com/20131224045029/bt/api/res/1.2/EI5xl32.2TI2dG5hwJJ9PA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/gma/us.abcnews.go.com/GTY_hillary_clinton_cgi_jtm_130925_16x9_992.jpg",
+    "used-by": [
+      {
+        "capture": "20130927082622",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/politics.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224045258id_/http://l3.yimg.com/bt/api/res/1.2/gpY5Tc.0QtGIlfD0gs1vQQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-24T024508Z_1_CBRE98N07NL00_RTROPTP_2_SINGAPORE-CASINOS.JPG": {
+    "path": "l3.yimg.com/20131224045258/bt/api/res/1.2/gpY5Tc.0QtGIlfD0gs1vQQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-24T024508Z_1_CBRE98N07NL00_RTROPTP_2_SINGAPORE-CASINOS.JPG",
+    "used-by": [
+      {
+        "capture": "20130927085807",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224050009id_/http://l3.yimg.com/bt/api/res/1.2/.PnMByTg7J2v68edu9GePA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/The%20Verge/theverge3_1020_large.jpg": {
+    "path": "l3.yimg.com/20131224050009/bt/api/res/1.2/.PnMByTg7J2v68edu9GePA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/The%20Verge/theverge3_1020_large.jpg",
+    "used-by": [
+      {
+        "capture": "20130927084953",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224050127id_/http://l3.yimg.com/bt/api/res/1.2/YStcpWBeZ6obLByG1bTl_g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/US-AFPRelax/shutterstock_13.f49ba142935.original.jpg": {
+    "path": "l3.yimg.com/20131224050127/bt/api/res/1.2/YStcpWBeZ6obLByG1bTl_g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/US-AFPRelax/shutterstock_13.f49ba142935.original.jpg",
+    "used-by": [
+      {
+        "capture": "20130927085807",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224050420id_/http://l3.yimg.com/bt/api/res/1.2/enamOAi.Jwzvzaz0fuxUwg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_US/News/The%20Verge/Clipboard02_large.png": {
+    "content_type": "image/jpeg",
+    "path": "l3.yimg.com/20131224050420/bt/api/res/1.2/enamOAi.Jwzvzaz0fuxUwg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_US/News/The%20Verge/Clipboard02_large.png",
+    "used-by": [
+      {
+        "capture": "20130927084953",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/tech.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224050604id_/http://l3.yimg.com/bt/api/res/1.2/HyRDd9pSS1ZP3kj15HOSJw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-26T204610Z_1_CBRE98P1LPD00_RTROPTP_2_CBUSINESS-US-ECONOMY-DEBT.JPG": {
+    "path": "l3.yimg.com/20131224050604/bt/api/res/1.2/HyRDd9pSS1ZP3kj15HOSJw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-26T204610Z_1_CBRE98P1LPD00_RTROPTP_2_CBUSINESS-US-ECONOMY-DEBT.JPG",
+    "used-by": [
+      {
+        "capture": "20130927090442",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/health.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224051049id_/http://l3.yimg.com/bt/api/res/1.2/PYl1NJddl4RNaj2mKnx3QA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-09-23T141204Z_1_CBRE98M13G900_RTROPTP_2_HONGKONG.JPG": {
+    "path": "l3.yimg.com/20131224051049/bt/api/res/1.2/PYl1NJddl4RNaj2mKnx3QA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-09-23T141204Z_1_CBRE98M13G900_RTROPTP_2_HONGKONG.JPG",
+    "used-by": [
+      {
+        "capture": "20130927085807",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224052719id_/http://l3.yimg.com/bt/api/res/1.2/D1wo_JwBPMPWqG5aSDoBWw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/ee1d0b27ff151d1f3e0f6a706700ff18.jpg": {
+    "path": "l3.yimg.com/20131224052719/bt/api/res/1.2/D1wo_JwBPMPWqG5aSDoBWw--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/ee1d0b27ff151d1f3e0f6a706700ff18.jpg",
+    "used-by": [
+      {
+        "capture": "20130927085807",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/travel.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224055119id_/http://l3.yimg.com/bt/api/res/1.2/zyWsP6K3HVADinJoMJFbgg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/ap_webfeeds/7a1307157c3984203e0f6a7067009911.jpg": {
+    "path": "l3.yimg.com/20131224055119/bt/api/res/1.2/zyWsP6K3HVADinJoMJFbgg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/ap_webfeeds/7a1307157c3984203e0f6a7067009911.jpg",
+    "used-by": [
+      {
+        "capture": "20130927072621",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/northamerica.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131224065251id_/http://l3.yimg.com/bt/api/res/1.2/zd1Gob8UY5xpqNiZepn6sA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http://media.zenfs.com/en_us/News/afp.com/55432519de3497493afb5d6aaa6d2e351cd50990.jpg": {
+    "path": "l3.yimg.com/20131224065251/bt/api/res/1.2/zd1Gob8UY5xpqNiZepn6sA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9ODU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/afp.com/55432519de3497493afb5d6aaa6d2e351cd50990.jpg",
+    "used-by": [
+      {
+        "capture": "20130927075154",
+        "site": "globalnewsbulletin.com",
+        "url": "http://globalnewsbulletin.com/home.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227162008id_/http://l3.yimg.com/bt/api/res/1.2/tKx1cXuG16s3LiDEhTxdsA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/afp.com/7e850bf28d556d8d39e0f3ec57eb9fdf72a213bf.jpg": {
+    "path": "l3.yimg.com/20131227162008/bt/api/res/1.2/tKx1cXuG16s3LiDEhTxdsA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/afp.com/7e850bf28d556d8d39e0f3ec57eb9fdf72a213bf.jpg",
+    "used-by": [
+      {
+        "capture": "20131025150934",
+        "site": "newsandweathersource.com",
+        "url": "http://newsandweathersource.com/nw5.php"
+      },
+      {
+        "capture": "20131025150934",
+        "site": "www.newsandweathersource.com",
+        "url": "http://www.newsandweathersource.com/nw5.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227162010id_/http://l3.yimg.com/bt/api/res/1.2/UApkSR8F.KwK4KbAB7cgmg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/afp.com/83034adaa3982ca8aed5370f5b2933cbb53c00df.jpg": {
+    "path": "l3.yimg.com/20131227162010/bt/api/res/1.2/UApkSR8F.KwK4KbAB7cgmg--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/afp.com/83034adaa3982ca8aed5370f5b2933cbb53c00df.jpg",
+    "used-by": [
+      {
+        "capture": "20131025150934",
+        "site": "newsandweathersource.com",
+        "url": "http://newsandweathersource.com/nw5.php"
+      },
+      {
+        "capture": "20131025150934",
+        "site": "www.newsandweathersource.com",
+        "url": "http://www.newsandweathersource.com/nw5.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227162902id_/http://l3.yimg.com/bt/api/res/1.2/2OzAC6WRHdEfSF1od1MQaA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/afp.com/e51818aa2fe341867e8984b6ee9dcbe5e2a74878.jpg": {
+    "path": "l3.yimg.com/20131227162902/bt/api/res/1.2/2OzAC6WRHdEfSF1od1MQaA--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/afp.com/e51818aa2fe341867e8984b6ee9dcbe5e2a74878.jpg",
+    "used-by": [
+      {
+        "capture": "20131025150934",
+        "site": "newsandweathersource.com",
+        "url": "http://newsandweathersource.com/nw5.php"
+      },
+      {
+        "capture": "20131025150934",
+        "site": "www.newsandweathersource.com",
+        "url": "http://www.newsandweathersource.com/nw5.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227163100id_/http://l3.yimg.com/bt/api/res/1.2/dRaunA6ajkq2NRr2tI1K0g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-10-23T220006Z_1_CBRE99M1P4F00_RTROPTP_2_CNEWS-US-IRAN-US-KERRY.JPG": {
+    "path": "l3.yimg.com/20131227163100/bt/api/res/1.2/dRaunA6ajkq2NRr2tI1K0g--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-10-23T220006Z_1_CBRE99M1P4F00_RTROPTP_2_CNEWS-US-IRAN-US-KERRY.JPG",
+    "used-by": [
+      {
+        "capture": "20131025150934",
+        "site": "newsandweathersource.com",
+        "url": "http://newsandweathersource.com/nw5.php"
+      },
+      {
+        "capture": "20131025150934",
+        "site": "www.newsandweathersource.com",
+        "url": "http://www.newsandweathersource.com/nw5.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131227163612id_/http://l3.yimg.com/bt/api/res/1.2/CyPzniRB0lzdhzNeCwQ3mQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http://media.zenfs.com/en_us/News/Reuters/2013-10-24T134723Z_1_CBRE99N12B200_RTROPTP_2_PALESTINIANS-ISRAEL.JPG": {
+    "path": "l3.yimg.com/20131227163612/bt/api/res/1.2/CyPzniRB0lzdhzNeCwQ3mQ--/YXBwaWQ9eW5ld3M7Zmk9ZmlsbDtoPTg2O3E9NzU7dz0xMzA-/http%3A/%00/media.zenfs.com/en_us/News/Reuters/2013-10-24T134723Z_1_CBRE99N12B200_RTROPTP_2_PALESTINIANS-ISRAEL.JPG",
+    "used-by": [
+      {
+        "capture": "20131025150934",
+        "site": "newsandweathersource.com",
+        "url": "http://newsandweathersource.com/nw5.php"
+      },
+      {
+        "capture": "20131025150934",
+        "site": "www.newsandweathersource.com",
+        "url": "http://www.newsandweathersource.com/nw5.php"
+      }
+    ]
+  }
+}

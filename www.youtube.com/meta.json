@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20101224080722id_/http://www.youtube.com/v/EEhF-7suDsM&hl=en&fs=1": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "www.youtube.com/20101224080722/v/EEhF-7suDsM&hl=en&fs=1",
+    "used-by": [
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      },
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208125931id_/http://www.youtube.com/v/EEhF-7suDsM&hl=en&fs=1": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "content-length": "1075",
+        "date": "Tue, 08 Feb 2011 12:59:31 GMT",
+        "expires": "Tue, 27 Apr 1971 19:44:06 EST",
+        "server": "Apache",
+        "set-cookie": "VISITOR_INFO1_LIVE=OnjSXig6IYo; path=/; domain=.youtube.com; expires=Thu, 06-Oct-2011 12:59:31 GMT, VISITOR_INFO1_LIVE=OnjSXig6IYo; path=/; domain=.youtube.com; expires=Thu, 06-Oct-2011 12:59:31 GMT",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    "path": "www.youtube.com/20110208125931/v/EEhF-7suDsM&hl=en&fs=1",
+    "used-by": [
+      {
+        "capture": "20110207154820",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208125934id_/http://www.youtube.com/v/BOsmat5ksXY&hl=en&fs=1": {
+    "content_type": "application/x-shockwave-flash",
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "content-length": "1089",
+        "date": "Tue, 08 Feb 2011 12:59:34 GMT",
+        "expires": "Tue, 27 Apr 1971 19:44:06 EST",
+        "server": "Apache",
+        "set-cookie": "VISITOR_INFO1_LIVE=1ZSN_zRsDPM; path=/; domain=.youtube.com; expires=Thu, 06-Oct-2011 12:59:34 GMT, VISITOR_INFO1_LIVE=1ZSN_zRsDPM; path=/; domain=.youtube.com; expires=Thu, 06-Oct-2011 12:59:34 GMT",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    "path": "www.youtube.com/20110208125934/v/BOsmat5ksXY&hl=en&fs=1",
+    "used-by": [
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      },
+      {
+        "capture": "20101028135047",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/index.html"
+      },
+      {
+        "capture": "20110207154820",
+        "site": "classicalmusicboxonline.com",
+        "url": "http://classicalmusicboxonline.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120925000306id_/http://www.youtube.com/embed/yYndWfbbDlE?fs=1&feature=oembed": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20130529113103id_/http://www.youtube.com/v/XyFbA7-JgGw&rel=0&color1=0xd6d6d6&color2=0xf0f0f0": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "content-length": "0",
+        "date": "Wed, 29 May 2013 11:31:03 GMT",
+        "expires": "Tue, 27 Apr 1971 19:44:06 EST",
+        "p3p": "CP=\"This is not a P3P policy! See http://support.google.com/accounts/bin/answer.py?answer=151657&hl=en-US for more info.\"",
+        "server": "Apache",
+        "set-cookie": "VISITOR_INFO1_LIVE=N7mDnPpc6r0; path=/; domain=.youtube.com; expires=Mon, 27-Jan-2014 23:24:03 GMT, YSC=yKQ2Zo0CesY; path=/; domain=.youtube.com; httponly, VISITOR_INFO1_LIVE=N7mDnPpc6r0; path=/; domain=.youtube.com; expires=Mon, 27-Jan-2014 23:24:03 GMT, use_hitbox=d5c5516c3379125f43aa0d495d100d6ddAEAAAAw; path=/; domain=.youtube.com",
+        "vary": "Accept-Encoding",
+        "x-content-type-options": "nosniff"
+      },
+      "status": 303
+    }
+  }
+}

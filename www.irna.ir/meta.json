@@ -1,0 +1,45 @@
+{
+  "https://web.archive.org/web/20110203020042id_/http://www.irna.ir/Images/BlueDot.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "175",
+        "date": "Thu, 03 Feb 2011 02:00:41 GMT",
+        "etag": "\"4cd3b32ea1dfca1:0\"",
+        "last-modified": "Mon, 19 Apr 2010 09:17:49 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.irna.ir/20110203020042/Images/BlueDot.gif",
+    "used-by": [
+      {
+        "capture": "20110129042055",
+        "site": "medicalupdatesandinfo.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.irshafa.ir%2Frss.aspx&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111016010627id_/http://www.irna.ir/Images/printer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "661",
+        "date": "Sun, 16 Oct 2011 01:06:20 GMT",
+        "etag": "\"01573c4a7bbcb1:0\"",
+        "last-modified": "Mon, 24 Jan 2011 09:19:14 GMT",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.irna.ir/20111016010627/Images/printer.jpg",
+    "used-by": [
+      {
+        "capture": "20110129042055",
+        "site": "medicalupdatesandinfo.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.irshafa.ir%2Frss.aspx&chan=y&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

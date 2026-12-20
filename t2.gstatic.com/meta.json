@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20131207144231id_/http://t2.gstatic.com/images?q=tbn:ANd9GcQ_DxdU7tDdq7UEuefJSZJob6_ItprVvc5iQNBZNoxusR4qMts0R_j9KmA": {
+    "content_type": "image/jpeg",
+    "path": "t2.gstatic.com/20131207144231/images%3Fq=tbn%3AANd9GcQ_DxdU7tDdq7UEuefJSZJob6_ItprVvc5iQNBZNoxusR4qMts0R_j9KmA",
+    "used-by": [
+      {
+        "capture": "20130625222351",
+        "site": "sportsnewstodayar.com",
+        "url": "http://sportsnewstodayar.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131207151540id_/http://t2.gstatic.com/images?q=tbn:ANd9GcR9rL3ZVxe5Pvn3n4n_A-RKJMZoE5MC-M2wzUonFWvpjo_HvfmS7ZCWNm0": {
+    "content_type": "image/jpeg",
+    "path": "t2.gstatic.com/20131207151540/images%3Fq=tbn%3AANd9GcR9rL3ZVxe5Pvn3n4n_A-RKJMZoE5MC-M2wzUonFWvpjo_HvfmS7ZCWNm0",
+    "used-by": [
+      {
+        "capture": "20130625222351",
+        "site": "sportsnewstodayar.com",
+        "url": "http://sportsnewstodayar.com/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1556 @@
+{
+  "https://web.archive.org/web/20160120105842id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/03/03/110303180133_kian_tyre_226x170_ugc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "close",
+        "content-length": "17195",
+        "date": "Wed, 20 Jan 2016 10:58:43 GMT",
+        "etag": "\"5f8302039a3b358aaa8fe826bbf4bca0\"",
+        "expires": "Sat, 23 Jan 2016 10:58:43 GMT",
+        "last-modified": "Thu, 07 Aug 2014 16:24:45 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "igl1fOaxzgPx3Jl8MgeAz7ySCLL6jjj1xedRVDk0vswvoiHbNsLnnHFcGgytb6CBteJ1BwMxc6U=",
+        "x-amz-request-id": "5091217F66D4D6AF"
+      }
+    }
+  },
+  "https://web.archive.org/web/20160120105842id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/03/03/110303180133_kian_tyre_226x170_ugc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/03/03/110303180133_kian_tyre_226x170_ugc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20160120105842/worldservice/live/assets/images/2011/03/03/110303180133_kian_tyre_226x170_ugc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110304230210",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160120175117id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/07/110207225930_fadayee_savak_logos_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "close",
+        "content-length": "18977",
+        "date": "Wed, 20 Jan 2016 17:51:18 GMT",
+        "etag": "\"14056b91553b8e007324e35b4c14aa48\"",
+        "expires": "Sat, 23 Jan 2016 17:51:18 GMT",
+        "last-modified": "Thu, 07 Aug 2014 16:14:18 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "2j0QRSim/FimArRZFLGy+jUy9p95aJJ634MUoS9avHGY0eMx8/q2ggb4Tojkqbia7VZzMkFwu3E=",
+        "x-amz-request-id": "19F3E9B54D21EB64"
+      }
+    }
+  },
+  "https://web.archive.org/web/20160120175117id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/07/110207225930_fadayee_savak_logos_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/07/110207225930_fadayee_savak_logos_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20160120175117/worldservice/live/assets/images/2011/02/07/110207225930_fadayee_savak_logos_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110304230210",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160124002817id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/24/110224153947_khadafi_226x170_unknown_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "close",
+        "content-length": "12274",
+        "date": "Sun, 24 Jan 2016 00:28:17 GMT",
+        "etag": "\"9fce6230ee0b088377b5646a0c8b3e1e\"",
+        "expires": "Wed, 27 Jan 2016 00:28:17 GMT",
+        "last-modified": "Mon, 11 Aug 2014 12:41:45 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "oYUFZrQlV6Lwqf7Q6y40CJYnQONBt+u/FtMQyrxw11hqTfxEqQHcb7RuWjXpxlL55dDVcQXgtDo=",
+        "x-amz-request-id": "8028B1BD94F716E1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20160124002817id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/24/110224153947_khadafi_226x170_unknown_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/24/110224153947_khadafi_226x170_unknown_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20160124002817/worldservice/live/assets/images/2011/02/24/110224153947_khadafi_226x170_unknown_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110304230210",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160429030727id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/03/18/100318152859_larose_226x170_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259188",
+        "connection": "close",
+        "content-length": "14148",
+        "date": "Fri, 29 Apr 2016 03:07:28 GMT",
+        "etag": "\"d17b2b3e3fef6c54e25c55abcae0b15a\"",
+        "expires": "Mon, 02 May 2016 03:07:16 GMT",
+        "last-modified": "Wed, 13 Aug 2014 10:22:03 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "/3IIhuIR5qQloMdhgzP9vwHsQWbmKGnI4iT70fvyYN3CIk85Hyd5ZMU9zEH0mxcwiehOrrn5eHI=",
+        "x-amz-request-id": "8FEE6C888307812E"
+      }
+    }
+  },
+  "https://web.archive.org/web/20160429030727id_/http://www.bbc.co.uk/worldservice/assets/images/2010/03/18/100318152859_larose_226x170_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/03/18/100318152859_larose_226x170_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20160429030727/worldservice/live/assets/images/2010/03/18/100318152859_larose_226x170_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203011638",
+        "site": "iran-newslink-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20161123145749id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/11/26/101126152739_stalin.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "close",
+        "content-length": "11247",
+        "date": "Wed, 23 Nov 2016 14:57:50 GMT",
+        "etag": "\"7a495175a3030d1e373988d99c724c90\"",
+        "last-modified": "Mon, 11 Aug 2014 12:00:17 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "I++bFNvgdMUnyHb4pSA/jZJO+rvltd7GK1ZiK9LkdlaRdEzQhiXuGwf6E+fBr6YKvhUzwgzbkJk=",
+        "x-amz-request-id": "06601A30EF1FF72E"
+      }
+    }
+  },
+  "https://web.archive.org/web/20161123145749id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2010/11/26/101126152739_stalin.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/11/26/101126152739_stalin.jpg",
+    "path": "a.files.bbci.co.uk/20161123145749/worldservice/live/assets/images/2010/11/26/101126152739_stalin.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20171012094459id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/03/02/110302131109_gaddafi_speech_226x170_reuters.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "close",
+        "content-length": "17122",
+        "date": "Thu, 12 Oct 2017 09:45:00 GMT",
+        "etag": "\"218b66b2b000d1e056938ef70575a69d\"",
+        "last-modified": "Tue, 12 Aug 2014 11:00:20 GMT",
+        "server": "AmazonS3",
+        "x-amz-id-2": "B5bH5WIFzVvt346k5Ps35cZSVvQGq8wy4ypNBb45wxJhZ3cF/WIGnXbGaRq08DD77wPh2vvu3UY=",
+        "x-amz-request-id": "37AE7D7C78865DF4"
+      }
+    }
+  },
+  "https://web.archive.org/web/20171012094459id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/03/02/110302131109_gaddafi_speech_226x170_reuters.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/03/02/110302131109_gaddafi_speech_226x170_reuters.jpg",
+    "path": "a.files.bbci.co.uk/20171012094459/worldservice/live/assets/images/2011/03/02/110302131109_gaddafi_speech_226x170_reuters.jpg",
+    "used-by": [
+      {
+        "capture": "20110304230210",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210125204601id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/03/02/110302181054_sp_brega_ap_106i.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "4081",
+        "date": "Mon, 25 Jan 2021 20:46:02 GMT",
+        "etag": "\"345a76e7e355c9e79591efa356a31ae9\"",
+        "last-modified": "Tue, 05 Aug 2014 18:49:43 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[ {\"url\":\"https://europe-west1-bbc-otg-traf-mgr-bq-prod-4591.cloudfunctions.net/report-endpoint\",\"priority\":1} ],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "FhN3TRCMv1FfTDQ+P09Ig3etpYgbw+v00CiccosrDXLFpIw7A9xnZkUWdFLVaAl9zk6rUMzObg4=",
+        "x-amz-request-id": "1B01F02E3FC5E175"
+      }
+    }
+  },
+  "https://web.archive.org/web/20210125204601id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/03/02/110302181054_sp_brega_ap_106i.jpg": {
+    "http": {
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "0",
+        "date": "Mon, 25 Jan 2021 20:46:01 GMT"
+      },
+      "status": 301
+    },
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/03/02/110302181054_sp_brega_ap_106i.jpg",
+    "path": "a.files.bbci.co.uk/20210125204601/worldservice/live/assets/images/2011/03/02/110302181054_sp_brega_ap_106i.jpg",
+    "used-by": [
+      {
+        "capture": "20110304230210",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210410193241id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/21/110121044304__226x170.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "39813",
+        "date": "Sat, 10 Apr 2021 19:32:42 GMT",
+        "etag": "\"57edbbab970272639e91fe977c4a6e1d\"",
+        "last-modified": "Thu, 31 Jul 2014 14:56:01 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[ {\"url\":\"https://europe-west1-bbc-otg-traf-mgr-bq-prod-4591.cloudfunctions.net/report-endpoint\",\"priority\":1} ],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "w7CI4EX0RATVtCmwDP2q5LXR3+/VzU0U0ssH8xMU/cX++362n93y0K7JNIp7ykK8kZA911P+Wgc=",
+        "x-amz-request-id": "FD0XHRYZ839QD6BN"
+      }
+    }
+  },
+  "https://web.archive.org/web/20210410193241id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/21/110121044304__226x170.jpg": {
+    "http": {
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "0",
+        "date": "Sat, 10 Apr 2021 19:32:41 GMT"
+      },
+      "status": 301
+    },
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/21/110121044304__226x170.jpg",
+    "path": "a.files.bbci.co.uk/20210410193241/worldservice/live/assets/images/2011/01/21/110121044304__226x170.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220408202406id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2009/10/15/091015165950_pakistan.jpg_body.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "682",
+        "date": "Fri, 08 Apr 2022 20:24:06 GMT",
+        "expires": "Fri, 08 Apr 2022 20:24:06 GMT",
+        "pragma": "no-cache"
+      },
+      "status": 410
+    }
+  },
+  "https://web.archive.org/web/20220408202407id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/03/03/100303220027_navidkhanjani_226x170_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "695",
+        "date": "Fri, 08 Apr 2022 20:24:07 GMT",
+        "expires": "Fri, 08 Apr 2022 20:24:07 GMT",
+        "pragma": "no-cache"
+      },
+      "status": 410
+    }
+  },
+  "https://web.archive.org/web/20220408204456id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2009/05/14/090514032528_us_treasury_226.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "679",
+        "date": "Fri, 08 Apr 2022 20:44:56 GMT",
+        "expires": "Fri, 08 Apr 2022 20:44:56 GMT",
+        "pragma": "no-cache"
+      },
+      "status": 410
+    }
+  },
+  "https://web.archive.org/web/20220517000651id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2009/07/16/090716130017_erdogan_226i.jpg": {
+    "http": {
+      "headers": {
+        "cache-control": "max-age=0, no-cache, no-store",
+        "connection": "keep-alive",
+        "content-length": "677",
+        "date": "Tue, 17 May 2022 00:06:51 GMT",
+        "expires": "Tue, 17 May 2022 00:06:51 GMT",
+        "pragma": "no-cache"
+      },
+      "status": 410
+    }
+  },
+  "https://web.archive.org/web/20230611085925id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/04/110204090157_sherry_rahman_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "15399",
+        "date": "Sun, 11 Jun 2023 08:59:25 GMT",
+        "etag": "\"3440093de94f61cd8829b2066d92937c\"",
+        "last-modified": "Fri, 15 Aug 2014 16:27:52 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "Li3DsHfFOj8yii3M5DvLlSB6KUVDKWWks0OlNY1hGqQciEEtU5DG34lTkCJ6R/xqrzkcZ5WC17o=",
+        "x-amz-request-id": "C4JXTBJH3MD43CR8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611085925id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/04/110204090157_sherry_rahman_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/04/110204090157_sherry_rahman_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611085925/worldservice/live/assets/images/2011/02/04/110204090157_sherry_rahman_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611085935id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/14/110114113132_grafico_fao_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "17940",
+        "date": "Sun, 11 Jun 2023 08:59:35 GMT",
+        "etag": "\"3623f854361aee3dd137809547c7412b\"",
+        "last-modified": "Tue, 05 Aug 2014 18:17:24 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "0wqfoMYwcgSvV1rn65jUr//w46XuCD1qPGg9g+5CQNP5eSHh/U3voLx4S+uKCzoPca3jisIFO9s=",
+        "x-amz-request-id": "8KNWM3KFR18FGNE5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611085935id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/14/110114113132_grafico_fao_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/14/110114113132_grafico_fao_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611085935/worldservice/live/assets/images/2011/01/14/110114113132_grafico_fao_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611085954id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/06/110206145046_anat_kamm__226x170_reuters_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "14582",
+        "date": "Sun, 11 Jun 2023 08:59:54 GMT",
+        "etag": "\"dea739836128b83b411419611dc896f7\"",
+        "last-modified": "Wed, 13 Aug 2014 11:45:40 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "yyM0mwNfcLawuFSe4HuOWo0zuF+Y3OS5ODnJPuxf7NJ2kyq5peq5EgbFKRJ9AOqk6WDGS///qxY=",
+        "x-amz-request-id": "W3NZHWFT75QRBN4Y"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611085954id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/06/110206145046_anat_kamm__226x170_reuters_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/06/110206145046_anat_kamm__226x170_reuters_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611085954/worldservice/live/assets/images/2011/02/06/110206145046_anat_kamm__226x170_reuters_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611090013id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/27/110127154316_egypt_clash_106x60_ap_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "5645",
+        "date": "Sun, 11 Jun 2023 09:00:13 GMT",
+        "etag": "\"cc9b4491e8c2b270fefe4da459481820\"",
+        "last-modified": "Thu, 07 Aug 2014 16:07:18 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "mxEWWucx6zt08ToYU9OVjBKYFSvByLErk8d8BF/o4izSbuS/2X8ZLpjOta9RfVTWJJ8jypqgs5g=",
+        "x-amz-request-id": "VGDFYD7J0756EC80"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611090013id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/27/110127154316_egypt_clash_106x60_ap_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/27/110127154316_egypt_clash_106x60_ap_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611090013/worldservice/live/assets/images/2011/01/27/110127154316_egypt_clash_106x60_ap_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611090024id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/26/110126004611_ghailani_court_226x170_afp_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "23487",
+        "date": "Sun, 11 Jun 2023 09:00:24 GMT",
+        "etag": "\"cfe7604325e1d18f4e8b67ff252b13f3\"",
+        "last-modified": "Tue, 19 Aug 2014 09:49:54 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "+ymVHjMC8q2dkHo9htWM6NE9e4WhPwuIsFBrWKeb10D5eZcLA2D3D6LpPuC6gHTvTL8OI5IWzEY=",
+        "x-amz-request-id": "VGD6R9JV73M32ME1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611090024id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/26/110126004611_ghailani_court_226x170_afp_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/26/110126004611_ghailani_court_226x170_afp_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611090024/worldservice/live/assets/images/2011/01/26/110126004611_ghailani_court_226x170_afp_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611090950id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/12/03/101203103713_president_of_kazakhstan_nursultan_nazarbayev_226x170_afp.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "16278",
+        "date": "Sun, 11 Jun 2023 09:09:50 GMT",
+        "etag": "\"a2d639fb032a1aea3d7d9507820f316f\"",
+        "last-modified": "Thu, 14 Aug 2014 10:29:21 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "iM0Z4lyPNsmiLDuCFMDCnHAjDNhHF7Ef0+gvtCC4Y8o7EUGXSaPemSt7Wiiwewl4EQhPEL4G8pY=",
+        "x-amz-request-id": "CV2PFTGGHEJBPV01"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611090950id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2010/12/03/101203103713_president_of_kazakhstan_nursultan_nazarbayev_226x170_afp.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/12/03/101203103713_president_of_kazakhstan_nursultan_nazarbayev_226x170_afp.jpg",
+    "path": "a.files.bbci.co.uk/20230611090950/worldservice/live/assets/images/2010/12/03/101203103713_president_of_kazakhstan_nursultan_nazarbayev_226x170_afp.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091008id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125171142_egypt_demo226.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "35844",
+        "date": "Sun, 11 Jun 2023 09:10:08 GMT",
+        "etag": "\"bc380cf647a7f1e2c81297088bff1eea\"",
+        "last-modified": "Fri, 15 Aug 2014 12:03:14 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "s+5NWjeJvFzzMRfSCK0yu2R3qy2CGVCc2f1WLcbltDJCBQxCzlC27y6Voslu6szcExVf3UzBrCM=",
+        "x-amz-request-id": "9G9XEE5GTA7BH35Y"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091008id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/25/110125171142_egypt_demo226.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125171142_egypt_demo226.jpg",
+    "path": "a.files.bbci.co.uk/20230611091008/worldservice/live/assets/images/2011/01/25/110125171142_egypt_demo226.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091015id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/11/18/101118120400_ghailani_guilty_106x60_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "5601",
+        "date": "Sun, 11 Jun 2023 09:10:15 GMT",
+        "etag": "\"d98032b17aad8d0dd1498d85769382d5\"",
+        "last-modified": "Thu, 31 Jul 2014 14:33:28 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "pZwcRpL1mFfQHmfGrvsUy076Scxs0J4KBA6Bdzqoz/DyNrbX3mIuLAaTjfbGb3hjS+o/iA7aUCs=",
+        "x-amz-request-id": "VGD9V6S776E5FXJE"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091015id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2010/11/18/101118120400_ghailani_guilty_106x60_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/11/18/101118120400_ghailani_guilty_106x60_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611091015/worldservice/live/assets/images/2010/11/18/101118120400_ghailani_guilty_106x60_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091120id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/06/110106065216_israeli_hawak_226x170_b_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "19127",
+        "date": "Sun, 11 Jun 2023 09:11:20 GMT",
+        "etag": "\"4d9d788c653a070d7dcb29e4de994182\"",
+        "last-modified": "Fri, 15 Aug 2014 16:25:26 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "LxPxt3KOoLPLKg7y8MMBnrsT2Bew7LRnZ0NY35LPTw7PXM1QhOhlvCoSpc05dOHz+MbSWlgOVCI=",
+        "x-amz-request-id": "RRHAXXY6JVYF2RHW"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091120id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/06/110106065216_israeli_hawak_226x170_b_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/06/110106065216_israeli_hawak_226x170_b_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611091120/worldservice/live/assets/images/2011/01/06/110106065216_israeli_hawak_226x170_b_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091121id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/12/31/101231041424_bend_it_like_beckham_226x170_ap_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "17500",
+        "date": "Sun, 11 Jun 2023 09:11:21 GMT",
+        "etag": "\"bfd7ac98d39a7118e88ea2f86a31bd4d\"",
+        "last-modified": "Wed, 13 Aug 2014 11:36:17 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "Fk7+oXI3DvXTT2xv00P5tOMPBfaIvRfpd/IGmAAiZQaSIQTD/G/gr6IPAIpEkvQExjBRK57LHyA=",
+        "x-amz-request-id": "H3GB5R70DQZNS8NN"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091121id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2010/12/31/101231041424_bend_it_like_beckham_226x170_ap_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/12/31/101231041424_bend_it_like_beckham_226x170_ap_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611091121/worldservice/live/assets/images/2010/12/31/101231041424_bend_it_like_beckham_226x170_ap_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091141id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125145645_najib_mikati_226x170_afp_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "15502",
+        "date": "Sun, 11 Jun 2023 09:11:41 GMT",
+        "etag": "\"2aee5a4403a6c7f8c2f425cf153d1e36\"",
+        "last-modified": "Thu, 07 Aug 2014 16:06:23 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "6wQ861Nyt2rJiSx1gnXrUnXUmEAwfySgiPfCQeVQuh4vriOlMzE9ojXRvK/kL1bEIiSCoVpSk+k=",
+        "x-amz-request-id": "VGD53RFT2067GRSB"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091141id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125145718_najib_mikati_106x60_afp_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "4667",
+        "date": "Sun, 11 Jun 2023 09:11:41 GMT",
+        "etag": "\"1b47665ba9a2b3aa1a97c35ea085ca4c\"",
+        "last-modified": "Thu, 07 Aug 2014 16:06:24 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "WEL7GrlTHc6GwC0MXcWGZT/GdiLTXD2B0N1GvWEU6TIh09Ie5JjMa+yiw44wxiALIcYhqWC9rXU=",
+        "x-amz-request-id": "VGD26X921FZ8YNDP"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091141id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/25/110125145645_najib_mikati_226x170_afp_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125145645_najib_mikati_226x170_afp_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611091141/worldservice/live/assets/images/2011/01/25/110125145645_najib_mikati_226x170_afp_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091141id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/25/110125145718_najib_mikati_106x60_afp_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125145718_najib_mikati_106x60_afp_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611091141/worldservice/live/assets/images/2011/01/25/110125145718_najib_mikati_106x60_afp_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091818id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/23/110123084128_pakistan_bus_226.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "76096",
+        "date": "Sun, 11 Jun 2023 09:18:18 GMT",
+        "etag": "\"f23b7567b4034165f1f1e9c51679c74f\"",
+        "last-modified": "Thu, 31 Jul 2014 14:56:53 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "qIZCSf+vnkux40ZSWlXzy0yPUiYzHfk4LtgRXHfrhd3VbHHqBWmzzS6N+x/x3EGuCtTJq1OtH24=",
+        "x-amz-request-id": "BM1YYPRV4SMCW780"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091818id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/30/110130121133_danfung_dennis_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "14913",
+        "date": "Sun, 11 Jun 2023 09:18:18 GMT",
+        "etag": "\"444a1e23ca4a012731ca599567e2d0c8\"",
+        "last-modified": "Fri, 15 Aug 2014 16:27:35 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "X9g1U730fJ7SOrLXIfy4zUujvg1d13wdxgKWSgyCfW07ykgkNRGQ670RukgQ5jamx9bmbC9m2t4=",
+        "x-amz-request-id": "9128CNP2JFE686HM"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611091818id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/23/110123084128_pakistan_bus_226.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/23/110123084128_pakistan_bus_226.jpg",
+    "path": "a.files.bbci.co.uk/20230611091818/worldservice/live/assets/images/2011/01/23/110123084128_pakistan_bus_226.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611091818id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/30/110130121133_danfung_dennis_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/30/110130121133_danfung_dennis_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611091818/worldservice/live/assets/images/2011/01/30/110130121133_danfung_dennis_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611094405id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/31/110131102647_bangladesh_beggar_226x170_afp_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "16066",
+        "date": "Sun, 11 Jun 2023 09:44:05 GMT",
+        "etag": "\"5e2658786bb44d29401d60ba3ebf49f1\"",
+        "last-modified": "Tue, 19 Aug 2014 10:56:48 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "mfslis3M1OsDvcRZ4AzIykB3tCRWIPB3NTKJyY2msDbuctOqjm8cR/bNsYxzR9AKwS6tJGFRjaU=",
+        "x-amz-request-id": "91216Z5ZDTDKC9Q0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611094405id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/31/110131102647_bangladesh_beggar_226x170_afp_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/31/110131102647_bangladesh_beggar_226x170_afp_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611094405/worldservice/live/assets/images/2011/01/31/110131102647_bangladesh_beggar_226x170_afp_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611094408id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/08/110208073021_muslim_women_gather_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "30418",
+        "date": "Sun, 11 Jun 2023 09:44:08 GMT",
+        "etag": "\"93c53d083827d1169321ac7c343f6abf\"",
+        "last-modified": "Fri, 15 Aug 2014 16:28:14 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "wHg0cnVOId0ZcbCeTnvKdMboy6eXZ329OreI5d2FZRB/hC4ptr+HQ3tfup/ZRzzNQy6bFnlg9jU=",
+        "x-amz-request-id": "912FQ8647TF2EC0C"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611094408id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/08/110208073021_muslim_women_gather_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/08/110208073021_muslim_women_gather_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611094408/worldservice/live/assets/images/2011/02/08/110208073021_muslim_women_gather_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611094415id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/08/110208073045_muslim_women_gather_106x60_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "6836",
+        "date": "Sun, 11 Jun 2023 09:44:15 GMT",
+        "etag": "\"09a82a90cbd36305699e5b92e22c404e\"",
+        "last-modified": "Fri, 15 Aug 2014 16:28:15 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "Vh+12HZ50CmRiR0nKFmO6/iX74r4HWsHlgsKId3pWwCite5bRsiutfbTpClffOa6QVFgDzRWKPo=",
+        "x-amz-request-id": "BM1H57SD80589CRD"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611094415id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/08/110208073045_muslim_women_gather_106x60_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/08/110208073045_muslim_women_gather_106x60_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611094415/worldservice/live/assets/images/2011/02/08/110208073045_muslim_women_gather_106x60_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230611100809id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125111113_gowardia_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "21119",
+        "date": "Sun, 11 Jun 2023 10:08:09 GMT",
+        "etag": "\"aafcce6d60ec9b9327c03efbbec51991\"",
+        "last-modified": "Fri, 15 Aug 2014 16:27:05 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "7/bn2NNX8nIXRxcipsmVLSXok9ZiwqeSFCgSVZp3kFIVumjwy2JWEK/Nm0a74iPHg8DHjmkufjU=",
+        "x-amz-request-id": "VGD1KRAAKG388NSW"
+      }
+    }
+  },
+  "https://web.archive.org/web/20230611100809id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/25/110125111113_gowardia_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/25/110125111113_gowardia_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20230611100809/worldservice/live/assets/images/2011/01/25/110125111113_gowardia_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110210071341",
+        "site": "pangawana.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110210071341",
+        "site": "zufash-dawn.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Fworld%2Findex.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231753id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/12/110112152136_blasphemy_226x170_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "23515",
+        "date": "Fri, 20 Oct 2023 23:17:53 GMT",
+        "etag": "\"410c4a1aa604ddbc91ca0cd40e00d83e\"",
+        "last-modified": "Mon, 11 Aug 2014 12:27:32 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "OGu95KBecwUz79h4iqOuYmIEPC53m63pwXK5jPygwdnR9/QtG8JoZBykqepzExAdsvwtZ0Lni7E=",
+        "x-amz-request-id": "5239E1TG1S1HAFNS"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231753id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/12/110112152136_blasphemy_226x170_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/12/110112152136_blasphemy_226x170_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20231020231753/worldservice/live/assets/images/2011/01/12/110112152136_blasphemy_226x170_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231803id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202165251_yasi_badai_queensland_106x60_ap_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "5345",
+        "date": "Fri, 20 Oct 2023 23:18:03 GMT",
+        "etag": "\"01ced6dbc2f3ef25da855446bf016387\"",
+        "last-modified": "Wed, 13 Aug 2014 11:44:36 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "rxRVuP3v+rxmvxS8dLxk1DAUD1jyDhcadabG8A+XDmPdXnNf+F81rAR0d4frBE+TBIl7CnCNCAI=",
+        "x-amz-request-id": "PW2DE0AZYT7T03ZP"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231803id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/02/110202165251_yasi_badai_queensland_106x60_ap_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202165251_yasi_badai_queensland_106x60_ap_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20231020231803/worldservice/live/assets/images/2011/02/02/110202165251_yasi_badai_queensland_106x60_ap_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231804id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202165253_yasi_badai_queensland_226x170_ap_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "22870",
+        "date": "Fri, 20 Oct 2023 23:18:04 GMT",
+        "etag": "\"a33740b7aa6b4c5960dd33e2285155ef\"",
+        "last-modified": "Wed, 13 Aug 2014 11:44:37 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "ulbyxfd0clj6bfLH5KQ1el7ac3QFyeSrjfMoSO2YQA8467BPciTwfOVVXO60wu6lZPWZI7Eg1t0=",
+        "x-amz-request-id": "E1PQ8TQCSQJKXW61"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231804id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/02/110202165253_yasi_badai_queensland_226x170_ap_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202165253_yasi_badai_queensland_226x170_ap_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20231020231804/worldservice/live/assets/images/2011/02/02/110202165253_yasi_badai_queensland_226x170_ap_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231812id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202020820_badai_yasi_106x60_bbc_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "7985",
+        "date": "Fri, 20 Oct 2023 23:18:12 GMT",
+        "etag": "\"848067fec53c6619e8a54c9e50ec4a9b\"",
+        "last-modified": "Wed, 13 Aug 2014 11:44:09 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "fwEbyymWkj+NBv8Uh/lCJb/y1Nzo35p+jmOfW+o4sp/at7GNvmG7bmgspoknz0XOTV9Fy9njfFU=",
+        "x-amz-request-id": "BR82GFYDME58033P"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231812id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/02/110202020820_badai_yasi_106x60_bbc_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202020820_badai_yasi_106x60_bbc_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20231020231812/worldservice/live/assets/images/2011/02/02/110202020820_badai_yasi_106x60_bbc_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231901id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/03/110203030025_cairo_226x170_a_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "22159",
+        "date": "Fri, 20 Oct 2023 23:19:01 GMT",
+        "etag": "\"d1a6e7f94a5ca605c9066a7db4267774\"",
+        "last-modified": "Thu, 07 Aug 2014 16:10:46 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "XnociYqM1gkdqWxk7xu/w16OmXFjYv5ajzhmCCQVZeyYFFYJMuQpjffeYjJLvVxmGA5Ru8izFRY=",
+        "x-amz-request-id": "FFTQ6M099VZPR5J6"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231901id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/03/110203030025_cairo_226x170_a_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/03/110203030025_cairo_226x170_a_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20231020231901/worldservice/live/assets/images/2011/02/03/110203030025_cairo_226x170_a_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231902id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202161600_egipto_miercoles_106.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "4474",
+        "date": "Fri, 20 Oct 2023 23:19:02 GMT",
+        "etag": "\"86651c64ac17c32dfc50cb43f60e804a\"",
+        "last-modified": "Tue, 05 Aug 2014 18:30:21 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "q1UC07YEmAlCQKU4GA786zzY1DL3OVIO76qsJhCPbPeAHb24R2eExNSo0KeYch+jpmE0vpk/8pg=",
+        "x-amz-request-id": "A033BKKGN7MCZNZ6"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231902id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/02/110202161600_egipto_miercoles_106.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/02/110202161600_egipto_miercoles_106.jpg",
+    "path": "a.files.bbci.co.uk/20231020231902/worldservice/live/assets/images/2011/02/02/110202161600_egipto_miercoles_106.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231020231911id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/01/21/100121172324_iraq_strew_226.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "11612",
+        "date": "Fri, 20 Oct 2023 23:19:11 GMT",
+        "etag": "\"850624fd401edb2b63e6a25bb28d27d7\"",
+        "last-modified": "Thu, 31 Jul 2014 12:44:50 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "mR/3TbCopPEp2NOtOQSxUBXJf+V8VMov83IfjI7mEDKcG16vdrWvh7ZAlK+wfJjqJsTyiZeNRb4=",
+        "x-amz-request-id": "2F8BB9H0CSPKES7B"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231020231911id_/http://www.bbc.co.uk/worldservice/assets/images/2010/01/21/100121172324_iraq_strew_226.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/01/21/100121172324_iraq_strew_226.jpg",
+    "path": "a.files.bbci.co.uk/20231020231911/worldservice/live/assets/images/2010/01/21/100121172324_iraq_strew_226.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231021061258id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2009/05/03/090503233923_fiat_opel_106.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "3969",
+        "date": "Sat, 21 Oct 2023 06:12:58 GMT",
+        "etag": "\"c18a2fc06239296500220e56df941b47\"",
+        "last-modified": "Fri, 08 Aug 2014 09:38:55 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "8lvhEUYikR7mhP0e8cFBsHd4diofH2rjxUNzj28j0yiZlLG8XZhw+SChNY5681+rdeRCuE6G5ek=",
+        "x-amz-request-id": "A67W7ZG5ARV5NEXE"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231021061258id_/http://www.bbc.co.uk/worldservice/assets/images/2009/05/03/090503233923_fiat_opel_106.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2009/05/03/090503233923_fiat_opel_106.jpg",
+    "path": "a.files.bbci.co.uk/20231021061258/worldservice/live/assets/images/2009/05/03/090503233923_fiat_opel_106.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231021061259id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/01/110201133354_smoke_226x170__nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "10419",
+        "date": "Sat, 21 Oct 2023 06:12:59 GMT",
+        "etag": "\"a2e0b89874488ca779c5af26d6b69c30\"",
+        "last-modified": "Tue, 19 Aug 2014 10:57:39 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "dfZOkPSJjipVaZ7DZS2RbvKdqFKF4D44cHUdCAzZ/DBR/SaX8rA+mg5ay2P0ZrG3qMmf23ynsr4=",
+        "x-amz-request-id": "AQQKSNKCGBT5ZJZ5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231021061259id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/01/110201133354_smoke_226x170__nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/01/110201133354_smoke_226x170__nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20231021061259/worldservice/live/assets/images/2011/02/01/110201133354_smoke_226x170__nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231021061306id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/05/25/100525165412_sp_berlusconi_getty_106x60.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "3094",
+        "date": "Sat, 21 Oct 2023 06:13:06 GMT",
+        "etag": "\"645aa49f9582849fe30623d31b2f3dd7\"",
+        "last-modified": "Tue, 05 Aug 2014 15:15:34 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "fFC21N1WZhNAZkvIN/GVYUPDMLBx3iAIXy+Cyp1MIco8UALCiTG0Fvf2O8JS2/pTeZQT4qZmG3g=",
+        "x-amz-request-id": "18577XFW3ZN2C2VJ"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231021061306id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/14/110114202629_sp_ruby_berlusconi226.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "14975",
+        "date": "Sat, 21 Oct 2023 06:13:06 GMT",
+        "etag": "\"16c80a0f6ab5f5f9707810d817fadb16\"",
+        "last-modified": "Tue, 05 Aug 2014 18:18:03 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "gvrl9+XrMSVm7NrQeBitA6q0oL8X3UoSZYm42F0SpVozI8F1ExfM7YBHN9hu8KG8v6SyvBqb+ag=",
+        "x-amz-request-id": "SHC2SDPN9T2F323V"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231021061306id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2010/05/25/100525165412_sp_berlusconi_getty_106x60.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/05/25/100525165412_sp_berlusconi_getty_106x60.jpg",
+    "path": "a.files.bbci.co.uk/20231021061306/worldservice/live/assets/images/2010/05/25/100525165412_sp_berlusconi_getty_106x60.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231021061306id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/01/14/110114202629_sp_ruby_berlusconi226.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/01/14/110114202629_sp_ruby_berlusconi226.jpg",
+    "path": "a.files.bbci.co.uk/20231021061306/worldservice/live/assets/images/2011/01/14/110114202629_sp_ruby_berlusconi226.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20231021061311id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/01/12/100112011743_berlusconi_ap_106.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "2236",
+        "date": "Sat, 21 Oct 2023 06:13:11 GMT",
+        "etag": "\"d3689935b977238a8ce894a1983ad733\"",
+        "last-modified": "Fri, 08 Aug 2014 12:09:18 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "e8MJDUo29N3faWAOhTvzUpegnbRKeWosNo9i3dr0AnHxKLeh9X1owYXNX9QXaCCoLsfqpoX7o5I=",
+        "x-amz-request-id": "C0443V48FKX6HYY5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20231021061311id_/http://www.bbc.co.uk/worldservice/assets/images/2010/01/12/100112011743_berlusconi_ap_106.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/01/12/100112011743_berlusconi_ap_106.jpg",
+    "path": "a.files.bbci.co.uk/20231021061311/worldservice/live/assets/images/2010/01/12/100112011743_berlusconi_ap_106.jpg",
+    "used-by": [
+      {
+        "capture": "20110203080920",
+        "site": "farsi-newsandweather.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpersian%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240103130243id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/03/110203162519_cluster_egypt_144.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "keep-alive",
+        "content-length": "5893",
+        "date": "Wed, 03 Jan 2024 13:02:43 GMT",
+        "etag": "\"24dc13bd4ffe4d0b1db48ba45fdfbfb1\"",
+        "last-modified": "Thu, 31 Jul 2014 15:03:26 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "/7ys2qbgBUxN6Sb+dYJpg9YWlErvkl3nKqlQj6VEc9rVXChFxaa+IIRMjKinJlHPKKqualvXhR0=",
+        "x-amz-request-id": "V870F0R79X5DK4DJ"
+      }
+    }
+  },
+  "https://web.archive.org/web/20240103130243id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2011/02/03/110203162519_cluster_egypt_144.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2011/02/03/110203162519_cluster_egypt_144.jpg",
+    "path": "a.files.bbci.co.uk/20240103130243/worldservice/live/assets/images/2011/02/03/110203162519_cluster_egypt_144.jpg",
+    "used-by": [
+      {
+        "capture": "20110208125014",
+        "site": "starrynightnews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Farabic%2Findex.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20240905155834id_/http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/09/14/100914123028_mexico_bicentenario_106x60_nocredit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-credentials": "false",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "HEAD,GET",
+        "access-control-allow-origin": "*",
+        "access-control-max-age": "300",
+        "cache-control": "max-age=259200",
+        "connection": "close",
+        "content-length": "5025",
+        "date": "Thu, 05 Sep 2024 15:58:34 GMT",
+        "etag": "\"1e20a193559dc539c5be312def5fce03\"",
+        "last-modified": "Tue, 05 Aug 2014 16:52:50 GMT",
+        "nel": "{\"report_to\":\"default\",\"max_age\": 604800,\"include_subdomains\":true,\"failure_fraction\":0.01}",
+        "report-to": "{\"group\":\"default\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https://assets.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+        "server": "AmazonS3",
+        "timing-allow-origin": "https://www.bbc.co.uk, https://www.bbc.com",
+        "x-amz-id-2": "2SCiRCF8Vn9K4GHFJup3c975Tb+xR1IPxZH9LoP5F0oM+3vLqfai6pixoyBX2ZJRTB7qRoHEF0Q=",
+        "x-amz-request-id": "0X4F344EWAD844SC"
+      }
+    }
+  },
+  "https://web.archive.org/web/20240905155834id_/http://wscdn.bbc.co.uk/worldservice/assets/images/2010/09/14/100914123028_mexico_bicentenario_106x60_nocredit.jpg": {
+    "original_url": "http://a.files.bbci.co.uk/worldservice/live/assets/images/2010/09/14/100914123028_mexico_bicentenario_106x60_nocredit.jpg",
+    "path": "a.files.bbci.co.uk/20240905155834/worldservice/live/assets/images/2010/09/14/100914123028_mexico_bicentenario_106x60_nocredit.jpg",
+    "used-by": [
+      {
+        "capture": "20110203105052",
+        "site": "movimientodenoticias.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fspanish%2Flatin_america%2Frss.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

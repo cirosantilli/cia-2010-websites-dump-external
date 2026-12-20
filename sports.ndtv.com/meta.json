@@ -1,0 +1,102 @@
+{
+  "https://web.archive.org/web/20130803014740id_/http://sports.ndtv.com/images/stories/jitendra-singh-minister-120.jpg": {
+    "path": "sports.ndtv.com/20130803014740/images/stories/jitendra-singh-minister-120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130905224925id_/http://sports.ndtv.com/images/stories/ioa_oly_120.jpg": {
+    "path": "sports.ndtv.com/20130905224925/images/stories/ioa_oly_120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130905230621id_/http://sports.ndtv.com/images/stories/17052011/gasquet120.jpg": {
+    "path": "sports.ndtv.com/20130905230621/images/stories/17052011/gasquet120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130905230624id_/http://sports.ndtv.com/images/stories/azarenka_carlsbad12090.jpg": {
+    "path": "sports.ndtv.com/20130905230624/images/stories/azarenka_carlsbad12090.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131220224900id_/http://sports.ndtv.com/images/stories/euroloew12090.jpg": {
+    "path": "sports.ndtv.com/20131220224900/images/stories/euroloew12090.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131220225732id_/http://sports.ndtv.com/images/stories/giovanni_trapattoni_120.jpg": {
+    "path": "sports.ndtv.com/20131220225732/images/stories/giovanni_trapattoni_120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131220230409id_/http://sports.ndtv.com/images/stories/mallyaform120.jpg": {
+    "path": "sports.ndtv.com/20131220230409/images/stories/mallyaform120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131220230410id_/http://sports.ndtv.com/images/stories/benjohnson_120.jpg": {
+    "path": "sports.ndtv.com/20131220230410/images/stories/benjohnson_120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131220230535id_/http://sports.ndtv.com/images/stories/hamilton_chinesegp-120.jpg": {
+    "path": "sports.ndtv.com/20131220230535/images/stories/hamilton_chinesegp-120.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131220230614id_/http://sports.ndtv.com/images/stories/redbull120-sgp.jpg": {
+    "path": "sports.ndtv.com/20131220230614/images/stories/redbull120-sgp.jpg",
+    "used-by": [
+      {
+        "capture": "20130905220317",
+        "site": "fly-bybirdies.com",
+        "url": "http://fly-bybirdies.com/index3.php"
+      }
+    ]
+  }
+}

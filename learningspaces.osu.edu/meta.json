@@ -1,0 +1,14 @@
+{
+  "https://web.archive.org/web/20250309063416id_/http://digitalunion.osu.edu/feed2js/feed2js.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Furdu%2Fpakistan%2Findex.xml&desc=1&targ=y&utf=y&html=p": {
+    "content_type": "application/javascript; charset=UTF-8",
+    "original_url": "https://learningspaces.osu.edu/digital-unions",
+    "path": "learningspaces.osu.edu/20250309063416/digital-unions",
+    "used-by": [
+      {
+        "capture": "20100513182700",
+        "site": "lasthournews.com",
+        "url": "http://lasthournews.com/pakistan.html"
+      }
+    ]
+  }
+}

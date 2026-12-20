@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20101230130007id_/http://www.netvibes.com/js/UWA/load.js.php?env=BlogWidget2": {
+    "content_type": "application/javascript",
+    "path": "www.netvibes.com/20101230130007/js/UWA/load.js.php%3Fenv=BlogWidget2",
+    "used-by": [
+      {
+        "capture": "20101230165001",
+        "site": "noticiasmusica.net",
+        "url": "http://noticiasmusica.net/index.html"
+      }
+    ]
+  }
+}

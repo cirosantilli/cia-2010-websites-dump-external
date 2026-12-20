@@ -1,0 +1,25 @@
+{
+  "https://web.archive.org/web/20040824090345id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20040825044842id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20040920155145id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20041204210705id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20041205150316id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20050129043236id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20050213103325id_/http://www.promopeddler.net/cgi-bin/parse.cgi?o=xml&c=Consumer%3A%20travel%20news": {
+    "status": "missing-http-404"
+  }
+}

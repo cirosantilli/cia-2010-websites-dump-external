@@ -1,0 +1,228 @@
+{
+  "https://web.archive.org/web/20110202231656id_/http://rss.soccernet.com/c/668/f/8493/s/126886c4/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:17:02 GMT",
+        "server": "FeedsPortal",
+        "set-cookie": "MF2=bl1263w24v9f; expires=Fri, 01-Feb-2013 23:17:03 GMT; path=/; HttpOnly"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231656/c/668/f/8493/s/126886c4/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231736id_/http://rss.soccernet.com/c/668/f/8493/s/12664c9a/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:17:35 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231736/c/668/f/8493/s/12664c9a/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231746id_/http://rss.soccernet.com/c/668/f/8493/s/126886c5/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:17:45 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231746/c/668/f/8493/s/126886c5/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231805id_/http://rss.soccernet.com/c/668/f/8493/s/1264bb6c/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:18:07 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231805/c/668/f/8493/s/1264bb6c/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231842id_/http://rss.soccernet.com/c/668/f/8493/s/12649eb8/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:18:41 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231842/c/668/f/8493/s/12649eb8/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231906id_/http://rss.soccernet.com/c/668/f/8493/s/1266c2bc/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:19:05 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231906/c/668/f/8493/s/1266c2bc/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231925id_/http://rss.soccernet.com/c/668/f/8493/s/126450d9/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:19:24 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231925/c/668/f/8493/s/126450d9/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202231945id_/http://rss.soccernet.com/c/668/f/8493/s/12638202/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:19:44 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202231945/c/668/f/8493/s/12638202/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202232030id_/http://rss.soccernet.com/c/668/f/8493/s/1263e400/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:20:30 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202232030/c/668/f/8493/s/1263e400/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202232102id_/http://rss.soccernet.com/c/668/f/8493/s/12632ae9/mf.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 23:21:02 GMT",
+        "server": "FeedsPortal"
+      }
+    },
+    "path": "rss.soccernet.com/20110202232102/c/668/f/8493/s/12632ae9/mf.gif",
+    "used-by": [
+      {
+        "capture": "20110203054710",
+        "site": "directfreekick.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Frss.soccernet.com%2Fc%2F668%2Ff%2F8493%2Findex.rss&chan=y&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126a2254/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126a5502/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126a5cbc/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126a5cbd/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126b0d99/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126b53d6/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126b67d2/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126b87a1/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126b87a3/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126b94e8/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126bbf89/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126bdc7d/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126bdc7e/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126be327/mf.gif": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110203054710id_/http://rss.soccernet.com/c/668/f/8493/s/126d9981/mf.gif": {
+    "status": "missing-http-404"
+  }
+}

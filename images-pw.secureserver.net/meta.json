@@ -1,0 +1,1112 @@
+{
+  "https://web.archive.org/web/20110107203654id_/http://images-pw.secureserver.net/images/gd/btn_resellers.gif": {
+    "http": {
+      "headers": {
+        "age": "11664",
+        "connection": "close",
+        "content-length": "828",
+        "date": "Fri, 07 Jan 2011 20:36:54 GMT",
+        "etag": "\"02c916dfc91:319\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "286137556 283723203"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110107203654/images/gd/btn_resellers.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110107203704id_/http://images-pw.secureserver.net/images/gd/btn_go_main.gif": {
+    "http": {
+      "headers": {
+        "age": "11586",
+        "connection": "close",
+        "content-length": "944",
+        "date": "Fri, 07 Jan 2011 20:37:04 GMT",
+        "etag": "\"08ce3da6cfc91:317\"",
+        "last-modified": "Fri, 05 Sep 2008 15:34:16 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "645766415 643243791"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110107203704/images/gd/btn_go_main.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110122042645id_/http://images-pw.secureserver.net/images/pw_mp_search_middle.png": {
+    "http": {
+      "headers": {
+        "age": "10957",
+        "connection": "close",
+        "content-length": "171",
+        "date": "Sat, 22 Jan 2011 04:26:45 GMT",
+        "etag": "\"8a8222d721cb1:319\"",
+        "last-modified": "Mon, 12 Jul 2010 15:30:18 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "852601856 851139360"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110122042645/images/pw_mp_search_middle.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129001910id_/http://images-pw.secureserver.net/images/pw_mp_search_uparrow.png": {
+    "http": {
+      "headers": {
+        "age": "5440",
+        "connection": "close",
+        "content-length": "476",
+        "date": "Sat, 29 Jan 2011 00:19:10 GMT",
+        "etag": "\"3e77c095c222cb1:31d\"",
+        "last-modified": "Tue, 13 Jul 2010 19:35:44 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "954148976 953242063"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110129001910/images/pw_mp_search_uparrow.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129005317id_/http://images-pw.secureserver.net/images/gd/ad_biz_noppc2.gif": {
+    "http": {
+      "headers": {
+        "age": "12491",
+        "connection": "close",
+        "content-length": "4591",
+        "date": "Sat, 29 Jan 2011 00:53:17 GMT",
+        "etag": "\"80fcfe912ea3c91:316\"",
+        "last-modified": "Thu, 12 Mar 2009 16:21:17 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "595778975 593591260"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110129005317/images/gd/ad_biz_noppc2.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129020311id_/http://images-pw.secureserver.net/images/img_searchbox.gif": {
+    "http": {
+      "headers": {
+        "age": "2382",
+        "connection": "close",
+        "content-length": "5238",
+        "date": "Sat, 29 Jan 2011 02:03:12 GMT",
+        "etag": "\"030adc9c2cb1:319\"",
+        "last-modified": "Wed, 02 Jun 2010 21:45:04 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "955114339 954747543"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110129020311/images/img_searchbox.gif",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110129081629id_/http://images-pw.secureserver.net/images/gd/img_candice_2.jpg": {
+    "http": {
+      "headers": {
+        "age": "10261",
+        "connection": "close",
+        "content-length": "2836",
+        "date": "Sat, 29 Jan 2011 08:16:29 GMT",
+        "etag": "\"0eeea232923c91:31d\"",
+        "last-modified": "Tue, 30 Sep 2008 18:19:56 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "599623865 598222009"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110129081629/images/gd/img_candice_2.jpg",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202062559id_/http://images-pw.secureserver.net/images/btnPWSearch.png": {
+    "http": {
+      "headers": {
+        "age": "3745",
+        "connection": "close",
+        "content-length": "1211",
+        "date": "Wed, 02 Feb 2011 06:25:59 GMT",
+        "etag": "\"4c6b84d4cecb1:2bc\"",
+        "last-modified": "Thu, 17 Jun 2010 18:38:39 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1012865759 1012449200"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202062559/images/btnPWSearch.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202122634id_/http://images-pw.secureserver.net/images/061703/arw_orange_white.gif": {
+    "http": {
+      "headers": {
+        "age": "10807",
+        "connection": "close",
+        "content-length": "55",
+        "date": "Wed, 02 Feb 2011 12:26:35 GMT",
+        "etag": "\"0d79249e92cc61:31a\"",
+        "last-modified": "Wed, 08 Feb 2006 19:53:10 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "656773281 655476970"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202122634/images/061703/arw_orange_white.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202122847id_/http://images-pw.secureserver.net/images/061703/spc_trans.gif": {
+    "http": {
+      "headers": {
+        "age": "11140",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 12:28:47 GMT",
+        "etag": "\"07d3047e92cc61:30d\"",
+        "last-modified": "Wed, 08 Feb 2006 19:53:06 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1015360989 1014002361"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202122847/images/061703/spc_trans.gif",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202131244id_/http://images-pw.secureserver.net/images/tp468x60_5.gif": {
+    "http": {
+      "headers": {
+        "age": "13690",
+        "connection": "close",
+        "content-length": "11017",
+        "date": "Wed, 02 Feb 2011 13:12:44 GMT",
+        "etag": "\"62f0a037f62ec91:30d\"",
+        "last-modified": "Wed, 15 Oct 2008 18:45:38 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1015758432 1014011720"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202131244/images/tp468x60_5.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202131325id_/http://images-pw.secureserver.net/images/bul_blacksquare.png": {
+    "http": {
+      "headers": {
+        "age": "13920",
+        "connection": "close",
+        "content-length": "126",
+        "date": "Wed, 02 Feb 2011 13:13:32 GMT",
+        "etag": "\"02ec3fa0eec81:319\"",
+        "last-modified": "Fri, 25 Jul 2008 21:49:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "657255125 655446856"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202131325/images/bul_blacksquare.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      },
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202131405id_/http://images-pw.secureserver.net/images/log_icann.png": {
+    "http": {
+      "headers": {
+        "age": "13950",
+        "connection": "close",
+        "content-length": "920",
+        "date": "Wed, 02 Feb 2011 13:14:05 GMT",
+        "etag": "\"5095da9b6edc81:31a\"",
+        "last-modified": "Wed, 23 Jul 2008 20:56:42 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "657261141 655447119"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202131405/images/log_icann.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202131645id_/http://images-pw.secureserver.net/images/bul_bluesquare.png": {
+    "http": {
+      "headers": {
+        "age": "14013",
+        "connection": "close",
+        "content-length": "126",
+        "date": "Wed, 02 Feb 2011 13:16:45 GMT",
+        "etag": "\"02ec3fa0eec81:30d\"",
+        "last-modified": "Fri, 25 Jul 2008 21:49:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1015800454 1014002820"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202131645/images/bul_bluesquare.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      },
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202131705id_/http://images-pw.secureserver.net/images/img_footertext2.png": {
+    "http": {
+      "headers": {
+        "age": "14030",
+        "connection": "close",
+        "content-length": "1777",
+        "date": "Wed, 02 Feb 2011 13:17:05 GMT",
+        "etag": "\"09cfa21a3fcc81:30d\"",
+        "last-modified": "Tue, 12 Aug 2008 17:44:56 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1015803500 1014003211"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202131705/images/img_footertext2.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202142034id_/http://images-pw.secureserver.net/images/061703/spc_trans.gif": {
+    "http": {
+      "headers": {
+        "age": "3549",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 02 Feb 2011 14:20:34 GMT",
+        "etag": "\"07d3047e92cc61:31d\"",
+        "last-modified": "Wed, 08 Feb 2006 19:53:06 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "657990373 657343249"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202142034/images/061703/spc_trans.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161608id_/http://images-pw.secureserver.net/images/img_blacknav.gif": {
+    "http": {
+      "headers": {
+        "age": "10240",
+        "connection": "close",
+        "content-length": "5431",
+        "date": "Wed, 02 Feb 2011 16:16:09 GMT",
+        "etag": "\"b3791c908898cb1:314\"",
+        "last-modified": "Fri, 10 Dec 2010 16:37:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659400971 657387265"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161608/images/img_blacknav.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161618id_/http://images-pw.secureserver.net/images/gd/ad_wst.gif": {
+    "http": {
+      "headers": {
+        "age": "10160",
+        "connection": "close",
+        "content-length": "4003",
+        "date": "Wed, 02 Feb 2011 16:16:18 GMT",
+        "etag": "\"a82e86cea14c91:311\"",
+        "last-modified": "Fri, 12 Sep 2008 15:13:02 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1017922321 1015907727"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161618/images/gd/ad_wst.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161627id_/http://images-pw.secureserver.net/images/gd/btn_go_top.gif": {
+    "http": {
+      "headers": {
+        "age": "10139",
+        "connection": "close",
+        "content-length": "936",
+        "date": "Wed, 02 Feb 2011 16:16:27 GMT",
+        "etag": "\"08ce3da6cfc91:31d\"",
+        "last-modified": "Fri, 05 Sep 2008 15:34:16 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1017924444 1015912946"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161627/images/gd/btn_go_top.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161641id_/http://images-pw.secureserver.net/images/gd/tp_img_footer_bkgr_expired.gif": {
+    "http": {
+      "headers": {
+        "age": "10152",
+        "connection": "close",
+        "content-length": "12644",
+        "date": "Wed, 02 Feb 2011 16:16:41 GMT",
+        "etag": "\"f530cf849f2fc91:31d\"",
+        "last-modified": "Thu, 16 Oct 2008 14:57:33 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1017927378 1015912999"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161641/images/gd/tp_img_footer_bkgr_expired.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161650id_/http://images-pw.secureserver.net/images/dbs_1.gif": {
+    "http": {
+      "headers": {
+        "age": "10129",
+        "connection": "close",
+        "content-length": "5078",
+        "date": "Wed, 02 Feb 2011 16:16:50 GMT",
+        "etag": "\"07168334caec91:316\"",
+        "last-modified": "Thu, 26 Mar 2009 19:51:06 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1017929256 1015918368"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161650/images/dbs_1.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161700id_/http://images-pw.secureserver.net/images/gd/img_dale_2.jpg": {
+    "http": {
+      "headers": {
+        "age": "10174",
+        "connection": "close",
+        "content-length": "2584",
+        "date": "Wed, 02 Feb 2011 16:17:00 GMT",
+        "etag": "\"0eeea232923c91:314\"",
+        "last-modified": "Tue, 30 Sep 2008 18:19:56 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1017931196 1015912546"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161700/images/gd/img_dale_2.jpg",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161711id_/http://images-pw.secureserver.net/images/gd/header_nonppc_2.gif": {
+    "http": {
+      "headers": {
+        "age": "10258",
+        "connection": "close",
+        "content-length": "15590",
+        "date": "Wed, 02 Feb 2011 16:17:12 GMT",
+        "etag": "\"0c18ac4e2dbca1:316\"",
+        "last-modified": "Wed, 14 Apr 2010 14:57:14 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659415088 657395493"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161711/images/gd/header_nonppc_2.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161721id_/http://images-pw.secureserver.net/images/gd/btn_business.gif": {
+    "http": {
+      "headers": {
+        "age": "10296",
+        "connection": "close",
+        "content-length": "749",
+        "date": "Wed, 02 Feb 2011 16:17:21 GMT",
+        "etag": "\"02c916dfc91:31a\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659417263 657389965"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161721/images/gd/btn_business.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161725id_/http://images-pw.secureserver.net/images/gd/lsb_gradient.gif": {
+    "http": {
+      "headers": {
+        "age": "10310",
+        "connection": "close",
+        "content-length": "962",
+        "date": "Wed, 02 Feb 2011 16:17:25 GMT",
+        "etag": "\"064a51d6dfc91:317\"",
+        "last-modified": "Fri, 05 Sep 2008 15:36:08 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659418118 657388332"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161725/images/gd/lsb_gradient.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202161743id_/http://images-pw.secureserver.net/images/gd/ad_hosting_noppc.gif": {
+    "http": {
+      "headers": {
+        "age": "10298",
+        "connection": "close",
+        "content-length": "5042",
+        "date": "Wed, 02 Feb 2011 16:17:43 GMT",
+        "etag": "\"072c23b2923c91:30d\"",
+        "last-modified": "Tue, 30 Sep 2008 18:20:36 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659422354 657393994"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202161743/images/gd/ad_hosting_noppc.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163253id_/http://images-pw.secureserver.net/images/gd/ad_gdauctions_noppc2.gif": {
+    "http": {
+      "headers": {
+        "age": "11228",
+        "connection": "close",
+        "content-length": "4084",
+        "date": "Wed, 02 Feb 2011 16:32:53 GMT",
+        "etag": "\"0d6dec7411cb1:31d\"",
+        "last-modified": "Mon, 21 Jun 2010 19:00:44 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659613837 657389914"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163253/images/gd/ad_gdauctions_noppc2.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163305id_/http://images-pw.secureserver.net/images/gd/btn_ssl.gif": {
+    "http": {
+      "headers": {
+        "age": "11226",
+        "connection": "close",
+        "content-length": "1162",
+        "date": "Wed, 02 Feb 2011 16:33:05 GMT",
+        "etag": "\"02c916dfc91:319\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659616385 657392743"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163305/images/gd/btn_ssl.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163315id_/http://images-pw.secureserver.net/images/ad_co__gppt03A.gif": {
+    "http": {
+      "headers": {
+        "age": "11047",
+        "connection": "close",
+        "content-length": "11689",
+        "date": "Wed, 02 Feb 2011 16:33:15 GMT",
+        "etag": "\"05c778ae9ecb1:316\"",
+        "last-modified": "Fri, 17 Dec 2010 17:19:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1018138865 1015930380"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163315/images/ad_co__gppt03A.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163325id_/http://images-pw.secureserver.net/images/gd/btn_email.gif": {
+    "http": {
+      "headers": {
+        "age": "11174",
+        "connection": "close",
+        "content-length": "664",
+        "date": "Wed, 02 Feb 2011 16:33:25 GMT",
+        "etag": "\"02c916dfc91:325\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1018141372 1015909831"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163325/images/gd/btn_email.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163335id_/http://images-pw.secureserver.net/images/ros_bob.gif": {
+    "http": {
+      "headers": {
+        "age": "11268",
+        "connection": "close",
+        "content-length": "10052",
+        "date": "Wed, 02 Feb 2011 16:33:35 GMT",
+        "etag": "\"051ccaa55a1cb1:317\"",
+        "last-modified": "Tue, 21 Dec 2010 21:26:02 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659622917 657390159"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163335/images/ros_bob.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163338id_/http://images-pw.secureserver.net/images/gd/img_arrows_todaysoffer.gif": {
+    "http": {
+      "headers": {
+        "age": "11187",
+        "connection": "close",
+        "content-length": "117",
+        "date": "Wed, 02 Feb 2011 16:33:38 GMT",
+        "etag": "\"08ce3da6cfc91:313\"",
+        "last-modified": "Fri, 05 Sep 2008 15:34:16 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1018144529 1015909986"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163338/images/gd/img_arrows_todaysoffer.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163427id_/http://images-pw.secureserver.net/images/gd/btn_domains.gif": {
+    "http": {
+      "headers": {
+        "age": "11345",
+        "connection": "close",
+        "content-length": "1036",
+        "date": "Wed, 02 Feb 2011 16:34:27 GMT",
+        "etag": "\"02c916dfc91:325\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659634510 657386194"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163427/images/gd/btn_domains.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163438id_/http://images-pw.secureserver.net/images/gd/btn_hosting.gif": {
+    "http": {
+      "headers": {
+        "age": "11267",
+        "connection": "close",
+        "content-length": "951",
+        "date": "Wed, 02 Feb 2011 16:34:38 GMT",
+        "etag": "\"02c916dfc91:31d\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1018158067 1015906323"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163438/images/gd/btn_hosting.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163448id_/http://images-pw.secureserver.net/images/gd/img_danica_2.jpg": {
+    "http": {
+      "headers": {
+        "age": "11231",
+        "connection": "close",
+        "content-length": "2666",
+        "date": "Wed, 02 Feb 2011 16:34:48 GMT",
+        "etag": "\"0eeea232923c91:319\"",
+        "last-modified": "Tue, 30 Sep 2008 18:19:56 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1018160211 1015914054"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163448/images/gd/img_danica_2.jpg",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163451id_/http://images-pw.secureserver.net/images/GDNonPPCTestBackgroundB.jpg": {
+    "http": {
+      "headers": {
+        "age": "11226",
+        "connection": "close",
+        "content-length": "86382",
+        "date": "Wed, 02 Feb 2011 16:34:51 GMT",
+        "etag": "\"04f2bb1fd9acb1:30d\"",
+        "last-modified": "Mon, 13 Dec 2010 19:41:10 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1018161030 1015915793"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163451/images/GDNonPPCTestBackgroundB.jpg",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202163500id_/http://images-pw.secureserver.net/images/gd/btn_sitebuilders.gif": {
+    "http": {
+      "headers": {
+        "age": "11289",
+        "connection": "close",
+        "content-length": "1079",
+        "date": "Wed, 02 Feb 2011 16:35:00 GMT",
+        "etag": "\"02c916dfc91:318\"",
+        "last-modified": "Fri, 05 Sep 2008 15:35:20 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "659641169 657402593"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110202163500/images/gd/btn_sitebuilders.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203000456id_/http://images-pw.secureserver.net/images/img_Searchsidebar_dotCOb.gif": {
+    "http": {
+      "headers": {
+        "age": "9783",
+        "connection": "close",
+        "content-length": "74895",
+        "date": "Thu, 03 Feb 2011 00:04:56 GMT",
+        "etag": "\"01283cc1a2cb1:316\"",
+        "last-modified": "Wed, 22 Dec 2010 17:58:12 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "664937460 663232534"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110203000456/images/img_Searchsidebar_dotCOb.gif",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203011840id_/http://images-pw.secureserver.net/images/pw_mp_search_bottom.png": {
+    "http": {
+      "headers": {
+        "age": "14037",
+        "connection": "close",
+        "content-length": "1113",
+        "date": "Thu, 03 Feb 2011 01:18:41 GMT",
+        "etag": "\"f66cad23d721cb1:451\"",
+        "last-modified": "Mon, 12 Jul 2010 15:30:21 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1024118517 1021795415"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110203011840/images/pw_mp_search_bottom.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203011842id_/http://images-pw.secureserver.net/images/pw_mp_search_dwnarrow.png": {
+    "http": {
+      "headers": {
+        "age": "14104",
+        "connection": "close",
+        "content-length": "661",
+        "date": "Thu, 03 Feb 2011 01:18:43 GMT",
+        "etag": "\"9c40c266be22cb1:451\"",
+        "last-modified": "Tue, 13 Jul 2010 19:05:47 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1024118825 1021782334"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110203011842/images/pw_mp_search_dwnarrow.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203011849id_/http://images-pw.secureserver.net/images/log_gd_3.gif": {
+    "http": {
+      "headers": {
+        "age": "14119",
+        "connection": "close",
+        "content-length": "3561",
+        "date": "Thu, 03 Feb 2011 01:18:49 GMT",
+        "etag": "\"426c5e98d7d5ca1:317\"",
+        "last-modified": "Tue, 06 Apr 2010 22:22:08 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1024119633 1021780612"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110203011849/images/log_gd_3.gif",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203011858id_/http://images-pw.secureserver.net/images/gd/49574_gdd_trialpay.gif": {
+    "http": {
+      "headers": {
+        "age": "14128",
+        "connection": "close",
+        "content-length": "8109",
+        "date": "Thu, 03 Feb 2011 01:18:59 GMT",
+        "etag": "\"01fd845a02dcb1:451\"",
+        "last-modified": "Tue, 27 Jul 2010 15:27:50 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1024120898 1021780720"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110203011858/images/gd/49574_gdd_trialpay.gif",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110204174308id_/http://images-pw.secureserver.net/images/btn_red_go.png": {
+    "http": {
+      "headers": {
+        "age": "1169",
+        "connection": "close",
+        "content-length": "2426",
+        "date": "Fri, 04 Feb 2011 17:43:08 GMT",
+        "etag": "\"80c4bc6b934bcb1:379\"",
+        "last-modified": "Fri, 03 Sep 2010 18:11:25 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "1045702076 1045470613"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110204174308/images/btn_red_go.png",
+    "used-by": [
+      {
+        "capture": "20110202125218",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205053611id_/http://images-pw.secureserver.net/images/tp200x80_5.gif": {
+    "http": {
+      "headers": {
+        "age": "388",
+        "connection": "close",
+        "content-length": "10408",
+        "date": "Sat, 05 Feb 2011 05:36:11 GMT",
+        "etag": "\"b02b9c37f62ec91:316\"",
+        "last-modified": "Wed, 15 Oct 2008 18:45:38 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.1 varnish",
+        "x-cache": "hit",
+        "x-powered-by": "ASP.NET",
+        "x-varnish": "693960741 693914407"
+      }
+    },
+    "path": "images-pw.secureserver.net/20110205053611/images/tp200x80_5.gif",
+    "used-by": [
+      {
+        "capture": "20110202125222",
+        "site": "itechnewstoday.com",
+        "url": "http://itechnewstoday.com/favicon.ico"
+      }
+    ]
+  }
+}

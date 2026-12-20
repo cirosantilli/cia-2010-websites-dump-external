@@ -1,0 +1,1096 @@
+{
+  "https://web.archive.org/web/20160213181828id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160213181828/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160214195038id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.ttf?v=4.4.0": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160214195038/new/common/webfonts/fontawesome/fontawesome-webfont.ttf%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160214214351id_/https://x.myspacecdn.com/new/common/images/user.png": {
+    "path": "x.myspacecdn.com/20160214214351/new/common/images/user.png",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215000850id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Search.gif": {
+    "path": "x.myspacecdn.com/20160215000850/new/common/images/ProgressIndicator-Search.gif",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215000850id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-4.svg": {
+    "path": "x.myspacecdn.com/20160215000850/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-4.svg",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021109id_/https://x.myspacecdn.com/new/common/css/sprite.498C9EC4A2F5223E59016B6F002A5489.min.css": {
+    "path": "x.myspacecdn.com/20160215021109/new/common/css/sprite.498C9EC4A2F5223E59016B6F002A5489.min.css",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021109id_/https://x.myspacecdn.com/new/common/images/user.png": {
+    "path": "x.myspacecdn.com/20160215021109/new/common/images/user.png",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021111id_/https://x.myspacecdn.com/new/common/images/mix.png": {
+    "path": "x.myspacecdn.com/20160215021111/new/common/images/mix.png",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021111id_/https://x.myspacecdn.com/new/common/js/global.E96CEE97EE0DAD8555F138732D741DFB.min.js": {
+    "path": "x.myspacecdn.com/20160215021111/new/common/js/global.E96CEE97EE0DAD8555F138732D741DFB.min.js",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021112id_/https://x.myspacecdn.com/new/common/css/authentication.AC36652D52C696F3F935A676B45DFC2D.min.css": {
+    "path": "x.myspacecdn.com/20160215021112/new/common/css/authentication.AC36652D52C696F3F935A676B45DFC2D.min.css",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021112id_/https://x.myspacecdn.com/new/common/images/album.jpg": {
+    "path": "x.myspacecdn.com/20160215021112/new/common/images/album.jpg",
+    "used-by": [
+      {
+        "capture": "20160215021111",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/js/global.E96CEE97EE0DAD8555F138732D741DFB.min.js"
+      },
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021112id_/https://x.myspacecdn.com/new/common/js/player.8CC8C5EA5F08CF80D071F89795A8F703.min.js": {
+    "path": "x.myspacecdn.com/20160215021112/new/common/js/player.8CC8C5EA5F08CF80D071F89795A8F703.min.js",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021113id_/https://x.myspacecdn.com/new/common/images/favicons/favicon.ico": {
+    "content_type": "image/x-icon",
+    "path": "x.myspacecdn.com/20160215021113/new/common/images/favicons/favicon.ico",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021113id_/https://x.myspacecdn.com/new/common/images/favicons/favicon.png": {
+    "path": "x.myspacecdn.com/20160215021113/new/common/images/favicons/favicon.png",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021113id_/https://x.myspacecdn.com/new/common/js/authentication.1FCB7A13AEFE32E49CAE5DB8AB257172.min.js": {
+    "path": "x.myspacecdn.com/20160215021113/new/common/js/authentication.1FCB7A13AEFE32E49CAE5DB8AB257172.min.js",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021113id_/https://x.myspacecdn.com/new/stream/js/caman.b46d87ffa3c91c9293ec5aa666d31fd0.js": {
+    "path": "x.myspacecdn.com/20160215021113/new/stream/js/caman.b46d87ffa3c91c9293ec5aa666d31fd0.js",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021114id_/https://x.myspacecdn.com/new/common/images/video.jpg": {
+    "path": "x.myspacecdn.com/20160215021114/new/common/images/video.jpg",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021115id_/https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css": {
+    "path": "x.myspacecdn.com/20160215021115/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215021115id_/https://x.myspacecdn.com/new/common/images/loading.gif": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20160215021115id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.woff2?v=4.4.0": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20160215023823id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-White.gif": {
+    "path": "x.myspacecdn.com/20160215023823/new/common/images/ProgressIndicator-White.gif",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Stream.gif": {
+    "path": "x.myspacecdn.com/20160215032719/new/common/images/ProgressIndicator-Stream.gif",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-3.woff",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-3.woff",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-3.woff",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-4.svg": {
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-4.svg",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-2.eot",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032719id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160215032719/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-3.woff",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/images/icons/success.png": {
+    "path": "x.myspacecdn.com/20160215032720/new/common/images/icons/success.png",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-2.eot",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-2.eot",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-4.svg": {
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-4.svg",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-2.eot",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-3.woff",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-2.eot",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.eot?v=4.4.0": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/fontawesome/fontawesome-webfont.eot%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.svg?v=4.4.0": {
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/fontawesome/fontawesome-webfont.svg%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032720id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.woff?v=4.4.0": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160215032720/new/common/webfonts/fontawesome/fontawesome-webfont.woff%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Black.gif": {
+    "path": "x.myspacecdn.com/20160215032721/new/common/images/ProgressIndicator-Black.gif",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/images/progressEndless.gif": {
+    "path": "x.myspacecdn.com/20160215032721/new/common/images/progressEndless.gif",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160215032721/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-4.svg": {
+    "path": "x.myspacecdn.com/20160215032721/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-4.svg",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-4.svg": {
+    "path": "x.myspacecdn.com/20160215032721/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-4.svg",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160215032721/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215032721id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160215032721/new/common/webfonts/fontawesome/fontawesome-webfont.eot",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215041334id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Catalog.gif": {
+    "path": "x.myspacecdn.com/20160215041334/new/common/images/ProgressIndicator-Catalog.gif",
+    "used-by": [
+      {
+        "capture": "20160215021115",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215053524id_/https://x.myspacecdn.com/new/homepage/css/homepage.B93CB39A17979E2A5A3206A2B8985B92.min.css": {
+    "path": "x.myspacecdn.com/20160215053524/new/homepage/css/homepage.B93CB39A17979E2A5A3206A2B8985B92.min.css",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215053525id_/https://x.myspacecdn.com/new/homepage/js/homepage.B4DCEB192D715F850248C7B6FE48F5E9.min.js": {
+    "path": "x.myspacecdn.com/20160215053525/new/homepage/js/homepage.B4DCEB192D715F850248C7B6FE48F5E9.min.js",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160215080555id_/https://x.myspacecdn.com/new/common/swf/APIPlayer.2.18.0.446.aa20ee73484c5d35259e71973c58747b.swf?enableBeacons=false": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160215080555/new/common/swf/APIPlayer.2.18.0.446.aa20ee73484c5d35259e71973c58747b.swf%3FenableBeacons=false",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160216213327id_/https://x.myspacecdn.com/new/common/swf/videoPlayer.74bbdd4cf8f3974ed0986ec1ed8fadc0.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160216213327/new/common/swf/videoPlayer.74bbdd4cf8f3974ed0986ec1ed8fadc0.swf",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160216213331id_/https://x.myspacecdn.com/new/common/swf/ZeroClipboard.9f4401cdc4405d0730362256b4c04cc0.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160216213331/new/common/swf/ZeroClipboard.9f4401cdc4405d0730362256b4c04cc0.swf",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160216213333id_/https://x.myspacecdn.com/new/common/swf/swfupload.3a1c6cc728dddc258091a601f28a9c12.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160216213333/new/common/swf/swfupload.3a1c6cc728dddc258091a601f28a9c12.swf",
+    "used-by": [
+      {
+        "capture": "20160215124731",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160222092125id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-4.svg": {
+    "path": "x.myspacecdn.com/20160222092125/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-4.svg",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160222155010id_/https://x.myspacecdn.com/new/stream/js/caman.b46d87ffa3c91c9293ec5aa666d31fd0.js": {
+    "path": "x.myspacecdn.com/20160222155010/new/stream/js/caman.b46d87ffa3c91c9293ec5aa666d31fd0.js",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160223122536id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160223122536/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-2.eot",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160223122537id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Stream.gif": {
+    "path": "x.myspacecdn.com/20160223122537/new/common/images/ProgressIndicator-Stream.gif",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224160804id_/https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css": {
+    "path": "x.myspacecdn.com/20160224160804/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224160804id_/https://x.myspacecdn.com/new/common/images/loading.gif": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20160224160804id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.woff2?v=4.4.0": {
+    "status": "missing-lookup-only",
+    "statusNotes": "The asset lookup recorded no usable capture. No direct HTTP response was retained for this URL."
+  },
+  "https://web.archive.org/web/20160224195052id_/https://x.myspacecdn.com/new/common/css/sprite.498C9EC4A2F5223E59016B6F002A5489.min.css": {
+    "path": "x.myspacecdn.com/20160224195052/new/common/css/sprite.498C9EC4A2F5223E59016B6F002A5489.min.css",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195053id_/https://x.myspacecdn.com/new/common/css/authentication.AC36652D52C696F3F935A676B45DFC2D.min.css": {
+    "path": "x.myspacecdn.com/20160224195053/new/common/css/authentication.AC36652D52C696F3F935A676B45DFC2D.min.css",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195053id_/https://x.myspacecdn.com/new/common/images/favicons/favicon.ico": {
+    "content_type": "image/x-icon",
+    "path": "x.myspacecdn.com/20160224195053/new/common/images/favicons/favicon.ico",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195100id_/https://x.myspacecdn.com/new/common/images/album.jpg": {
+    "path": "x.myspacecdn.com/20160224195100/new/common/images/album.jpg",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      },
+      {
+        "capture": "20160224195102",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/js/global.E96CEE97EE0DAD8555F138732D741DFB.min.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195102id_/https://x.myspacecdn.com/new/common/js/authentication.1FCB7A13AEFE32E49CAE5DB8AB257172.min.js": {
+    "path": "x.myspacecdn.com/20160224195102/new/common/js/authentication.1FCB7A13AEFE32E49CAE5DB8AB257172.min.js",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195102id_/https://x.myspacecdn.com/new/common/js/global.E96CEE97EE0DAD8555F138732D741DFB.min.js": {
+    "path": "x.myspacecdn.com/20160224195102/new/common/js/global.E96CEE97EE0DAD8555F138732D741DFB.min.js",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195102id_/https://x.myspacecdn.com/new/common/js/player.8CC8C5EA5F08CF80D071F89795A8F703.min.js": {
+    "path": "x.myspacecdn.com/20160224195102/new/common/js/player.8CC8C5EA5F08CF80D071F89795A8F703.min.js",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-2.eot",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-3.woff",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-4.svg": {
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Bold/b8ab2137-7902-43d7-8a1b-ffb76b3d8d77-4.svg",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-2.eot",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-3.woff",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-4.svg": {
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Light/b4f87ce4-3979-480f-987e-ef155763f8fe-4.svg",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-2.eot",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-3.woff",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-4.svg": {
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Medium/df10da2c-4862-4924-bd09-1f85ed8c1dd8-4.svg",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Regular/49025c72-39e1-415f-8ced-4d1f41787ca6-3.woff",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-1.ttf": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-1.ttf",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-2.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-2.eot",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-3.woff": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-3.woff",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-4.svg": {
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/Thin/98fedf04-c934-4a07-8429-4c8a1309d545-4.svg",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.eot": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/fontawesome/fontawesome-webfont.eot",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.eot?v=4.4.0": {
+    "content_type": "application/octet-stream",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/fontawesome/fontawesome-webfont.eot%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195103id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.woff?v=4.4.0": {
+    "content_type": "application/x-font-woff",
+    "path": "x.myspacecdn.com/20160224195103/new/common/webfonts/fontawesome/fontawesome-webfont.woff%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Black.gif": {
+    "path": "x.myspacecdn.com/20160224195104/new/common/images/ProgressIndicator-Black.gif",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Catalog.gif": {
+    "path": "x.myspacecdn.com/20160224195104/new/common/images/ProgressIndicator-Catalog.gif",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-White.gif": {
+    "path": "x.myspacecdn.com/20160224195104/new/common/images/ProgressIndicator-White.gif",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/images/icons/success.png": {
+    "path": "x.myspacecdn.com/20160224195104/new/common/images/icons/success.png",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/images/progressEndless.gif": {
+    "path": "x.myspacecdn.com/20160224195104/new/common/images/progressEndless.gif",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.svg?v=4.4.0": {
+    "path": "x.myspacecdn.com/20160224195104/new/common/webfonts/fontawesome/fontawesome-webfont.svg%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160224195104id_/https://x.myspacecdn.com/new/common/webfonts/fontawesome/fontawesome-webfont.ttf?v=4.4.0": {
+    "content_type": "text/html",
+    "path": "x.myspacecdn.com/20160224195104/new/common/webfonts/fontawesome/fontawesome-webfont.ttf%3Fv=4.4.0",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160225220703id_/https://x.myspacecdn.com/new/homepage/css/homepage.B93CB39A17979E2A5A3206A2B8985B92.min.css": {
+    "path": "x.myspacecdn.com/20160225220703/new/homepage/css/homepage.B93CB39A17979E2A5A3206A2B8985B92.min.css",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160225220714id_/https://x.myspacecdn.com/new/common/images/mix.png": {
+    "path": "x.myspacecdn.com/20160225220714/new/common/images/mix.png",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160225220720id_/https://x.myspacecdn.com/new/common/images/video.jpg": {
+    "path": "x.myspacecdn.com/20160225220720/new/common/images/video.jpg",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160225220746id_/https://x.myspacecdn.com/new/homepage/js/homepage.B4DCEB192D715F850248C7B6FE48F5E9.min.js": {
+    "path": "x.myspacecdn.com/20160225220746/new/homepage/js/homepage.B4DCEB192D715F850248C7B6FE48F5E9.min.js",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160225220823id_/https://x.myspacecdn.com/new/common/images/favicons/favicon.png": {
+    "path": "x.myspacecdn.com/20160225220823/new/common/images/favicons/favicon.png",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160226114909id_/https://x.myspacecdn.com/new/common/images/ProgressIndicator-Search.gif": {
+    "path": "x.myspacecdn.com/20160226114909/new/common/images/ProgressIndicator-Search.gif",
+    "used-by": [
+      {
+        "capture": "20160224160804",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://x.myspacecdn.com/new/common/css/global.2262EA1330B98484385F2F02D5558662.min.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160226171620id_/https://x.myspacecdn.com/new/common/swf/APIPlayer.2.18.0.446.aa20ee73484c5d35259e71973c58747b.swf?enableBeacons=false": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160226171620/new/common/swf/APIPlayer.2.18.0.446.aa20ee73484c5d35259e71973c58747b.swf%3FenableBeacons=false",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160226171622id_/https://x.myspacecdn.com/new/common/swf/videoPlayer.74bbdd4cf8f3974ed0986ec1ed8fadc0.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160226171622/new/common/swf/videoPlayer.74bbdd4cf8f3974ed0986ec1ed8fadc0.swf",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160226171623id_/https://x.myspacecdn.com/new/common/swf/ZeroClipboard.9f4401cdc4405d0730362256b4c04cc0.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160226171623/new/common/swf/ZeroClipboard.9f4401cdc4405d0730362256b4c04cc0.swf",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20160226171623id_/https://x.myspacecdn.com/new/common/swf/swfupload.3a1c6cc728dddc258091a601f28a9c12.swf": {
+    "content_type": "application/x-shockwave-flash",
+    "path": "x.myspacecdn.com/20160226171623/new/common/swf/swfupload.3a1c6cc728dddc258091a601f28a9c12.swf",
+    "used-by": [
+      {
+        "capture": "20160224160437",
+        "site": "classicalmusicboxonline.com",
+        "url": "https://myspace.com/"
+      }
+    ]
+  }
+}

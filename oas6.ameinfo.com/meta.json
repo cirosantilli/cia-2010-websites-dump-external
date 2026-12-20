@@ -1,0 +1,98 @@
+{
+  "https://web.archive.org/web/20110208074404id_/http://oas6.ameinfo.com/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss-ar/159/x91/AME/AME-Info_RSS_AR_Generic/2149730/125": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 07:44:04 GMT",
+        "expires": "Tue, 25 Apr 1995 09:30:27 -0700",
+        "p3p": "CP=\"NON NID PSAa PSDa OUR IND UNI COM NAV STA\",policyref=\"/w3c/p3p.xml\"",
+        "pragma": "no-cache",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "set-cookie": "NSC_d16efm_qppm_iuuq=ffffffff09419e5d45525d5f4f58455e445a4a423660;path=/"
+      }
+    },
+    "path": "oas6.ameinfo.com/20110208074404/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss-ar/159/x91/AME/AME-Info_RSS_AR_Generic/2149730/125",
+    "used-by": [
+      {
+        "capture": "20110210071155",
+        "site": "yourtechnologyguide.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ameinfo.com%2Frss%2Farabic%2F4.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110305231217id_/http://oas6.ameinfo.com/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss/159/x90/AME/AME-Info_RSS_Generic/AME-Info_RSS_Generic_px/125": {
+    "content_type": "image/gif",
+    "path": "oas6.ameinfo.com/20110305231217/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss/159/x90/AME/AME-Info_RSS_Generic/AME-Info_RSS_Generic_px/125",
+    "used-by": [
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130624190521",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110305231220id_/http://oas6.ameinfo.com/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss-ar/159/x91/AME/AME-Info_RSS_AR_Generic/2149730/125": {
+    "content_type": "image/gif",
+    "path": "oas6.ameinfo.com/20110305231220/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss-ar/159/x91/AME/AME-Info_RSS_AR_Generic/2149730/125",
+    "used-by": [
+      {
+        "capture": "20120207005921",
+        "site": "sayaara-auto.com",
+        "url": "http://sayaara-auto.com/news.php"
+      },
+      {
+        "capture": "20120207005921",
+        "site": "www.sayaara-auto.com",
+        "url": "http://www.sayaara-auto.com/news.php"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130528081609id_/http://oas6.ameinfo.com/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss/159/x90/AME/AME-Info_RSS_Generic/AME-Info_RSS_Generic_px/125": {
+    "original_url": "http://oas6.ameinfo.com/RealMedia/ads/Creatives/default/empty.gif",
+    "path": "oas6.ameinfo.com/20130528081609/RealMedia/ads/Creatives/default/empty.gif",
+    "used-by": [
+      {
+        "capture": "20130629232001",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130629232001",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      },
+      {
+        "capture": "20130701005801",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130701005801",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130906055844id_/http://oas6.ameinfo.com/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss/159/x90/AME/AME-Info_RSS_Generic/AME-Info_RSS_Generic_px/125": {
+    "content_type": "image/gif",
+    "path": "oas6.ameinfo.com/20130906055844/RealMedia/ads/adstream_lx.ads/ameinfo.com/rss/159/x90/AME/AME-Info_RSS_Generic/AME-Info_RSS_Generic_px/125",
+    "used-by": [
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/"
+      },
+      {
+        "capture": "20130806164333",
+        "site": "worldfinancetoday.net",
+        "url": "http://worldfinancetoday.net/index.html"
+      }
+    ]
+  }
+}

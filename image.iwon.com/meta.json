@@ -1,0 +1,192 @@
+{
+  "https://web.archive.org/web/20020124044602id_/http://image.iwon.com/images/affiliates/sports_top.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=276452433",
+        "connection": "close",
+        "content-length": "1558",
+        "date": "Thu, 24 Jan 2002 04:45:57 GMT",
+        "etag": "\"3c4b-616-39fde2d6\"",
+        "expires": "Thu, 28 Oct 2010 21:06:30 GMT",
+        "last-modified": "Mon, 30 Oct 2000 21:06:30 GMT",
+        "server": "Apache/1.3.20 (Unix)"
+      }
+    },
+    "path": "image.iwon.com/20020124044602/images/affiliates/sports_top.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20030401050143id_/http://image.iwon.com/images/affiliates/sports_search.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=239126694",
+        "connection": "close",
+        "content-length": "920",
+        "date": "Tue, 01 Apr 2003 05:01:35 GMT",
+        "etag": "\"3c4a-398-3e7de180\"",
+        "expires": "Thu, 28 Oct 2010 21:06:30 GMT",
+        "last-modified": "Mon, 30 Oct 2000 21:06:30 GMT",
+        "server": "Apache/2.0.43 (Unix)"
+      }
+    },
+    "path": "image.iwon.com/20030401050143/images/affiliates/sports_search.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20030401052645id_/http://image.iwon.com/images/affiliates/whitepages_top.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=239125196",
+        "connection": "close",
+        "content-length": "4033",
+        "date": "Tue, 01 Apr 2003 05:26:38 GMT",
+        "etag": "\"3c6f-fc1-3eca2cc0\"",
+        "expires": "Thu, 28 Oct 2010 21:06:35 GMT",
+        "last-modified": "Mon, 30 Oct 2000 21:06:35 GMT",
+        "server": "Apache/2.0.43 (Unix)"
+      }
+    },
+    "path": "image.iwon.com/20030401052645/images/affiliates/whitepages_top.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20030401054340id_/http://image.iwon.com/images/affiliates/yellow_top.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=239124181",
+        "connection": "close",
+        "content-length": "1847",
+        "date": "Tue, 01 Apr 2003 05:43:33 GMT",
+        "etag": "\"3c71-737-3eca2cc0\"",
+        "expires": "Thu, 28 Oct 2010 21:06:35 GMT",
+        "last-modified": "Mon, 30 Oct 2000 21:06:35 GMT",
+        "server": "Apache/2.0.43 (Unix)"
+      }
+    },
+    "path": "image.iwon.com/20030401054340/images/affiliates/yellow_top.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20180305104518id_/http://image.iwon.com/images/affiliates/sports_mid.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=0",
+        "connection": "close",
+        "content-length": "347",
+        "date": "Mon, 05 Mar 2018 10:45:18 GMT",
+        "etag": "\"7f2106-15b-374e23e6e9f40\"",
+        "expires": "Mon, 05 Mar 2018 10:45:18 GMT",
+        "last-modified": "Mon, 30 Oct 2000 21:06:29 GMT",
+        "set-cookie": "TS01c83c4e=014986354736e86761e712e43a0c1cb7f063a9d3507607acf40d4616086c2164a015c3fdf4; Path=/"
+      }
+    },
+    "path": "image.iwon.com/20180305104518/images/affiliates/sports_mid.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  }
+}

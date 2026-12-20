@@ -1,0 +1,1494 @@
+{
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48591/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48592/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48593/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48594/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48595/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48596/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48597/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48598/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48599/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110203072236id_/http://www.ag.ru/i/files/48600/01.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19746.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3472",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 27 Jan 2011 09:20:14 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19746.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19747.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "2525",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 27 Jan 2011 19:00:26 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19747.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19748.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "2025",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 27 Jan 2011 19:03:05 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19748.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19749.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4753",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Fri, 28 Jan 2011 21:47:01 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19749.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19750.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4816",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Mon, 31 Jan 2011 22:32:56 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19750.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19751.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3028",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 04:31:12 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19751.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132729id_/http://www.ag.ru/i/news/19752.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4851",
+        "date": "Wed, 29 May 2013 13:27:29 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 11:33:56 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132729/i/news/19752.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132730id_/http://www.ag.ru/i/news/19744.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4699",
+        "date": "Wed, 29 May 2013 13:27:30 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 25 Jan 2011 16:27:57 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132730/i/news/19744.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132730id_/http://www.ag.ru/i/news/19745.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4613",
+        "date": "Wed, 29 May 2013 13:27:30 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 25 Jan 2011 19:45:15 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132730/i/news/19745.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132732id_/http://www.ag.ru/i/news/19743.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "2964",
+        "date": "Wed, 29 May 2013 13:27:31 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 25 Jan 2011 11:28:14 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132732/i/news/19743.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132734id_/http://www.ag.ru/i/news/19739.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "1780",
+        "date": "Wed, 29 May 2013 13:27:34 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 21:46:08 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132734/i/news/19739.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132734id_/http://www.ag.ru/i/news/19740.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "1925",
+        "date": "Wed, 29 May 2013 13:27:34 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 21:58:29 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132734/i/news/19740.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132734id_/http://www.ag.ru/i/news/19741.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4650",
+        "date": "Wed, 29 May 2013 13:27:34 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 22:06:04 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132734/i/news/19741.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132734id_/http://www.ag.ru/i/news/19742.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "1702",
+        "date": "Wed, 29 May 2013 13:27:34 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 22:24:53 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132734/i/news/19742.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132735id_/http://www.ag.ru/i/news/19735.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4466",
+        "date": "Wed, 29 May 2013 13:27:35 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 06:51:49 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132735/i/news/19735.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132735id_/http://www.ag.ru/i/news/19736.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4309",
+        "date": "Wed, 29 May 2013 13:27:35 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 21:21:01 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132735/i/news/19736.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132735id_/http://www.ag.ru/i/news/19737.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "1771",
+        "date": "Wed, 29 May 2013 13:27:35 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 21:41:56 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132735/i/news/19737.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132735id_/http://www.ag.ru/i/news/19738.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "2408",
+        "date": "Wed, 29 May 2013 13:27:34 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Thu, 20 Jan 2011 21:44:24 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132735/i/news/19738.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132737id_/http://www.ag.ru/i/news/19733.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4868",
+        "date": "Wed, 29 May 2013 13:27:37 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 19 Jan 2011 04:57:31 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132737/i/news/19733.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132737id_/http://www.ag.ru/i/news/19734.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3414",
+        "date": "Wed, 29 May 2013 13:27:37 GMT",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 19 Jan 2011 18:47:57 GMT",
+        "server": "nginx"
+      }
+    },
+    "path": "www.ag.ru/20130529132737/i/news/19734.png",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132737id_/http://www.ag.ru/thumbs/20691/6s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4742",
+        "date": "Wed, 29 May 2013 13:27:36 GMT",
+        "etag": "\"7db2c9-1286-4d49ca1c\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 21:18:20 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132737/thumbs/20691/6s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132739id_/http://www.ag.ru/thumbs/20675/29s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3998",
+        "date": "Wed, 29 May 2013 13:27:39 GMT",
+        "etag": "\"7da6aa-f9e-4d498987\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:42:47 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132739/thumbs/20675/29s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132740id_/http://www.ag.ru/thumbs/16323/58s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4981",
+        "date": "Wed, 29 May 2013 13:27:40 GMT",
+        "etag": "\"7866ee-1375-4d498948\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:41:44 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132740/thumbs/16323/58s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132743id_/http://www.ag.ru/thumbs/20242/37s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4094",
+        "date": "Wed, 29 May 2013 13:27:42 GMT",
+        "etag": "\"7d04b3-ffe-4d49882d\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:37:01 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132743/thumbs/20242/37s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132744id_/http://www.ag.ru/thumbs/19545/30s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4057",
+        "date": "Wed, 29 May 2013 13:27:44 GMT",
+        "etag": "\"7c3de7-fd9-4d4988ed\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:40:13 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132744/thumbs/19545/30s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132744id_/http://www.ag.ru/thumbs/20113/18s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3617",
+        "date": "Wed, 29 May 2013 13:27:44 GMT",
+        "etag": "\"7ce0f1-e21-4d498531\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:24:17 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132744/thumbs/20113/18s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132744id_/http://www.ag.ru/thumbs/20238/27s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3725",
+        "date": "Wed, 29 May 2013 13:27:44 GMT",
+        "etag": "\"7d032d-e8d-4d49855f\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:25:03 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132744/thumbs/20238/27s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132744id_/http://www.ag.ru/thumbs/21256/43s-r.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4406",
+        "date": "Wed, 29 May 2013 13:27:44 GMT",
+        "etag": "\"7e479f-1136-4d485dbc\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 19:23:40 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132744/thumbs/21256/43s-r.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132746id_/http://www.ag.ru/thumbs/21410/7s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5254",
+        "date": "Wed, 29 May 2013 13:27:46 GMT",
+        "etag": "\"7e74ff-1486-4d49844c\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:20:28 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132746/thumbs/21410/7s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132749id_/http://www.ag.ru/thumbs/21114/6s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4526",
+        "date": "Wed, 29 May 2013 13:27:49 GMT",
+        "etag": "\"7e2cbd-11ae-4d498418\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:19:36 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132749/thumbs/21114/6s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132750id_/http://www.ag.ru/thumbs/20378/33s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5437",
+        "date": "Wed, 29 May 2013 13:27:50 GMT",
+        "etag": "\"7d2c7e-153d-4d497f59\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 15:59:21 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132750/thumbs/20378/33s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132750id_/http://www.ag.ru/thumbs/20684/15s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5307",
+        "date": "Wed, 29 May 2013 13:27:50 GMT",
+        "etag": "\"7dae87-14bb-4d498392\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 16:17:22 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132750/thumbs/20684/15s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132751id_/http://www.ag.ru/thumbs/17147/439s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4265",
+        "date": "Wed, 29 May 2013 13:27:50 GMT",
+        "etag": "\"79b153-10a9-4d497d31\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 15:50:09 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132751/thumbs/17147/439s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132751id_/http://www.ag.ru/thumbs/18764/89s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "2825",
+        "date": "Wed, 29 May 2013 13:27:51 GMT",
+        "etag": "\"7bb64e-b09-4d4867ac\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 20:06:04 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132751/thumbs/18764/89s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132751id_/http://www.ag.ru/thumbs/21053/16s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5578",
+        "date": "Wed, 29 May 2013 13:27:50 GMT",
+        "etag": "\"7e1859-15ca-4d497f22\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 15:58:26 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132751/thumbs/21053/16s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132754id_/http://www.ag.ru/thumbs/21357/14s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4855",
+        "date": "Wed, 29 May 2013 13:27:54 GMT",
+        "etag": "\"7e6535-12f7-4d485c7a\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 19:18:18 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132754/thumbs/21357/14s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132754id_/http://www.ag.ru/thumbs/21414/7s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4603",
+        "date": "Wed, 29 May 2013 13:27:54 GMT",
+        "etag": "\"7e774b-11fb-4d485c43\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 19:17:23 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132754/thumbs/21414/7s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132800id_/http://www.ag.ru/thumbs/20759/67s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "6040",
+        "date": "Wed, 29 May 2013 13:28:00 GMT",
+        "etag": "\"7dc3af-1798-4d497d79\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 15:51:21 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132800/thumbs/20759/67s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132801id_/http://www.ag.ru/thumbs/21377/4s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4146",
+        "date": "Wed, 29 May 2013 13:28:00 GMT",
+        "etag": "\"7e69eb-1032-4d4857a5\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:57:41 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132801/thumbs/21377/4s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132801id_/http://www.ag.ru/thumbs/21435/4s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4795",
+        "date": "Wed, 29 May 2013 13:28:00 GMT",
+        "etag": "\"7e79fa-12bb-4d48573b\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:55:55 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132801/thumbs/21435/4s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132802id_/http://www.ag.ru/thumbs/21437/4s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3503",
+        "date": "Wed, 29 May 2013 13:28:02 GMT",
+        "etag": "\"7e7b75-daf-4d4856a8\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:53:28 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132802/thumbs/21437/4s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132805id_/http://www.ag.ru/thumbs/19971/28s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4199",
+        "date": "Wed, 29 May 2013 13:28:05 GMT",
+        "etag": "\"7cb0b9-1067-4d48568c\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:53:00 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132805/thumbs/19971/28s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132805id_/http://www.ag.ru/thumbs/21340/9s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4246",
+        "date": "Wed, 29 May 2013 13:28:05 GMT",
+        "etag": "\"7e52ca-1096-4d48560c\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:50:52 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132805/thumbs/21340/9s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132806id_/http://www.ag.ru/thumbs/17848/1s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5186",
+        "date": "Wed, 29 May 2013 13:28:05 GMT",
+        "etag": "\"7aab5b-1442-4d4855c2\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:49:38 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132806/thumbs/17848/1s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132810id_/http://www.ag.ru/thumbs/20858/14s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5543",
+        "date": "Wed, 29 May 2013 13:28:10 GMT",
+        "etag": "\"7df1c6-15a7-4d485204\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:33:40 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132810/thumbs/20858/14s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132810id_/http://www.ag.ru/thumbs/21392/9s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "7456",
+        "date": "Wed, 29 May 2013 13:28:10 GMT",
+        "etag": "\"7e728e-1d20-4d4851c5\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:32:37 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.83:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132810/thumbs/21392/9s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132812id_/http://www.ag.ru/thumbs/4338/08s-r.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "4115",
+        "date": "Wed, 29 May 2013 13:28:12 GMT",
+        "etag": "\"809bb5-1013-3eafe184\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 30 Apr 2003 14:45:24 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.84:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132812/thumbs/4338/08s-r.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132815id_/http://www.ag.ru/thumbs/20906/67s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "5408",
+        "date": "Wed, 29 May 2013 13:28:15 GMT",
+        "etag": "\"7dfd5a-1520-4d497e07\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Wed, 02 Feb 2011 15:53:43 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132815/thumbs/20906/67s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132817id_/http://www.ag.ru/i/files/48598/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:17 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132817id_/http://www.ag.ru/i/files/48599/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:17 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132817id_/http://www.ag.ru/i/files/48600/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:17 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132817id_/http://www.ag.ru/thumbs/21260/5s.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "3977",
+        "date": "Wed, 29 May 2013 13:28:16 GMT",
+        "etag": "\"7e4851-f89-4d484fe3\"",
+        "keep-alive": "timeout=50",
+        "last-modified": "Tue, 01 Feb 2011 18:24:35 GMT",
+        "server": "nginx",
+        "x-proxy-host": "81.19.76.82:80"
+      }
+    },
+    "path": "www.ag.ru/20130529132817/thumbs/21260/5s.jpg",
+    "used-by": [
+      {
+        "capture": "20110203072236",
+        "site": "moyistochnikonlaynovykhigr.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      },
+      {
+        "capture": "20110203072236",
+        "site": "myonlinegamesource.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.ag.ru%2Frss%2Fag.xml&chan=title&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130529132819id_/http://www.ag.ru/i/files/48597/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:18 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132821id_/http://www.ag.ru/i/files/48595/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:21 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132821id_/http://www.ag.ru/i/files/48596/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:21 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132823id_/http://www.ag.ru/i/files/48593/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:23 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132824id_/http://www.ag.ru/i/files/48592/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:24 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132824id_/http://www.ag.ru/i/files/48594/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:23 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130529132826id_/http://www.ag.ru/i/files/48591/01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "162",
+        "date": "Wed, 29 May 2013 13:28:26 GMT",
+        "keep-alive": "timeout=50",
+        "server": "nginx",
+        "vary": "Accept-Encoding"
+      },
+      "status": 404
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "https://web.archive.org/web/20130715182411id_/http://domain.whois.co.kr/forward/css/style_new.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4699",
+        "date": "Mon, 15 Jul 2013 18:24:11 GMT",
+        "etag": "\"2007a434-125b-4e096925b0f00\"",
+        "last-modified": "Wed, 03 Jul 2013 07:40:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "domain.whois.co.kr/20130715182411/forward/css/style_new.css",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182414id_/http://domain.whois.co.kr/forward/img2/parking_main_bg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "42997",
+        "date": "Mon, 15 Jul 2013 18:24:14 GMT",
+        "etag": "\"1c00abe8-a7f5-4e009770534c0\"",
+        "last-modified": "Wed, 26 Jun 2013 07:19:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "domain.whois.co.kr/20130715182414/forward/img2/parking_main_bg.jpg",
+    "used-by": [
+      {
+        "capture": "20130715182411",
+        "site": "worldnewscenter.net",
+        "url": "http://domain.whois.co.kr/forward/css/style_new.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130715182414id_/http://domain.whois.co.kr/forward/img2/parking_top_bg.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1244",
+        "date": "Mon, 15 Jul 2013 18:24:14 GMT",
+        "etag": "\"1c00abe6-4dc-4e00946067b40\"",
+        "last-modified": "Wed, 26 Jun 2013 07:05:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "domain.whois.co.kr/20130715182414/forward/img2/parking_top_bg.gif",
+    "used-by": [
+      {
+        "capture": "20130715182411",
+        "site": "worldnewscenter.net",
+        "url": "http://domain.whois.co.kr/forward/css/style_new.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130829164351id_/http://domain.whois.co.kr/js/search/domainsearch_utf.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13499",
+        "date": "Thu, 29 Aug 2013 16:43:50 GMT",
+        "etag": "\"34004120-34bb-4e3298649f240\"",
+        "last-modified": "Mon, 05 Aug 2013 01:49:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "domain.whois.co.kr/20130829164351/js/search/domainsearch_utf.js",
+    "used-by": [
+      {
+        "capture": "20130720220730",
+        "site": "worldnewscenter.net",
+        "url": "http://whoisdomain.kr/forward/"
+      }
+    ]
+  }
+}

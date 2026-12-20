@@ -1,0 +1,100 @@
+{
+  "https://web.archive.org/web/20110210171406id_/http://img.antaranews.com/new/2011/01/thumb/20110131103520wapres.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5412",
+        "date": "Thu, 10 Feb 2011 16:55:29 GMT",
+        "etag": "\"58bd4-1524-49b1bfa439d00\"",
+        "last-modified": "Mon, 31 Jan 2011 03:26:12 GMT",
+        "server": "Apache/2.0.52 (Red Hat)",
+        "vary": "User-Agent"
+      }
+    },
+    "path": "img.antaranews.com/20110210171406/new/2011/01/thumb/20110131103520wapres.jpg",
+    "used-by": [
+      {
+        "capture": "20110131201652",
+        "site": "segomonews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.antaranews.com%2Fen%2Frss%2Fnews.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120529052333id_/http://img.antaranews.com/new/2011/01/thumb/20110118021131nuklir-reaktor-rk.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "6657",
+        "date": "Tue, 29 May 2012 04:52:20 GMT",
+        "expires": "Thu, 28 Jun 2012 04:52:20 GMT",
+        "last-modified": "Tue, 18 Jan 2011 07:05:02 GMT",
+        "server": "Apache/2.0.52 (Red Hat)"
+      }
+    },
+    "path": "img.antaranews.com/20120529052333/new/2011/01/thumb/20110118021131nuklir-reaktor-rk.jpg",
+    "used-by": [
+      {
+        "capture": "20110131201652",
+        "site": "segomonews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.antaranews.com%2Fen%2Frss%2Fnews.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220531203218id_/http://img.antaranews.com/new/2011/01/thumb/20110119125445grebegmulud200308-2.jpg": {
+    "original_url": "https://img.antaranews.com/new/2011/01/thumb/20110119125445grebegmulud200308-2.jpg",
+    "path": "img.antaranews.com/20220531203218/new/2011/01/thumb/20110119125445grebegmulud200308-2.jpg",
+    "used-by": [
+      {
+        "capture": "20110131201652",
+        "site": "segomonews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.antaranews.com%2Fen%2Frss%2Fnews.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220531203218id_/https://img.antaranews.com/new/2011/01/thumb/20110119125445grebegmulud200308-2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=5184000, public",
+        "connection": "keep-alive",
+        "content-length": "9238",
+        "date": "Tue, 31 May 2022 20:32:18 GMT",
+        "etag": "\"4d35d25b-2416\"",
+        "expires": "Sat, 30 Jul 2022 20:32:18 GMT",
+        "last-modified": "Tue, 18 Jan 2011 17:48:11 GMT",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20220531203219id_/http://img.antaranews.com/new/2011/01/thumb/20110131022031menko-kesra3.jpg": {
+    "original_url": "https://img.antaranews.com/new/2011/01/thumb/20110131022031menko-kesra3.jpg",
+    "path": "img.antaranews.com/20220531203219/new/2011/01/thumb/20110131022031menko-kesra3.jpg",
+    "used-by": [
+      {
+        "capture": "20110131201652",
+        "site": "segomonews.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.antaranews.com%2Fen%2Frss%2Fnews.xml&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220531203219id_/https://img.antaranews.com/new/2011/01/thumb/20110131022031menko-kesra3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "cache-control": "max-age=5184000, public",
+        "connection": "keep-alive",
+        "content-length": "5788",
+        "date": "Tue, 31 May 2022 20:32:11 GMT",
+        "etag": "\"4d466099-169c\"",
+        "expires": "Sat, 30 Jul 2022 20:32:11 GMT",
+        "last-modified": "Mon, 31 Jan 2011 07:11:21 GMT",
+        "vary": "Accept-Encoding"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "https://web.archive.org/web/20110203080130id_/http://banners.wunderground.com/weathersticker/infobox_both/language/www/global/stations/67774.gif": {
+    "path": "banners.wunderground.com/20110203080130/weathersticker/infobox_both/language/www/global/stations/67774.gif",
+    "used-by": [
+      {
+        "capture": "20110203041325",
+        "site": "financecentraltoday.com",
+        "url": "http://financecentraltoday.com/"
+      },
+      {
+        "capture": "20110203041325",
+        "site": "financecentraltoday.com",
+        "url": "http://financecentraltoday.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110208181448id_/http://banners.wunderground.com/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 18:14:48 GMT",
+        "expires": "Tue, 08 Feb 2011 18:19:48 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.4.0"
+      }
+    },
+    "path": "banners.wunderground.com/20110208181448/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif",
+    "used-by": [
+      {
+        "capture": "20110207130519",
+        "site": "all-futbol.com",
+        "url": "http://all-futbol.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130817104709id_/http://banners.wunderground.com/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 17 Aug 2013 10:47:09 GMT",
+        "expires": "Sat, 17 Aug 2013 10:52:09 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/5.3.2"
+      }
+    },
+    "path": "banners.wunderground.com/20130817104709/weathersticker/gizmotimetemp_both/language/arabic/global/stations/40080.gif",
+    "used-by": [
+      {
+        "capture": "20130522120613",
+        "site": "all-futbol.com",
+        "url": "http://all-futbol.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130906203805id_/http://banners.wunderground.com/weathersticker/infobox_both/language/www/global/stations/67774.gif": {
+    "path": "banners.wunderground.com/20130906203805/weathersticker/infobox_both/language/www/global/stations/67774.gif",
+    "used-by": [
+      {
+        "capture": "20130530201236",
+        "site": "financecentraltoday.com",
+        "url": "http://financecentraltoday.com/"
+      },
+      {
+        "capture": "20130530201236",
+        "site": "financecentraltoday.com",
+        "url": "http://financecentraltoday.com/index.html"
+      },
+      {
+        "capture": "20130903020217",
+        "site": "financecentraltoday.com",
+        "url": "http://financecentraltoday.com/index.php"
+      }
+    ]
+  }
+}

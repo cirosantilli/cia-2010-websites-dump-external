@@ -1,0 +1,40 @@
+{
+  "https://web.archive.org/web/20110107174352id_/http://googleads.g.doubleclick.net/pagead/viewthroughconversion/1034849195/?label=8S5GCM2mtwIQq5e67QM&amp;guid=ON&amp;script=0&ctc_id=CAIVAgAAAB0CAAAA&ct_cookie_present=false": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "content-length": "42",
+        "date": "Fri, 07 Jan 2011 17:43:52 GMT",
+        "expires": "Fri, 01 Jan 1990 00:00:00 GMT",
+        "p3p": "policyref=\"http://googleads.g.doubleclick.net/pagead/gcn_p3p_.xml\", CP=\"CURa ADMa DEVa TAIo PSAo PSDo OUR IND UNI PUR INT DEM STA PRE COM NAV OTC NOI DSP COR\"",
+        "pragma": "no-cache",
+        "server": "cafe",
+        "x-content-type-options": "nosniff",
+        "x-xss-protection": "1; mode=block"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110107174352id_/http://segment-pixel.invitemedia.com/pixel?code=TechCons&partnerID=167&key=segment": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "date": "Fri, 07 Jan 2011 17:43:52 GMT",
+        "expires": "Fri, 07-Jan-2011 17:43:32 GMT",
+        "p3p": "policyref=\"/w3c/p3p.xml\", CP=\"OTI DSP COR ADMo TAIo PSAo PSDo CONo OUR SAMo OTRo STP UNI PUR COM NAV INT DEM STA PRE LOC\"",
+        "pragma": "no-cache",
+        "server": "IM BidManager",
+        "set-cookie": "segments=12501|22634|12523|12499|24260|12529|3865|24263|23704; Domain=invitemedia.com; expires=Sat, 07-Jan-2012 17:43:52 GMT; Path=/"
+      },
+      "status": 302
+    },
+    "original_url": "http://googleads.g.doubleclick.net/pagead/viewthroughconversion/1034849195/?label=8S5GCM2mtwIQq5e67QM&amp;guid=ON&amp;script=0&ctc_id=CAIVAgAAAB0CAAAA&ct_cookie_present=false",
+    "path": "googleads.g.doubleclick.net/20110107174352/pagead/viewthroughconversion/1034849195/index.gif%3Flabel=8S5GCM2mtwIQq5e67QM&amp;guid=ON&amp;script=0&ctc_id=CAIVAgAAAB0CAAAA&ct_cookie_present=false",
+    "used-by": [
+      {
+        "capture": "20101231171248",
+        "site": "guidetoelectronics.net",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Ffeeds.pcworld.com%2Fpcworld%2Fphones&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

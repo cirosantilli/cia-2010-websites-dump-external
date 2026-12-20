@@ -1,0 +1,342 @@
+{
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/01/27/Jimmy-Choo-springsummer-2011-12.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Accessorize-Rock-Star-Volumising-Mascara-5.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Sky-Living-Logo-6.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Sky-Player-Americas-Next-Top-Model-Season-15-Ep-5-Karolina-Kurkova-MEDIUMSQUARE.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Topshop-stone-wristband-010211-3.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Bones-6-Ep-5-David-Boreanaz-Emily-Deschanel-2211-6.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Christopher-Kane-spring-2011-1.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Greys-Anatomy-7-Dempsey-Pompeo-2211-6.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/JLS-and-Alexandra-Burke-8.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Jennifer-Lopez-211-16.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Myleene-Klass-211-5.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Nicky-Hilton-0211-4.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Nicole-Richie-0210-2.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Rachel-Bilson-0211-3.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202170303id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Supernatural-season-six-7.jpg": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110203000546id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Messy-Splits-From-The-Stars-7.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "50207",
+        "cache-control": "public, s-maxage=604800, max-age=604800",
+        "connection": "close",
+        "content-length": "14228",
+        "date": "Thu, 03 Feb 2011 00:05:46 GMT",
+        "etag": "\"pvf0cb260c2dfa4d5391acde47285f5cd1\"",
+        "expires": "Wed, 09 Feb 2011 10:10:33 GMT",
+        "last-modified": "Tue, 01 Feb 2011 17:47:06 GMT",
+        "server": "Jetty(6.1.26)",
+        "x-pvinfo": "[S11101.C68812.A75929.RA0.G4621E.U267B64FA].[OT/images.OG/images]",
+        "x-site-resolution": "SHOWBIZ: cached site for origin.entertainment.sky.com"
+      }
+    },
+    "path": "media.entertainment.sky.com/20110203000546/image/unscaled/2011/02/01/Messy-Splits-From-The-Stars-7.jpg",
+    "used-by": [
+      {
+        "capture": "20110202170303",
+        "site": "show-dustry.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fshowbiz.sky.com%2Fshowbiz%2Frss%2Farticle%2F0%2C%2C50000-1-100%2C00.xml&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203000722id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Michelle-Bass-0211-9.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "52586",
+        "cache-control": "public, s-maxage=604800, max-age=604800",
+        "connection": "close",
+        "content-length": "12226",
+        "date": "Thu, 03 Feb 2011 00:07:22 GMT",
+        "etag": "\"pv116f1ef57caeb019ea317405210dda87\"",
+        "expires": "Wed, 09 Feb 2011 09:32:26 GMT",
+        "last-modified": "Wed, 02 Feb 2011 09:00:04 GMT",
+        "server": "Jetty(6.1.26)",
+        "x-pvinfo": "[S11101.C68812.A75929.RA0.G4621E.U6F567379].[OT/images.OG/images]",
+        "x-site-resolution": "SHOWBIZ: cached site for origin.entertainment.sky.com"
+      }
+    },
+    "path": "media.entertainment.sky.com/20110203000722/image/unscaled/2011/02/02/Michelle-Bass-0211-9.jpg",
+    "used-by": [
+      {
+        "capture": "20110202170303",
+        "site": "show-dustry.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fshowbiz.sky.com%2Fshowbiz%2Frss%2Farticle%2F0%2C%2C50000-1-100%2C00.xml&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203000923id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Mariah-Carey-2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "56671",
+        "cache-control": "public, s-maxage=604800, max-age=604800",
+        "connection": "close",
+        "content-length": "14303",
+        "date": "Thu, 03 Feb 2011 00:09:23 GMT",
+        "etag": "\"pv5228c0e1454d872937e5652f893cc4d9\"",
+        "expires": "Wed, 09 Feb 2011 08:24:52 GMT",
+        "last-modified": "Wed, 02 Feb 2011 07:45:48 GMT",
+        "server": "Jetty(6.1.22)",
+        "x-pvinfo": "[S10101.C68812.A75929.RA0.G4621E.U9128650].[OT/images.OG/images]",
+        "x-site-resolution": "SHOWBIZ: cached site for origin.entertainment.sky.com"
+      }
+    },
+    "path": "media.entertainment.sky.com/20110203000923/image/unscaled/2011/02/02/Mariah-Carey-2.jpg",
+    "used-by": [
+      {
+        "capture": "20110202170303",
+        "site": "show-dustry.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fshowbiz.sky.com%2Fshowbiz%2Frss%2Farticle%2F0%2C%2C50000-1-100%2C00.xml&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203102109id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Paris-Hilton-0211-3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "62567",
+        "cache-control": "public, s-maxage=604800, max-age=604800",
+        "connection": "close",
+        "content-length": "10282",
+        "date": "Thu, 03 Feb 2011 10:21:09 GMT",
+        "etag": "\"pv551cb661f6b963973cbf64bc51f0aabf\"",
+        "expires": "Wed, 09 Feb 2011 17:00:49 GMT",
+        "last-modified": "Wed, 02 Feb 2011 16:36:12 GMT",
+        "server": "Jetty(6.1.26)",
+        "x-pvinfo": "[S11101.C68812.A75929.RA0.G4621E.U1F3EF122].[OT/images.OG/images]",
+        "x-site-resolution": "SHOWBIZ: cached site for origin.entertainment.sky.com"
+      }
+    },
+    "path": "media.entertainment.sky.com/20110203102109/image/unscaled/2011/02/02/Paris-Hilton-0211-3.jpg",
+    "used-by": [
+      {
+        "capture": "20110202170303",
+        "site": "show-dustry.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fshowbiz.sky.com%2Fshowbiz%2Frss%2Farticle%2F0%2C%2C50000-1-100%2C00.xml&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203102209id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Peaches-Geldof-0211-3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "87489",
+        "cache-control": "public, s-maxage=604800, max-age=604800",
+        "connection": "close",
+        "content-length": "13233",
+        "date": "Thu, 03 Feb 2011 10:22:09 GMT",
+        "etag": "\"pvce8f3fea0fa70d7e3f172d77a9fc0813\"",
+        "expires": "Wed, 09 Feb 2011 10:07:22 GMT",
+        "last-modified": "Wed, 02 Feb 2011 09:38:01 GMT",
+        "server": "Jetty(6.1.22)",
+        "x-pvinfo": "[S11101.C68812.A75929.RA0.G4621E.U8550C1EB].[OT/images.OG/images]",
+        "x-site-resolution": "SHOWBIZ: cached site for origin.entertainment.sky.com"
+      }
+    },
+    "path": "media.entertainment.sky.com/20110203102209/image/unscaled/2011/02/02/Peaches-Geldof-0211-3.jpg",
+    "used-by": [
+      {
+        "capture": "20110202170303",
+        "site": "show-dustry.com",
+        "url": "http://feed2js.org//feed2js.php?src=http%3A%2F%2Fshowbiz.sky.com%2Fshowbiz%2Frss%2Farticle%2F0%2C%2C50000-1-100%2C00.xml&targ=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220411223146id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Supernatural-season-six-7.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Mon, 11 Apr 2022 22:31:46 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220411223147id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Bones-6-Ep-5-David-Boreanaz-Emily-Deschanel-2211-6.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Mon, 11 Apr 2022 22:31:47 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220411223147id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Jennifer-Lopez-211-16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Mon, 11 Apr 2022 22:31:47 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220411223147id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Rachel-Bilson-0211-3.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Mon, 11 Apr 2022 22:31:47 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20220411223156id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Myleene-Klass-211-5.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Mon, 11 Apr 2022 22:31:56 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231022163606id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Sky-Living-Logo-6.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sun, 22 Oct 2023 16:36:06 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231022163623id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Nicole-Richie-0210-2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sun, 22 Oct 2023 16:36:23 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231022163630id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Sky-Player-Americas-Next-Top-Model-Season-15-Ep-5-Karolina-Kurkova-MEDIUMSQUARE.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sun, 22 Oct 2023 16:36:30 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231022205910id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Christopher-Kane-spring-2011-1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sun, 22 Oct 2023 20:59:10 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231022205910id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Nicky-Hilton-0211-4.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sun, 22 Oct 2023 20:59:10 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231022205911id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/Greys-Anatomy-7-Dempsey-Pompeo-2211-6.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sun, 22 Oct 2023 20:59:11 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231202040412id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Accessorize-Rock-Star-Volumising-Mascara-5.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 02 Dec 2023 04:04:12 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231202040621id_/http://media.entertainment.sky.com/image/unscaled/2011/01/27/Jimmy-Choo-springsummer-2011-12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 02 Dec 2023 04:06:21 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231202040624id_/http://media.entertainment.sky.com/image/unscaled/2011/02/01/Topshop-stone-wristband-010211-3.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 02 Dec 2023 04:06:24 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20231202042430id_/http://media.entertainment.sky.com/image/unscaled/2011/02/02/JLS-and-Alexandra-Burke-8.jpg": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Sat, 02 Dec 2023 04:24:30 GMT",
+        "server": "AkamaiGHost"
+      },
+      "status": 301
+    }
+  }
+}

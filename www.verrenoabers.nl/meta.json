@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20110203071624id_/http://www.verrenoabers.nl/feed2js/feed2js.php?src=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&chan=title&desc=1&targ=y": {
+    "content_type": "application/javascript",
+    "path": "www.verrenoabers.nl/20110203071624/feed2js/feed2js.php%3Fsrc=http%3A%2F%2Fnewsrss.bbc.co.uk%2Frss%2Fnewsonline_world_edition%2Ffront_page%2Frss.xml&chan=title&desc=1&targ=y",
+    "used-by": [
+      {
+        "capture": "20110202171741",
+        "site": "delivered-news.com",
+        "url": "http://delivered-news.com/rss-index1.html"
+      }
+    ]
+  }
+}

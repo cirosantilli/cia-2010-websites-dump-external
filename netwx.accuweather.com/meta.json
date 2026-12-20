@@ -1,0 +1,96 @@
+{
+  "https://web.archive.org/web/20110205090756id_/http://netwx.accuweather.com/images/play_overlay.png": {
+    "path": "netwx.accuweather.com/20110205090756/images/play_overlay.png",
+    "used-by": [
+      {
+        "capture": "20110204232154",
+        "site": "mynepalnews.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205090808id_/http://netwx.accuweather.com/images/videoplayercontrols.gif": {
+    "path": "netwx.accuweather.com/20110205090808/images/videoplayercontrols.gif",
+    "used-by": [
+      {
+        "capture": "20110204232154",
+        "site": "mynepalnews.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211051923id_/http://netwx.accuweather.com/images/play_overlay.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6746",
+        "date": "Fri, 11 Feb 2011 05:19:22 GMT",
+        "etag": "\"3a51fab251f0c91:14ee8\"",
+        "last-modified": "Thu, 18 Jun 2009 20:16:44 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET - web41"
+      }
+    },
+    "path": "netwx.accuweather.com/20110211051923/images/play_overlay.png",
+    "used-by": [
+      {
+        "capture": "20110211094909",
+        "site": "mynepalnews.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self"
+      },
+      {
+        "capture": "20110211032349",
+        "site": "sports-africa.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=1&zipcode=AFR%7CNG%7CNI000%7CABUJA%7C&lang=eng&size=8&theme=&metric=0&target=_self"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110211051949id_/http://netwx.accuweather.com/images/videoplayercontrols.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3220",
+        "date": "Fri, 11 Feb 2011 05:19:49 GMT",
+        "etag": "\"e0c4bc977043ca1:151be\"",
+        "last-modified": "Fri, 02 Oct 2009 14:56:59 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "netwx.accuweather.com/20110211051949/images/videoplayercontrols.gif",
+    "used-by": [
+      {
+        "capture": "20110211094909",
+        "site": "mynepalnews.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self"
+      },
+      {
+        "capture": "20110211032349",
+        "site": "sports-africa.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=1&zipcode=AFR%7CNG%7CNI000%7CABUJA%7C&lang=eng&size=8&theme=&metric=0&target=_self"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131106085913id_/http://netwx.accuweather.com/images/videoplayercontrols.gif": {
+    "path": "netwx.accuweather.com/20131106085913/images/videoplayercontrols.gif",
+    "used-by": [
+      {
+        "capture": "20131028014559",
+        "site": "mynepalnews.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131106085924id_/http://netwx.accuweather.com/images/play_overlay.png": {
+    "path": "netwx.accuweather.com/20131106085924/images/play_overlay.png",
+    "used-by": [
+      {
+        "capture": "20131028014559",
+        "site": "mynepalnews.com",
+        "url": "http://netweather.accuweather.com/adcbin/netweather_v2/netweatherV2.asp?partner=netweather&tStyle=normal&logo=0&zipcode=ASI%7CNP%7CNP000%7CKATHMANDU%7C&lang=eng&size=7&theme=spring1&metric=0&target=_self"
+      }
+    ]
+  }
+}

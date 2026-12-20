@@ -1,0 +1,22 @@
+{
+  "https://web.archive.org/web/20130327121452id_/http://www.adital.com.br/arquivos/26%20filme%20tocando%20no%20silencio.jpg": {
+    "path": "www.adital.com.br/20130327121452/arquivos/26%20filme%20tocando%20no%20silencio.jpg",
+    "used-by": [
+      {
+        "capture": "20130327121447",
+        "site": "mardelsurnoticias.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.adital.com.br%2Frss%2Findex.asp%3Flang%3DES&targ=y&utf=y&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20130327121452id_/http://www.adital.com.br/arquivos/26%20fundamentalismo%20leitores1.jpg": {
+    "path": "www.adital.com.br/20130327121452/arquivos/26%20fundamentalismo%20leitores1.jpg",
+    "used-by": [
+      {
+        "capture": "20130327121447",
+        "site": "mardelsurnoticias.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.adital.com.br%2Frss%2Findex.asp%3Flang%3DES&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

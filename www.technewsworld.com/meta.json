@@ -1,0 +1,166 @@
+{
+  "https://web.archive.org/web/20110108150014id_/http://www.technewsworld.com/images/rw834107/discovery-shuttle": {
+    "content_type": "image/jpeg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "8892",
+        "date": "Sat, 08 Jan 2011 15:00:14 GMT",
+        "expires": "Mon, 07 Feb 2011 15:00:14 GMT",
+        "last-modified": "Fri, 07 Jan 2011 21:47:41 GMT",
+        "p3p": "CP=\"ALL DSP COR DEVa TAIa OUR IND DEM\"",
+        "server": "nginx/0.7.65"
+      }
+    },
+    "path": "www.technewsworld.com/20110108150014/images/rw834107/discovery-shuttle",
+    "used-by": [
+      {
+        "capture": "20110301060615",
+        "site": "hi-tech-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.technewsworld.com%2Fperl%2Fsyndication%2Frssfull.pl&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110227185558id_/http://www.technewsworld.com/images/rw916193/macbook": {
+    "content_type": "image/jpeg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "9769",
+        "date": "Sun, 27 Feb 2011 18:55:58 GMT",
+        "expires": "Tue, 29 Mar 2011 18:55:58 GMT",
+        "last-modified": "Sat, 26 Feb 2011 13:01:04 GMT",
+        "p3p": "CP=\"ALL DSP COR DEVa TAIa OUR IND DEM\"",
+        "server": "nginx/0.7.65"
+      }
+    },
+    "path": "www.technewsworld.com/20110227185558/images/rw916193/macbook",
+    "used-by": [
+      {
+        "capture": "20110301060615",
+        "site": "hi-tech-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.technewsworld.com%2Fperl%2Fsyndication%2Frssfull.pl&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110301060615id_/http://www.technewsworld.com/images/rw200822/video-conferencing-chat": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110301060615id_/http://www.technewsworld.com/images/rw518839/steve-jobs": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110301060615id_/http://www.technewsworld.com/images/rw565119/mac-lion": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110301060615id_/http://www.technewsworld.com/images/rw736450/xoom": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110301060615id_/http://www.technewsworld.com/images/rw946816/xoom": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110301060615id_/http://www.technewsworld.com/images/rw948208/data": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110309123402id_/http://www.technewsworld.com/images/rw307716/gaming": {
+    "content_type": "image/jpeg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "16450",
+        "date": "Wed, 09 Mar 2011 12:34:02 GMT",
+        "expires": "Fri, 08 Apr 2011 12:34:02 GMT",
+        "last-modified": "Mon, 07 Mar 2011 18:14:25 GMT",
+        "p3p": "CP=\"ALL DSP COR DEVa TAIa OUR IND DEM\"",
+        "server": "nginx/0.7.65"
+      }
+    },
+    "path": "www.technewsworld.com/20110309123402/images/rw307716/gaming",
+    "used-by": [
+      {
+        "capture": "20110301060615",
+        "site": "hi-tech-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.technewsworld.com%2Fperl%2Fsyndication%2Frssfull.pl&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120625022058id_/http://www.technewsworld.com/images/rw185187/ubuntu": {
+    "content_type": "image/jpeg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "6428",
+        "date": "Mon, 25 Jun 2012 02:20:58 GMT",
+        "expires": "Wed, 25 Jul 2012 02:20:58 GMT",
+        "last-modified": "Mon, 28 May 2012 12:30:04 GMT",
+        "p3p": "CP=\"ALL DSP COR DEVa TAIa OUR IND DEM\"",
+        "server": "nginx/0.7.65"
+      }
+    },
+    "path": "www.technewsworld.com/20120625022058/images/rw185187/ubuntu",
+    "used-by": [
+      {
+        "capture": "20110301060615",
+        "site": "hi-tech-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.technewsworld.com%2Fperl%2Fsyndication%2Frssfull.pl&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131225112205id_/http://www.technewsworld.com/images/rw945926/iphone": {
+    "content_type": "image/jpeg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "11392",
+        "date": "Wed, 25 Dec 2013 11:22:05 GMT",
+        "etag": "\"52b4a13b-2c80\"",
+        "expires": "Fri, 24 Jan 2014 11:22:05 GMT",
+        "last-modified": "Fri, 20 Dec 2013 19:57:47 GMT",
+        "p3p": "CP=\"ALL DSP COR DEVa TAIa OUR IND DEM\"",
+        "server": "nginx/1.4.2"
+      }
+    },
+    "path": "www.technewsworld.com/20131225112205/images/rw945926/iphone",
+    "used-by": [
+      {
+        "capture": "20110301060615",
+        "site": "hi-tech-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.technewsworld.com%2Fperl%2Fsyndication%2Frssfull.pl&html=a"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20131228083925id_/http://www.technewsworld.com/images/rw66176/google": {
+    "content_type": "image/jpeg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "9383",
+        "date": "Sat, 28 Dec 2013 08:39:25 GMT",
+        "etag": "\"52b4a07a-24a7\"",
+        "expires": "Mon, 27 Jan 2014 08:39:25 GMT",
+        "last-modified": "Fri, 20 Dec 2013 19:54:34 GMT",
+        "p3p": "CP=\"ALL DSP COR DEVa TAIa OUR IND DEM\"",
+        "server": "nginx/1.4.2"
+      }
+    },
+    "path": "www.technewsworld.com/20131228083925/images/rw66176/google",
+    "used-by": [
+      {
+        "capture": "20110301060615",
+        "site": "hi-tech-today.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.technewsworld.com%2Fperl%2Fsyndication%2Frssfull.pl&html=a"
+      }
+    ]
+  }
+}

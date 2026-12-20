@@ -1,0 +1,38 @@
+{
+  "https://web.archive.org/web/20030401052443id_/http://www.amoroustimes.com/images/hearts.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "676",
+        "date": "Tue, 01 Apr 2003 05:24:43 GMT",
+        "etag": "\"310da5-2a4-3a6b6aeb\"",
+        "last-modified": "Sun, 21 Jan 2001 23:04:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.amoroustimes.com/20030401052443/images/hearts.gif",
+    "used-by": [
+      {
+        "capture": "20030204124001",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030210120438",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030322043035",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      },
+      {
+        "capture": "20030404084500",
+        "site": "russiaupdate.com",
+        "url": "http://russiaupdate.com/"
+      }
+    ]
+  }
+}

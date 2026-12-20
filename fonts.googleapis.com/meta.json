@@ -1,0 +1,29 @@
+{
+  "https://web.archive.org/web/20110203074251id_/http://fonts.googleapis.com/css?family=Tangerine:bold,bolditalic%7CInconsolata:italic%7CDroid+Sans": {
+    "content_type": "text/css; charset=UTF-8",
+    "path": "fonts.googleapis.com/20110203074251/css%3Ffamily=Tangerine%3Abold,bolditalic%7CInconsolata%3Aitalic%7CDroid+Sans",
+    "used-by": [
+      {
+        "capture": "20110203021154",
+        "site": "fightskillsresource.com",
+        "url": "http://fightskillsresource.com/"
+      },
+      {
+        "capture": "20110203021154",
+        "site": "fightskillsresource.com",
+        "url": "http://fightskillsresource.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20210118205117id_/https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap": {
+    "content_type": "text/css; charset=utf-8",
+    "path": "fonts.googleapis.com/20210118205117/css2%3Ffamily=Lato%3Awght@300;400;700;900&display=swap",
+    "used-by": [
+      {
+        "capture": "20210118234233",
+        "site": "smart-financeology.com",
+        "url": "https://www.tc2000.com/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20121013182157id_/http://entimg.s-msn.com/i/150/Movies/Actors/AnistonJennifer166050020_150x200.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "199284",
+        "cache-control": "max-age=1296000",
+        "connection": "close",
+        "content-length": "9109",
+        "date": "Sat, 13 Oct 2012 18:21:57 GMT",
+        "etag": "\"808772a4561dc61:0\"",
+        "expires": "Fri, 26 Oct 2012 11:00:32 GMT",
+        "last-modified": "Fri, 20 Jan 2006 00:15:39 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "entimg.s-msn.com/20121013182157/i/150/Movies/Actors/AnistonJennifer166050020_150x200.jpg",
+    "used-by": [
+      {
+        "capture": "20110129025357",
+        "site": "entertaining-ly.com",
+        "url": "http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fmovies.msn.com%2Frss%2Ftopcelebs&num=1&targ=y&utf=y&html=a"
+      }
+    ]
+  }
+}

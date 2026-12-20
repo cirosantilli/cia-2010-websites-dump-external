@@ -1,0 +1,21 @@
+{
+  "https://web.archive.org/web/20110203092835id_/http://ad.linksynergy.com/fs-bin/show?id=MVMVrFTtKAs&bids=118925&type=2&subid=0": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 03 Feb 2011 09:28:35 GMT",
+        "expires": "Thu, 03 Feb 2011 10:28:35 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "ad.linksynergy.com/20110203092835/fs-bin/show%3Fid=MVMVrFTtKAs&bids=118925&type=2&subid=0",
+    "used-by": [
+      {
+        "capture": "20101230140328",
+        "site": "great-gadgets.net",
+        "url": "http://convert.rss-to-javascript.com/?desc=1&num=25&src=http%3A%2F%2Fwww.thegadgetbox.com%2Frss.rdf&target=_blank"
+      }
+    ]
+  }
+}

@@ -1,0 +1,832 @@
+{
+  "https://web.archive.org/web/20061127192330id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20061127192330/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20061126213720",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/news.html"
+      },
+      {
+        "capture": "20061126213720",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20080213013133id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20080213013133/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20080212065618",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/external.htm"
+      },
+      {
+        "capture": "20080212065633",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/footballnews_rss.html"
+      },
+      {
+        "capture": "20080212065638",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/footballnews_rss2.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20080430213908id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Wed, 30 Apr 2008 21:39:08 GMT",
+        "etag": "\"d6eecbb4-136-6a7ca2c0\"",
+        "last-modified": "Fri, 06 Aug 2004 16:04:03 GMT",
+        "server": "Apache/2.0.54"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20080430213908/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20080501091530",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/external.htm"
+      },
+      {
+        "capture": "20080501091545",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/footballnews_rss.html"
+      },
+      {
+        "capture": "20080501091550",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/footballnews_rss2.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20080730204610id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20080730204610/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      },
+      {
+        "capture": "20080801075335",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20081008210409id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Wed, 08 Oct 2008 21:04:09 GMT",
+        "etag": "\"d6eecbb4-136-6a7ca2c0\"",
+        "last-modified": "Fri, 06 Aug 2004 16:04:03 GMT",
+        "server": "Apache/2.0.54"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20081008210409/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20081007094851",
+        "site": "globalventurestat.com",
+        "url": "http://globalventurestat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20081014051901id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20081014051901/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20081014081412",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/health.htm"
+      },
+      {
+        "capture": "20081014081412",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/health.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20081016012007id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20081016012007/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20081015232213",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/business.htm"
+      },
+      {
+        "capture": "20081015232213",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/business.htm"
+      },
+      {
+        "capture": "20081015232218",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/education.htm"
+      },
+      {
+        "capture": "20081015232218",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/education.htm"
+      },
+      {
+        "capture": "20081015232223",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/index.html"
+      },
+      {
+        "capture": "20081015232223",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/index.html"
+      },
+      {
+        "capture": "20081015232228",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/leisure.htm"
+      },
+      {
+        "capture": "20081015232228",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/leisure.htm"
+      },
+      {
+        "capture": "20081015232233",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/politics.htm"
+      },
+      {
+        "capture": "20081015232233",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/politics.htm"
+      },
+      {
+        "capture": "20081015232238",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/sports.htm"
+      },
+      {
+        "capture": "20081015232238",
+        "site": "profile-news.com",
+        "url": "http://www.profile-news.com/sports.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090108194808id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20090108194808/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090107040844",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/sports.html"
+      },
+      {
+        "capture": "20090107042111",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/business.html"
+      },
+      {
+        "capture": "20090107043324",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/st.html"
+      },
+      {
+        "capture": "20090107044545",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/technology.html"
+      },
+      {
+        "capture": "20090107050836",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/entertainment.html"
+      },
+      {
+        "capture": "20090107052040",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/health.html"
+      },
+      {
+        "capture": "20090107053202",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/world.html"
+      },
+      {
+        "capture": "20090107054255",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/terrorism.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090325173459id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20090325173459/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090327045957",
+        "site": "globaltourist.net",
+        "url": "http://globaltourist.net/news.html"
+      },
+      {
+        "capture": "20090327045957",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090407045151id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Tue, 07 Apr 2009 04:51:51 GMT",
+        "etag": "\"d6eecbb4-136-6a7ca2c0\"",
+        "last-modified": "Fri, 06 Aug 2004 16:04:03 GMT",
+        "server": "Apache/2.0.54"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20090407045151/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090403084853",
+        "site": "elproveedornoticias.com",
+        "url": "http://elproveedornoticias.com/f_index.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090412181229id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20090412181229/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090421194854",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/european_rss_news.html"
+      },
+      {
+        "capture": "20090421194924",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/middleeast_rss_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090418192653id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20090418192653/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090421194843",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/american_rss_news.html"
+      },
+      {
+        "capture": "20090421200015",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/african_rss_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090501115345id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Fri, 01 May 2009 11:53:45 GMT",
+        "etag": "\"d6eecbb4-136-6a7ca2c0\"",
+        "last-modified": "Fri, 06 Aug 2004 16:04:03 GMT",
+        "server": "Apache/2.0.54"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20090501115345/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090427014525",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20090523082023id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Sat, 23 May 2009 08:20:23 GMT",
+        "etag": "\"d6eecbb4-136-6a7ca2c0\"",
+        "last-modified": "Fri, 06 Aug 2004 16:04:03 GMT",
+        "server": "Apache/2.0.54"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20090523082023/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090529072558",
+        "site": "globaltourist.net",
+        "url": "http://www.globaltourist.net/news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091007220612id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20091007220612/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20090924031129",
+        "site": "globalinvestmentnews.net",
+        "url": "http://globalinvestmentnews.net/4_moneyzine.htm"
+      },
+      {
+        "capture": "20090924031129",
+        "site": "globalinvestmentnews.net",
+        "url": "http://www.globalinvestmentnews.net/4_moneyzine.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091010045051id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20091010045051/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20091213032538",
+        "site": "material-science.org",
+        "url": "http://material-science.org/"
+      },
+      {
+        "capture": "20091213032538",
+        "site": "material-science.org",
+        "url": "http://material-science.org/index.html"
+      },
+      {
+        "capture": "20091022084439",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/education.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100514195311id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20100514195311/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20100513190714",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/"
+      },
+      {
+        "capture": "20100513190714",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100623092218id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20100623092218/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20100627072908",
+        "site": "fitness-sources.com",
+        "url": "http://fitness-sources.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20100924184353id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20100924184353/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20100927194013",
+        "site": "fitness-sources.com",
+        "url": "http://fitness-sources.com/"
+      },
+      {
+        "capture": "20100927194013",
+        "site": "fitness-sources.com",
+        "url": "http://fitness-sources.com/index.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101030073435id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20101030073435/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101113172000",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/sports.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101112210937id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20101112210937/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101108023821",
+        "site": "fitness-sources.com",
+        "url": "http://fitness-sources.com/index.html"
+      },
+      {
+        "capture": "20101112030217",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/"
+      },
+      {
+        "capture": "20101113172020",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/index.html"
+      },
+      {
+        "capture": "20101113172025",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/world.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101113201205id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20101113201205/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101113171949",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/entertainment.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101116073140id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20101116073140/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101114223122",
+        "site": "nepalnewsbrief.com",
+        "url": "http://nepalnewsbrief.com/st.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101122175911id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20101122175911/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101114045201",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/business.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101212071541id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Sun, 12 Dec 2010 07:15:41 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20101212071541/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101213131345",
+        "site": "elproveedornoticias.com",
+        "url": "http://elproveedornoticias.com/f_index.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20101224053735id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Fri, 24 Dec 2010 05:37:35 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20101224053735/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20101213131332",
+        "site": "elproveedornoticias.com",
+        "url": "http://elproveedornoticias.com/f_deporte.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110106142220id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20110106142220/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110106021457",
+        "site": "e-commodities.net",
+        "url": "http://e-commodities.net/home_links.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128133736id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Fri, 28 Jan 2011 13:37:35 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110128133736/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110128123101",
+        "site": "elproveedornoticias.com",
+        "url": "http://elproveedornoticias.com/f_index.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110128180147id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20110128180147/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110128181622",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/"
+      },
+      {
+        "capture": "20110128181622",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/index.html"
+      },
+      {
+        "capture": "20110128182048",
+        "site": "profile-news.com",
+        "url": "http://profile-news.com/africa.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110201203504id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Tue, 01 Feb 2011 20:35:04 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110201203504/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110201202131",
+        "site": "latinamericanewsbeat.com",
+        "url": "http://latinamericanewsbeat.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202055552id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Wed, 02 Feb 2011 05:55:52 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110202055552/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110202091855",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/footballnews_rss2.html"
+      },
+      {
+        "capture": "20110202092025",
+        "site": "iraniangoalkicks.com",
+        "url": "http://iraniangoalkicks.com/external.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202144826id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Wed, 02 Feb 2011 14:48:41 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110202144826/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110202145232",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/american_rss_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110202145657id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Wed, 02 Feb 2011 14:56:57 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110202145657/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110202145509",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/european_rss_news.html"
+      },
+      {
+        "capture": "20110202145624",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/african_rss_news.html"
+      },
+      {
+        "capture": "20110202145634",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/middleeast_rss_news.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110205165506id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20110205165506/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110207104406",
+        "site": "fitness-dawg.com",
+        "url": "http://fitness-dawg.com/fitness_rss.html"
+      },
+      {
+        "capture": "20110207104701",
+        "site": "fitness-sources.com",
+        "url": "http://fitness-sources.com/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110209155859id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20110209155859/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110207203705",
+        "site": "soldiersofsouthasia.com",
+        "url": "http://soldiersofsouthasia.com/home.htm"
+      },
+      {
+        "capture": "20110210022549",
+        "site": "worldedgenews.com",
+        "url": "http://worldedgenews.com/bbc.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110209225524id_/http://www.rss-to-javascript.com/Images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Wed, 09 Feb 2011 22:55:24 GMT",
+        "etag": "\"0a7f3440dcb1:115c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110209225524id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "original_url": "http://www.rss-to-javascript.com/Images/rss-to-jss-small.gif",
+    "path": "www.rss-to-javascript.com/20110209225524/Images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110210024325",
+        "site": "worldfeedstoday.com",
+        "url": "http://worldfeedstoday.com/sports.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110210165747id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "path": "www.rss-to-javascript.com/20110210165747/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110215063354",
+        "site": "soldiersofsouthasia.com",
+        "url": "http://soldiersofsouthasia.com/home.htm"
+      },
+      {
+        "capture": "20110215102733",
+        "site": "soldiersofsouthasia.com",
+        "url": "http://soldiersofsouthasia.com/pubs.htm"
+      },
+      {
+        "capture": "20110215102748",
+        "site": "soldiersofsouthasia.com",
+        "url": "http://soldiersofsouthasia.com/world.htm"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110820065849id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Sat, 20 Aug 2011 06:58:49 GMT",
+        "etag": "\"0a7f3440dcb1:12f2\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110820065849/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110828104924",
+        "site": "material-science.org",
+        "url": "http://material-science.org/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110924045413id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Sat, 24 Sep 2011 04:54:13 GMT",
+        "etag": "\"0a7f3440dcb1:12f2\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20110924045413/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20110917123505",
+        "site": "material-science.org",
+        "url": "http://www.material-science.org/"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20111119155048id_/http://www.rss-to-javascript.com/images/rss-to-jss-small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "310",
+        "date": "Sat, 19 Nov 2011 15:50:48 GMT",
+        "etag": "\"0a7f3440dcb1:131c\"",
+        "last-modified": "Wed, 16 Jun 2010 10:39:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rss-to-javascript.com/20111119155048/images/rss-to-jss-small.gif",
+    "used-by": [
+      {
+        "capture": "20111113084416",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/european_rss_news.html"
+      },
+      {
+        "capture": "20111113084446",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/middleeast_rss_news.html"
+      },
+      {
+        "capture": "20111113084516",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/african_rss_news.html"
+      },
+      {
+        "capture": "20111113084522",
+        "site": "fastnews-online.com",
+        "url": "http://fastnews-online.com/american_rss_news.html"
+      }
+    ]
+  }
+}

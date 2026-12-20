@@ -1,0 +1,12 @@
+{
+  "https://web.archive.org/web/20110203101604id_/http://www.hpc.ncep.noaa.gov/noaa/noaa.gif": {
+    "path": "www.hpc.ncep.noaa.gov/20110203101604/noaa/noaa.gif",
+    "used-by": [
+      {
+        "capture": "20110203091354",
+        "site": "localtoglobalnews.com",
+        "url": "http://www.jrsconsultants-uk.com/feed/feed2js.php?src=http%3A%2F%2Fwww.weather.gov%2Fnwsheadlines.xml&chan=y&targ=y&html=a"
+      }
+    ]
+  }
+}

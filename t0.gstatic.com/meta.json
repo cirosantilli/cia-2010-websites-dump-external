@@ -1,0 +1,13 @@
+{
+  "https://web.archive.org/web/20131207150546id_/http://t0.gstatic.com/images?q=tbn:ANd9GcQSygiOPGYaKPtkgF7Iuys4UVhPPySEeDQF_8-6RGLueWFEojsAlic6qAt3": {
+    "content_type": "image/jpeg",
+    "path": "t0.gstatic.com/20131207150546/images%3Fq=tbn%3AANd9GcQSygiOPGYaKPtkgF7Iuys4UVhPPySEeDQF_8-6RGLueWFEojsAlic6qAt3",
+    "used-by": [
+      {
+        "capture": "20130625222351",
+        "site": "sportsnewstodayar.com",
+        "url": "http://sportsnewstodayar.com/index.html"
+      }
+    ]
+  }
+}

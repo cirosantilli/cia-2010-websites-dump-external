@@ -1,0 +1,34 @@
+{
+  "https://web.archive.org/web/20101231003346id_/http://www.jrsconsultants-uk.com/feed/feed2js.php?src=http%3A%2F%2Ffeeds2.feedburner.com%2FMashable%3Fformat%3Dxml&chan=n&num=8&desc=200&targ=y": {
+    "content_type": "application/javascript",
+    "path": "www.jrsconsultants-uk.com/20101231003346/feed/feed2js.php%3Fsrc=http%3A%2F%2Ffeeds2.feedburner.com%2FMashable%3Fformat%3Dxml&chan=n&num=8&desc=200&targ=y",
+    "used-by": [
+      {
+        "capture": "20100910105532",
+        "site": "socialbuzzz.net",
+        "url": "http://www.socialbuzzz.net/rssfeeds.html"
+      },
+      {
+        "capture": "20101230015011",
+        "site": "socialbuzzz.net",
+        "url": "http://socialbuzzz.net/rssfeeds.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20110203091354id_/http://www.jrsconsultants-uk.com/feed/feed2js.php?src=http%3A%2F%2Fwww.weather.gov%2Fnwsheadlines.xml&chan=y&targ=y&html=a": {
+    "content_type": "application/javascript",
+    "path": "www.jrsconsultants-uk.com/20110203091354/feed/feed2js.php%3Fsrc=http%3A%2F%2Fwww.weather.gov%2Fnwsheadlines.xml&chan=y&targ=y&html=a",
+    "used-by": [
+      {
+        "capture": "20100514160126",
+        "site": "localtoglobalnews.com",
+        "url": "http://localtoglobalnews.com/weather.html"
+      },
+      {
+        "capture": "20110203005552",
+        "site": "localtoglobalnews.com",
+        "url": "http://localtoglobalnews.com/weather.html"
+      }
+    ]
+  }
+}

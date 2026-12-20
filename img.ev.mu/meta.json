@@ -1,0 +1,216 @@
+{
+  "https://web.archive.org/web/20171106135145id_/http://img.ev.mu/base/imgs/ei/type_a/calendrierClose_bg.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "333017",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "1197",
+        "date": "Thu, 02 Nov 2017 17:21:27 GMT",
+        "expires": "Thu, 02 Nov 2017 18:21:27 GMT",
+        "hostname": "apache3",
+        "last-modified": "Tue, 09 May 2017 08:09:29 GMT",
+        "via": "1.1 varnish (Varnish/5.2)",
+        "x-varnish": "639984987 419018257"
+      }
+    }
+  },
+  "https://web.archive.org/web/20171106135145id_/https://img.ev.mu/base/imgs/ei/type_a/calendrierClose_bg.png": {
+    "original_url": "http://img.ev.mu/base/imgs/ei/type_a/calendrierClose_bg.png",
+    "path": "img.ev.mu/20171106135145/base/imgs/ei/type_a/calendrierClose_bg.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20171106141348id_/http://img.ev.mu/base/imgs/ei/type_a/calendrierTitre_bg.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "330965",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "1098",
+        "date": "Thu, 02 Nov 2017 18:17:42 GMT",
+        "expires": "Thu, 02 Nov 2017 19:17:42 GMT",
+        "hostname": "apache3",
+        "last-modified": "Tue, 09 May 2017 08:09:29 GMT",
+        "via": "1.1 varnish (Varnish/5.2)",
+        "x-varnish": "636966222 415595913"
+      }
+    }
+  },
+  "https://web.archive.org/web/20171106141348id_/https://img.ev.mu/base/imgs/ei/type_a/calendrierTitre_bg.png": {
+    "original_url": "http://img.ev.mu/base/imgs/ei/type_a/calendrierTitre_bg.png",
+    "path": "img.ev.mu/20171106141348/base/imgs/ei/type_a/calendrierTitre_bg.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220410191314id_/https://img.ev.mu/base/imgs/ei/type_a/400_mec_submit.png": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20220410191314id_/https://img.ev.mu/base/imgs/ei/type_a/400_meh_submit.png": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20220410191323id_/https://img.ev.mu/base/imgs/ei/type_a/400_meh_li.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "6f9dccab893f96a8-SJC",
+        "connection": "keep-alive",
+        "content-length": "1073",
+        "date": "Sun, 10 Apr 2022 19:13:23 GMT",
+        "expect-ct": "max-age=604800, report-uri=\"https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct\"",
+        "expires": "Thu, 07 Apr 2022 10:05:12 GMT",
+        "hostname": "apache1",
+        "last-modified": "Thu, 31 Mar 2022 07:08:38 GMT",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.0)",
+        "x-varnish": "923762413 872133506",
+        "x-varnish-cache-hits": "8"
+      }
+    },
+    "path": "img.ev.mu/20220410191323/base/imgs/ei/type_a/400_meh_li.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220410191323id_/https://img.ev.mu/base/imgs/ei/type_a/400_mep_li.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "6f9dccaa7dab96e9-SJC",
+        "connection": "keep-alive",
+        "content-length": "1064",
+        "date": "Sun, 10 Apr 2022 19:13:23 GMT",
+        "expect-ct": "max-age=604800, report-uri=\"https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct\"",
+        "expires": "Thu, 07 Apr 2022 10:05:12 GMT",
+        "hostname": "apache1",
+        "last-modified": "Thu, 31 Mar 2022 07:08:38 GMT",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.0)",
+        "x-varnish": "923762405 874580497",
+        "x-varnish-cache-hits": "9"
+      }
+    },
+    "path": "img.ev.mu/20220410191323/base/imgs/ei/type_a/400_mep_li.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20220410191324id_/https://img.ev.mu/base/imgs/ei/type_a/400_mev_submit.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "6f9dccad9d9c97ff-SJC",
+        "connection": "keep-alive",
+        "content-length": "1287",
+        "date": "Sun, 10 Apr 2022 19:13:24 GMT",
+        "expect-ct": "max-age=604800, report-uri=\"https://report-uri.cloudflare.com/cdn-cgi/beacon/expect-ct\"",
+        "expires": "Thu, 07 Apr 2022 10:21:18 GMT",
+        "hostname": "apache1",
+        "last-modified": "Thu, 31 Mar 2022 07:08:38 GMT",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish (Varnish/6.0)",
+        "x-varnish": "923762418 872343541",
+        "x-varnish-cache-hits": "6"
+      }
+    },
+    "path": "img.ev.mu/20220410191324/base/imgs/ei/type_a/400_mev_submit.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230607091224id_/https://img.ev.mu/base/imgs/ei/type_a/400_mec_li.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7d37c5f43b2efabe-SJC",
+        "connection": "keep-alive",
+        "content-length": "938",
+        "date": "Wed, 07 Jun 2023 09:12:25 GMT",
+        "expires": "Wed, 07 Jun 2023 10:12:24 GMT",
+        "hostname": "apache1",
+        "last-modified": "Mon, 25 Jul 2022 13:24:22 GMT",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish1 (Varnish/7.3)",
+        "x-varnish": "2121442818 2120083287",
+        "x-varnish-cache-hits": "2"
+      }
+    },
+    "path": "img.ev.mu/20230607091224/base/imgs/ei/type_a/400_mec_li.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20230607091225id_/https://img.ev.mu/base/imgs/ei/type_a/400_mev_li.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "max-age=604800",
+        "cf-cache-status": "MISS",
+        "cf-ray": "7d37c5f47bb917f2-SJC",
+        "connection": "keep-alive",
+        "content-length": "884",
+        "date": "Wed, 07 Jun 2023 09:12:25 GMT",
+        "expires": "Wed, 07 Jun 2023 10:12:24 GMT",
+        "hostname": "apache1",
+        "last-modified": "Mon, 25 Jul 2022 13:24:22 GMT",
+        "server": "cloudflare",
+        "vary": "Accept-Encoding",
+        "via": "1.1 varnish1 (Varnish/7.3)",
+        "x-varnish": "2121731473 2117914600",
+        "x-varnish-cache-hits": "1"
+      }
+    },
+    "path": "img.ev.mu/20230607091225/base/imgs/ei/type_a/400_mev_li.png",
+    "used-by": [
+      {
+        "capture": "20220410191314",
+        "site": "recuerdosdeviajeonline.com",
+        "url": "http://www.easyvols.org/base/styles/ei/es/type_a/400x150/mevhcp.css"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "https://web.archive.org/web/20101231231645id_/http://widgets.uol.com.br/uolwidgetstools.js?estacao=radiouol&tema=top5&skin=1": {
+    "path": "widgets.uol.com.br/20101231231645/uolwidgetstools.js%3Festacao=radiouol&tema=top5&skin=1",
+    "used-by": [
+      {
+        "capture": "20101230165001",
+        "site": "noticiasmusica.net",
+        "url": "http://noticiasmusica.net/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "https://web.archive.org/web/20250330152026id_/http://feed2js.org//feed2js.php?src=http%3A%2F%2Fwww.uefa.com%2Frssfeed%2Ffootballeurope%2Findex.xml&desc=1&targ=y": {
+    "content_type": "application/javascript",
+    "original_url": "https://cnponline.org/",
+    "path": "cnponline.org/20250330152026/~79bc9156262060b8809ab731da1c2ac6db936baf6d50c219f504a59c92d0bd33",
+    "used-by": [
+      {
+        "capture": "20100512232625",
+        "site": "kickofffootballnews.com",
+        "url": "http://kickofffootballnews.com/rss_football.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250330152026id_/http://feed2js.org/feed2js.php?src=http%3A%2F%2Fwww.inthewinningzone.com%2Fwz%2FNews%2FRSS-Feed%2FRugby-League%2Fsport70%2F%23&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "original_url": "https://cnponline.org/",
+    "path": "cnponline.org/20250330152026/~7198b8f1dc70c83e4fe31e33b26a33abd20ed597b491c663725301085a89bb28",
+    "used-by": [
+      {
+        "capture": "20100512232640",
+        "site": "kickofffootballnews.com",
+        "url": "http://kickofffootballnews.com/rss_rugby_side.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250330152026id_/http://feed2js.org/feed2js.php?src=http%3A%2F%2Fwww.uefa.com%2Frssfeed%2Fcompetitions%2Fuefacup%2Findex.xml&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "original_url": "https://cnponline.org/",
+    "path": "cnponline.org/20250330152026/~972e467d029fce18c2584866d5cac01a14c273ddedc7e74d1aa8d59f735fb5b6",
+    "used-by": [
+      {
+        "capture": "20100512232629",
+        "site": "kickofffootballnews.com",
+        "url": "http://kickofffootballnews.com/rss_uefacup_side.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250330152026id_/http://feed2js.org/feed2js.php?src=http%3A%2F%2Fwww.uefa.com%2Frssfeed%2Fcompetitions%2Fworldcup%2Findex.xml&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "original_url": "https://cnponline.org/",
+    "path": "cnponline.org/20250330152026/~e2f37b64d43e0c91984b45d17699ba6ac71fb77a2940ed6c28288e35987ec379",
+    "used-by": [
+      {
+        "capture": "20100512232637",
+        "site": "kickofffootballnews.com",
+        "url": "http://kickofffootballnews.com/rss_fifaworldcup_side.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250330152026id_/http://feed2js.org/feed2js.php?src=http%3A%2F%2Fwww.uefa.com%2Frssfeed%2Ffootballeurope%2Findex.xml&targ=y&utf=y&html=a": {
+    "content_type": "application/javascript",
+    "original_url": "https://cnponline.org/",
+    "path": "cnponline.org/20250330152026/index",
+    "used-by": [
+      {
+        "capture": "20100512232633",
+        "site": "kickofffootballnews.com",
+        "url": "http://kickofffootballnews.com/rss_uefafootballeurope_side.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250330152026id_/http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fsportlenta.ru%2Fpcgi%2Frss.pl&chan=y&desc=1&targ=y&utf=y": {
+    "content_type": "application/javascript",
+    "original_url": "https://cnponline.org/",
+    "path": "cnponline.org/20250330152026/~988fa83161077da48f8c8e2eed96324ef3b523ffd9ed1e25076ee1ece020bc92",
+    "used-by": [
+      {
+        "capture": "20100402044101",
+        "site": "russiansportsworld.com",
+        "url": "http://www.russiansportsworld.com/rss-index1.html"
+      },
+      {
+        "capture": "20100402044101",
+        "site": "www.russiansportsworld.com",
+        "url": "http://www.russiansportsworld.com/rss-index1.html"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20250330161724id_/https://cnponline.org/feed2js.php?src=http%253A%252F%252Fsportlenta.ru%252Fpcgi%252Frss.pl&chan=y&desc=1&targ=y&utf=y": {
+    "http": {
+      "headers": {
+        "age": "2",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cache-control": "max-age=86400, must-revalidate",
+        "cf-cache-status": "HIT",
+        "cf-ray": "9288eac2eb9767e3-SJC",
+        "connection": "keep-alive",
+        "date": "Sun, 30 Mar 2025 16:17:24 GMT",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "nel": "{\"success_fraction\":0,\"report_to\":\"cf-nel\",\"max_age\":604800}",
+        "report-to": "{\"endpoints\":[{\"url\":\"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=vby7G4DFNIXQxFgyo7oZ0uhIng24%2FnI2tlBhfWZeJuY5ySrWbfMM7w09fFLY2Q5%2B9B0dsUMhIGZgQNxaodgb9lug0w3hytyuFZ63eZWHPfsZTkLJvBuFrFuw%2FyGmA2FI\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
+        "server": "cloudflare",
+        "server-timing": "cfL4;desc=\"?proto=TCP&rtt=3191&min_rtt=3116&rtt_var=934&sent=5&recv=7&lost=0&retrans=0&sent_bytes=2865&recv_bytes=1249&delivery_rate=1320610&cwnd=252&unsent_bytes=0&cid=fded012907deb839&ts=32&x=0\"",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      },
+      "status": 301
+    }
+  }
+}

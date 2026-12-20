@@ -1,0 +1,43 @@
+{
+  "https://web.archive.org/web/20080110065422id_/http://images.godaddy.com/hosting/hdr_sorry_small.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4566",
+        "date": "Thu, 10 Jan 2008 06:54:21 GMT",
+        "etag": "\"07bb4cb6de2c11:60e\"",
+        "last-modified": "Fri, 12 Apr 2002 22:02:54 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    },
+    "path": "images.godaddy.com/20080110065422/hosting/hdr_sorry_small.gif",
+    "used-by": [
+      {
+        "capture": "20080101113019",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080101152622",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080106074520",
+        "site": "arabicnewsonline.com",
+        "url": "http://www.arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080109182923",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      },
+      {
+        "capture": "20080110133322",
+        "site": "arabicnewsonline.com",
+        "url": "http://arabicnewsonline.com/robots.txt"
+      }
+    ]
+  }
+}

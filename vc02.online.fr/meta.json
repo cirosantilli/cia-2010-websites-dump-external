@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20050426143659id_/http://vc02.online.fr/english.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 26 Apr 2005 21:36:59 GMT",
+        "client-peer": "212.27.40.180:80",
+        "connection": "close",
+        "content-length": "25737",
+        "date": "Tue, 26 Apr 2005 21:36:58 GMT",
+        "etag": "\"f1bea-6489-3cd95171\"",
+        "last-modified": "Wed, 08 May 2002 16:25:21 GMT",
+        "server": "Apache/ProXad [Dec 22 2004 18:41:30]"
+      }
+    },
+    "path": "vc02.online.fr/20050426143659/english.gif",
+    "used-by": [
+      {
+        "capture": "20120120090929",
+        "site": "hienglish.net",
+        "url": "http://vc02.online.fr/syndication.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20091227071359id_/http://vc02.online.fr/simple2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8949",
+        "date": "Sun, 27 Dec 2009 07:13:59 GMT",
+        "etag": "\"50b333-22f5-3cbec115\"",
+        "last-modified": "Thu, 18 Apr 2002 12:50:29 GMT",
+        "server": "Apache/ProXad [Aug  9 2008 02:45:09]"
+      }
+    },
+    "path": "vc02.online.fr/20091227071359/simple2.gif",
+    "used-by": [
+      {
+        "capture": "20120120090929",
+        "site": "hienglish.net",
+        "url": "http://vc02.online.fr/syndication.js"
+      }
+    ]
+  },
+  "https://web.archive.org/web/20120120090929id_/http://vc02.online.fr/syndication.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2943",
+        "date": "Fri, 20 Jan 2012 09:09:30 GMT",
+        "etag": "\"50b340-b7f-4661c03f\"",
+        "last-modified": "Sat, 02 Jun 2007 19:08:47 GMT",
+        "server": "Apache/ProXad [Aug  9 2008 02:45:09]"
+      }
+    },
+    "path": "vc02.online.fr/20120120090929/syndication.js",
+    "used-by": [
+      {
+        "capture": "20091017122906",
+        "site": "hienglish.net",
+        "url": "http://www.hienglish.net/hi_wee.html"
+      }
+    ]
+  }
+}

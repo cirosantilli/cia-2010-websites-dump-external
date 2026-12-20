@@ -1,0 +1,24 @@
+{
+  "https://web.archive.org/web/20110203081410id_/http://www.lduhtrp.net/image-1356483-10370662": {
+    "content_type": "image/gif",
+    "http": {
+      "headers": {
+        "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "content-length": "50",
+        "date": "Thu, 03 Feb 2011 08:14:10 GMT",
+        "expires": "Thu, 03 Feb 2011 08:14:10 GMT",
+        "p3p": "policyref=\"http://www.lduhtrp.net/w3c/p3p.xml\", CP=\"ALL BUS LEG DSP COR ADM CUR DEV PSA OUR NAV INT\"",
+        "pragma": "no-cache",
+        "server": "Resin/3.1.8"
+      }
+    },
+    "path": "www.lduhtrp.net/20110203081410/image-1356483-10370662",
+    "used-by": [
+      {
+        "capture": "20101230140328",
+        "site": "great-gadgets.net",
+        "url": "http://convert.rss-to-javascript.com/?desc=1&num=25&src=http%3A%2F%2Fwww.thegadgetbox.com%2Frss.rdf&target=_blank"
+      }
+    ]
+  }
+}

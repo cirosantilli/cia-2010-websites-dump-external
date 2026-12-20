@@ -1,0 +1,8 @@
+{
+  "https://web.archive.org/web/20160215124731id_/https://sb.scorecardresearch.com/p?c1=2&c2=4000002&cv=2.0&cj=1": {
+    "status": "failed-cdx-unavailable"
+  },
+  "https://web.archive.org/web/20160224160437id_/https://sb.scorecardresearch.com/p?c1=2&c2=4000002&cv=2.0&cj=1": {
+    "status": "failed-http-403"
+  }
+}
